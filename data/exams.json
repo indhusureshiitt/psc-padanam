@@ -1,0 +1,39 @@
+{
+  "_note": "pattern = approximate number of questions per subject out of 100, based on Kerala PSC preliminary syllabi. 10th level official split: GK+Current affairs+Renaissance 60, Science 20, Maths & Mental ability 20.",
+  "subjects": {
+    "history":      { "ml": "ഇന്ത്യാ ചരിത്രം", "icon": "🏛️" },
+    "renaissance":  { "ml": "കേരള നവോത്ഥാനം", "icon": "🪔" },
+    "geography":    { "ml": "ഭൂമിശാസ്ത്രം", "icon": "🌏" },
+    "economics":    { "ml": "സാമ്പത്തിക ശാസ്ത്രം", "icon": "💰" },
+    "constitution": { "ml": "ഇന്ത്യൻ ഭരണഘടന", "icon": "⚖️" },
+    "civics":       { "ml": "പൗരധർമ്മം & നിയമങ്ങൾ", "icon": "🏢" },
+    "arts":         { "ml": "കല, സാഹിത്യം, കായികം", "icon": "🎭" },
+    "computer":     { "ml": "കമ്പ്യൂട്ടർ", "icon": "💻" },
+    "current":      { "ml": "ആനുകാലികം", "icon": "📰" },
+    "biology":      { "ml": "ജീവശാസ്ത്രം & ആരോഗ്യം", "icon": "🧬" },
+    "physics":      { "ml": "ഭൗതികശാസ്ത്രം", "icon": "🔭" },
+    "chemistry":    { "ml": "രസതന്ത്രം", "icon": "⚗️" },
+    "maths":        { "ml": "ഗണിതം", "icon": "➗" },
+    "mental":       { "ml": "മാനസിക ശേഷി", "icon": "🧩" },
+    "english":      { "ml": "ഇംഗ്ലീഷ്", "icon": "🔤" },
+    "malayalam":    { "ml": "മലയാളം", "icon": "✍️" }
+  },
+  "levels": {
+    "12": { "ml": "പ്ലസ് ടു തലം", "pattern": { "history": 10, "renaissance": 8, "geography": 7, "economics": 5, "constitution": 8, "civics": 6, "arts": 3, "computer": 3, "current": 10, "biology": 8, "physics": 6, "chemistry": 6, "maths": 12, "mental": 8 } },
+    "10": { "ml": "പത്താം തലം", "pattern": { "history": 12, "renaissance": 10, "geography": 9, "economics": 5, "constitution": 7, "civics": 3, "arts": 4, "current": 10, "biology": 10, "physics": 5, "chemistry": 5, "maths": 12, "mental": 8 } }
+  },
+  "exams": [
+    { "id": "cpo",   "level": "12", "ml": "സിവിൽ പോലീസ് ഓഫീസർ", "en": "Civil Police Officer" },
+    { "id": "wcpo",  "level": "12", "ml": "വനിതാ സിവിൽ പോലീസ് ഓഫീസർ", "en": "Woman Civil Police Officer" },
+    { "id": "ceo",   "level": "12", "ml": "സിവിൽ എക്സൈസ് ഓഫീസർ", "en": "Civil Excise Officer" },
+    { "id": "wceo",  "level": "12", "ml": "വനിതാ സിവിൽ എക്സൈസ് ഓഫീസർ", "en": "Woman Civil Excise Officer" },
+    { "id": "bfo",   "level": "12", "ml": "ബീറ്റ് ഫോറസ്റ്റ് ഓഫീസർ", "en": "Beat Forest Officer" },
+    { "id": "fro",   "level": "12", "ml": "ഫയർ & റെസ്ക്യൂ ഓഫീസർ (ട്രെയിനി)", "en": "Fire & Rescue Officer (Trainee)" },
+    { "id": "p2",    "level": "12", "ml": "പ്ലസ് ടു തല പ്രാഥമിക പരീക്ഷ (പൊതു)", "en": "Plus Two Level Common Preliminary" },
+    { "id": "ldc",   "level": "10", "ml": "എൽ.ഡി. ക്ലർക്ക്", "en": "LD Clerk" },
+    { "id": "lgs",   "level": "10", "ml": "ലാസ്റ്റ് ഗ്രേഡ് സർവന്റ്സ്", "en": "Last Grade Servants" },
+    { "id": "vfa",   "level": "10", "ml": "വില്ലേജ് ഫീൽഡ് അസിസ്റ്റന്റ്", "en": "Village Field Assistant" },
+    { "id": "oa",    "level": "10", "ml": "ഓഫീസ് അറ്റൻഡന്റ്", "en": "Office Attendant" },
+    { "id": "p10",   "level": "10", "ml": "പത്താം തല പ്രാഥമിക പരീക്ഷ (പൊതു)", "en": "10th Level Common Preliminary" }
+  ]
+}

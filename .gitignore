@@ -1,0 +1,5 @@
+.beads/
+.claude/
+__pycache__/
+*.pyc
+.beads.gate.lock

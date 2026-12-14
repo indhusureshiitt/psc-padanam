@@ -1,0 +1,1056 @@
+<!DOCTYPE html>
+<html lang="ml">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>PSC പഠനം</title>
+  <meta name="description" content="കേരള PSC പ്ലസ് ടു, പത്താം തല പരീക്ഷകൾക്കുള്ള സൗജന്യ പഠന ആപ്പ്">
+  <meta name="theme-color" content="#0f172a">
+    <!-- iPhone: Add to Home Screen -->
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="PSC പഠനം">
+  <link rel="apple-touch-icon" href="data:image/png;base64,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">
+  <link rel="icon" href="data:image/png;base64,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">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Malayalam:wght@400;600;700&display=swap" rel="stylesheet">
+  <style>
+:root {
+  --bg: #f4f6fb; --card: #ffffff; --text: #0f172a; --muted: #64748b; --line: #e2e8f0;
+  --brand: #6d28d9; --brand2: #db2777; --ok: #16a34a; --okbg: #dcfce7; --bad: #dc2626; --badbg: #fee2e2;
+  --warn: #d97706; --chip: #eef2ff;
+  --tabh: 64px; --safe-b: env(safe-area-inset-bottom, 0px); --safe-t: env(safe-area-inset-top, 0px);
+  --fs: 1;
+  font-family: "Noto Sans Malayalam", "Nirmala UI", "Malayalam Sangam MN", "Kartika", system-ui, sans-serif;
+}
+@media (prefers-color-scheme: dark) {
+  :root { --bg: #0b1020; --card: #141a2e; --text: #e8ecf6; --muted: #94a3b8; --line: #26304a;
+    --okbg: #0f3d24; --badbg: #4a1515; --chip: #1e2546; }
+}
+* { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+html, body { margin: 0; height: 100%; background: var(--bg); color: var(--text); }
+body { font-size: calc(16px * var(--fs)); line-height: 1.6; overscroll-behavior-y: none; }
+a { color: inherit; }
+button { font: inherit; color: inherit; cursor: pointer; }
+input, select { font: inherit; }
+#app { min-height: 100%; }
+#view { padding: calc(var(--safe-t) + 12px) 16px calc(var(--tabh) + var(--safe-b) + 24px); max-width: 760px; margin: 0 auto; outline: none; }
+.loading { padding: 40vh 0; text-align: center; color: var(--muted); }
+
+/* Bottom tab bar */
+#tabbar { position: fixed; left: 0; right: 0; bottom: 0; z-index: 20; display: flex; justify-content: space-around;
+  height: calc(var(--tabh) + var(--safe-b)); padding-bottom: var(--safe-b);
+  background: color-mix(in srgb, var(--card) 92%, transparent); backdrop-filter: blur(12px); border-top: 1px solid var(--line); }
+#tabbar a { flex: 1; display: flex; flex-direction: column; align-items: center; justify-content: center; text-decoration: none;
+  font-size: 11px; color: var(--muted); gap: 2px; }
+#tabbar a .ic { font-size: 20px; line-height: 1; filter: grayscale(1); opacity: .7; }
+#tabbar a.on { color: var(--brand); font-weight: 700; }
+#tabbar a.on .ic { filter: none; opacity: 1; }
+body.immersive #tabbar { background: rgba(0,0,0,.55); border-top-color: rgba(255,255,255,.08); }
+body.immersive #tabbar a { color: #cbd5e1; }
+body.immersive #tabbar a.on { color: #fff; }
+body.hide-tabs #tabbar { display: none; }
+
+/* Generic */
+h1 { font-size: 1.5em; margin: 8px 0 4px; line-height: 1.3; }
+h2 { font-size: 1.15em; margin: 22px 0 10px; }
+h3 { font-size: 1em; margin: 0 0 6px; }
+.muted { color: var(--muted); }
+.small { font-size: .85em; }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 18px; padding: 16px; margin: 10px 0; }
+.grid { display: grid; gap: 10px; grid-template-columns: repeat(2, 1fr); }
+@media (min-width: 620px) { .grid.g3 { grid-template-columns: repeat(3, 1fr); } }
+.tile { display: block; text-decoration: none; background: var(--card); border: 1px solid var(--line); border-radius: 18px; padding: 14px; }
+.tile .big { font-size: 26px; }
+.tile b { display: block; margin-top: 4px; }
+.btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; border: 0; border-radius: 14px; padding: 12px 18px;
+  background: linear-gradient(135deg, var(--brand), var(--brand2)); color: #fff; font-weight: 700; text-decoration: none; min-height: 48px; }
+.btn.block { width: 100%; }
+.btn.ghost { background: var(--chip); color: var(--text); }
+.btn.danger { background: var(--bad); }
+.btn:disabled { opacity: .5; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+.row.between { justify-content: space-between; }
+.chip { display: inline-block; padding: 3px 10px; border-radius: 999px; background: var(--chip); font-size: .8em; }
+.hero { border-radius: 22px; padding: 18px; color: #fff; background: linear-gradient(135deg, #4c1d95, #be185d 70%, #f59e0b); }
+.hero .stats { display: flex; gap: 18px; margin-top: 10px; }
+.hero .stats div b { display: block; font-size: 1.6em; line-height: 1.1; }
+.bar { height: 8px; background: var(--line); border-radius: 99px; overflow: hidden; }
+.bar > i { display: block; height: 100%; background: linear-gradient(90deg, var(--brand), var(--brand2)); border-radius: 99px; }
+.list a, .list .li { display: flex; justify-content: space-between; align-items: center; gap: 10px; padding: 12px 4px; border-bottom: 1px solid var(--line); text-decoration: none; }
+.field { display: block; margin: 12px 0; }
+.field > span { display: block; font-weight: 600; margin-bottom: 4px; }
+.field select, .field input[type=number], .field input[type=time] { width: 100%; padding: 10px 12px; border-radius: 12px; border: 1px solid var(--line); background: var(--card); color: var(--text); }
+.switch { display: flex; align-items: center; justify-content: space-between; padding: 10px 0; }
+.days { display: flex; gap: 6px; flex-wrap: wrap; }
+.days label { flex: 1; min-width: 38px; text-align: center; padding: 8px 0; border-radius: 10px; background: var(--chip); }
+.days input { display: none; }
+.days label:has(input:checked) { background: var(--brand); color: #fff; }
+.notice { background: #fef3c7; color: #78350f; border-radius: 14px; padding: 10px 12px; font-size: .9em; }
+@media (prefers-color-scheme: dark) { .notice { background: #3b2a06; color: #fde68a; } }
+
+/* Toast */
+#toast { position: fixed; left: 50%; bottom: calc(var(--tabh) + var(--safe-b) + 16px); transform: translateX(-50%) translateY(20px);
+  background: #111827; color: #fff; padding: 10px 16px; border-radius: 12px; opacity: 0; transition: .25s; z-index: 50; pointer-events: none; max-width: 90vw; }
+#toast.show { opacity: 1; transform: translateX(-50%) translateY(0); }
+
+/* ===== Reels-style feed ===== */
+body.immersive { background: #000; }
+body.immersive #view { padding: 0; max-width: none; }
+.feed { height: 100dvh; overflow-y: scroll; scroll-snap-type: y mandatory; background: #000; -webkit-overflow-scrolling: touch; }
+.feed::-webkit-scrollbar { display: none; }
+.slide { height: 100dvh; scroll-snap-align: start; scroll-snap-stop: always; position: relative; display: flex; flex-direction: column;
+  padding: calc(var(--safe-t) + 56px) 16px calc(var(--tabh) + var(--safe-b) + 16px); color: #fff; overflow: hidden; }
+.slide .inner { max-width: 640px; width: 100%; margin: auto; overflow-y: auto; max-height: 100%; scrollbar-width: none; }
+.slide .inner::-webkit-scrollbar { display: none; }
+.slide.g0 { background: radial-gradient(120% 80% at 20% 0%, #4c1d95, #111827 70%); }
+.slide.g1 { background: radial-gradient(120% 80% at 80% 0%, #9d174d, #111827 70%); }
+.slide.g2 { background: radial-gradient(120% 80% at 20% 0%, #065f46, #0b1020 70%); }
+.slide.g3 { background: radial-gradient(120% 80% at 80% 0%, #1e3a8a, #0b1020 70%); }
+.slide.g4 { background: radial-gradient(120% 80% at 50% 0%, #9a3412, #111827 70%); }
+.slide.fact { background: radial-gradient(120% 80% at 50% 0%, #0e7490, #082f49 75%); }
+.feedtop { position: fixed; top: 0; left: 0; right: 0; z-index: 15; display: flex; align-items: center; justify-content: space-between;
+  padding: calc(var(--safe-t) + 10px) 14px 10px; color: #fff; background: linear-gradient(#000a, #0000); pointer-events: none; }
+.feedtop > * { pointer-events: auto; }
+.feedtop .pill { background: rgba(255,255,255,.16); padding: 4px 12px; border-radius: 999px; font-size: 13px; backdrop-filter: blur(8px); text-decoration: none; color: #fff; }
+.slide .tag { display: inline-block; font-size: 12px; padding: 3px 10px; border-radius: 999px; background: rgba(255,255,255,.16); margin-bottom: 10px; }
+.slide .qtext { font-size: 1.25em; font-weight: 700; line-height: 1.5; margin: 6px 0 16px; }
+.opts { display: grid; gap: 10px; }
+.opt { text-align: left; width: 100%; border: 1.5px solid rgba(255,255,255,.22); background: rgba(255,255,255,.08); color: #fff;
+  border-radius: 14px; padding: 12px 14px; display: flex; gap: 10px; align-items: flex-start; min-height: 50px; transition: transform .1s; }
+.opt:active { transform: scale(.98); }
+.opt .k { flex: none; width: 26px; height: 26px; border-radius: 50%; background: rgba(255,255,255,.16); display: grid; place-items: center; font-size: 13px; font-weight: 700; }
+.opt.right { background: rgba(22,163,74,.35); border-color: #4ade80; }
+.opt.wrong { background: rgba(220,38,38,.35); border-color: #f87171; }
+.opt[disabled] { cursor: default; }
+.explain { margin-top: 14px; background: rgba(0,0,0,.35); border-radius: 16px; padding: 14px; animation: rise .25s ease; }
+.explain h4 { margin: 0 0 6px; font-size: .95em; }
+.explain ul { margin: 6px 0 0; padding-left: 20px; }
+.explain li { margin: 3px 0; }
+@keyframes rise { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
+.toprow { display: flex; justify-content: space-between; align-items: flex-start; gap: 8px; }
+.side { display: flex; gap: 8px; flex: none; }
+.side button { background: rgba(255,255,255,.14); border: 0; color: #fff; width: 42px; height: 42px; border-radius: 50%; font-size: 18px; }
+.side button.on { background: #f59e0b; }
+.swipehint { text-align: center; margin-top: 16px; font-size: 13px; opacity: .7; animation: bob 1.6s infinite; }
+@keyframes bob { 50% { transform: translateY(-5px); } }
+.fact .big { font-size: 2.6em; }
+.fact .ftext { font-size: 1.2em; font-weight: 600; line-height: 1.6; }
+.burst { position: absolute; inset: 0; display: grid; place-items: center; pointer-events: none; font-size: 90px; animation: pop .7s ease forwards; }
+@keyframes pop { 0% { opacity: 0; transform: scale(.4); } 30% { opacity: 1; transform: scale(1.1); } 100% { opacity: 0; transform: scale(1.4); } }
+
+/* ===== Mock test ===== */
+.mockbar { position: sticky; top: 0; z-index: 10; display: flex; justify-content: space-between; align-items: center; gap: 8px;
+  background: var(--card); border-bottom: 1px solid var(--line); margin: -12px -16px 12px; padding: calc(var(--safe-t) + 10px) 16px 10px; }
+.timer { font-variant-numeric: tabular-nums; font-weight: 700; font-size: 1.15em; padding: 4px 12px; border-radius: 10px; background: var(--chip); }
+.timer.low { background: var(--badbg); color: var(--bad); animation: blink 1s infinite; }
+@keyframes blink { 50% { opacity: .6; } }
+.mq .qtext { font-size: 1.12em; font-weight: 600; margin: 6px 0 14px; }
+.mopt { width: 100%; text-align: left; display: flex; gap: 10px; align-items: flex-start; border: 1.5px solid var(--line); background: var(--card);
+  border-radius: 14px; padding: 12px 14px; margin: 8px 0; min-height: 50px; }
+.mopt .k { flex: none; width: 28px; height: 28px; border-radius: 50%; border: 1.5px solid var(--muted); display: grid; place-items: center; font-size: 13px; font-weight: 700; }
+.mopt.sel { border-color: var(--brand); background: var(--chip); }
+.mopt.sel .k { background: var(--brand); border-color: var(--brand); color: #fff; }
+.mopt.right { border-color: var(--ok); background: var(--okbg); }
+.mopt.wrong { border-color: var(--bad); background: var(--badbg); }
+.palette { display: grid; grid-template-columns: repeat(auto-fill, minmax(40px, 1fr)); gap: 6px; }
+.palette button { aspect-ratio: 1; border-radius: 10px; border: 1px solid var(--line); background: var(--card); font-size: 13px; }
+.palette .ans { background: var(--ok); color: #fff; border-color: var(--ok); }
+.palette .mark { background: var(--warn); color: #fff; border-color: var(--warn); }
+.palette .cur { outline: 2.5px solid var(--brand); outline-offset: 1px; }
+.legend { display: flex; gap: 12px; flex-wrap: wrap; font-size: .8em; color: var(--muted); margin: 8px 0; }
+.legend i { display: inline-block; width: 12px; height: 12px; border-radius: 3px; vertical-align: -1px; margin-right: 4px; border: 1px solid var(--line); }
+.scorebig { font-size: 3em; font-weight: 800; line-height: 1; }
+table.marks { width: 100%; border-collapse: collapse; font-size: .92em; }
+table.marks th, table.marks td { text-align: left; padding: 8px 6px; border-bottom: 1px solid var(--line); }
+table.marks td.n, table.marks th.n { text-align: right; font-variant-numeric: tabular-nums; }
+.review .rq { border-bottom: 1px solid var(--line); padding: 12px 0; }
+.st-ok { color: var(--ok); font-weight: 700; } .st-bad { color: var(--bad); font-weight: 700; } .st-skip { color: var(--muted); font-weight: 700; }
+.sheet { position: fixed; inset: 0; background: rgba(0,0,0,.5); z-index: 40; display: flex; align-items: flex-end; }
+.sheet > div { background: var(--bg); width: 100%; max-height: 80dvh; overflow: auto; border-radius: 22px 22px 0 0; padding: 18px 16px calc(var(--safe-b) + 18px); }
+.note-body p { margin: 8px 0; }
+.note-body ul { padding-left: 20px; }
+.note-body li { margin: 4px 0; }
+
+</style>
+</head>
+<body>
+  <div id="app">
+    <main id="view" tabindex="-1"><div class="loading">ലോഡ് ചെയ്യുന്നു…</div></main>
+    <nav id="tabbar" aria-label="പ്രധാന മെനു">
+      <a href="#/home" data-tab="home"><span class="ic">🏠</span><span>ഹോം</span></a>
+      <a href="#/feed" data-tab="feed"><span class="ic">⚡</span><span>ഫീഡ്</span></a>
+      <a href="#/study" data-tab="study"><span class="ic">📚</span><span>പഠനം</span></a>
+      <a href="#/mock" data-tab="mock"><span class="ic">⏱️</span><span>മോക്ക്</span></a>
+      <a href="#/settings" data-tab="settings"><span class="ic">⚙️</span><span>ക്രമീകരണം</span></a>
+    </nav>
+  </div>
+  <div id="toast" role="status" aria-live="polite"></div>
+  <script>window.__PSC_DATA__ = {"exams": {"_note": "pattern = approximate number of questions per subject out of 100, based on Kerala PSC preliminary syllabi. 10th level official split: GK+Current affairs+Renaissance 60, Science 20, Maths & Mental ability 20.", "subjects": {"history": {"ml": "ഇന്ത്യാ ചരിത്രം", "icon": "🏛️"}, "renaissance": {"ml": "കേരള നവോത്ഥാനം", "icon": "🪔"}, "geography": {"ml": "ഭൂമിശാസ്ത്രം", "icon": "🌏"}, "economics": {"ml": "സാമ്പത്തിക ശാസ്ത്രം", "icon": "💰"}, "constitution": {"ml": "ഇന്ത്യൻ ഭരണഘടന", "icon": "⚖️"}, "civics": {"ml": "പൗരധർമ്മം & നിയമങ്ങൾ", "icon": "🏢"}, "arts": {"ml": "കല, സാഹിത്യം, കായികം", "icon": "🎭"}, "computer": {"ml": "കമ്പ്യൂട്ടർ", "icon": "💻"}, "current": {"ml": "ആനുകാലികം", "icon": "📰"}, "biology": {"ml": "ജീവശാസ്ത്രം & ആരോഗ്യം", "icon": "🧬"}, "physics": {"ml": "ഭൗതികശാസ്ത്രം", "icon": "🔭"}, "chemistry": {"ml": "രസതന്ത്രം", "icon": "⚗️"}, "maths": {"ml": "ഗണിതം", "icon": "➗"}, "mental": {"ml": "മാനസിക ശേഷി", "icon": "🧩"}, "english": {"ml": "ഇംഗ്ലീഷ്", "icon": "🔤"}, "malayalam": {"ml": "മലയാളം", "icon": "✍️"}}, "levels": {"12": {"ml": "പ്ലസ് ടു തലം", "pattern": {"history": 10, "renaissance": 8, "geography": 7, "economics": 5, "constitution": 8, "civics": 6, "arts": 3, "computer": 3, "current": 10, "biology": 8, "physics": 6, "chemistry": 6, "maths": 12, "mental": 8}}, "10": {"ml": "പത്താം തലം", "pattern": {"history": 12, "renaissance": 10, "geography": 9, "economics": 5, "constitution": 7, "civics": 3, "arts": 4, "current": 10, "biology": 10, "physics": 5, "chemistry": 5, "maths": 12, "mental": 8}}}, "exams": [{"id": "cpo", "level": "12", "ml": "സിവിൽ പോലീസ് ഓഫീസർ", "en": "Civil Police Officer"}, {"id": "wcpo", "level": "12", "ml": "വനിതാ സിവിൽ പോലീസ് ഓഫീസർ", "en": "Woman Civil Police Officer"}, {"id": "ceo", "level": "12", "ml": "സിവിൽ എക്സൈസ് ഓഫീസർ", "en": "Civil Excise Officer"}, {"id": "wceo", "level": "12", "ml": "വനിതാ സിവിൽ എക്സൈസ് ഓഫീസർ", "en": "Woman Civil Excise Officer"}, {"id": "bfo", "level": "12", "ml": "ബീറ്റ് ഫോറസ്റ്റ് ഓഫീസർ", "en": "Beat Forest Officer"}, {"id": "fro", "level": "12", "ml": "ഫയർ & റെസ്ക്യൂ ഓഫീസർ (ട്രെയിനി)", "en": "Fire & Rescue Officer (Trainee)"}, {"id": "p2", "level": "12", "ml": "പ്ലസ് ടു തല പ്രാഥമിക പരീക്ഷ (പൊതു)", "en": "Plus Two Level Common Preliminary"}, {"id": "ldc", "level": "10", "ml": "എൽ.ഡി. ക്ലർക്ക്", "en": "LD Clerk"}, {"id": "lgs", "level": "10", "ml": "ലാസ്റ്റ് ഗ്രേഡ് സർവന്റ്സ്", "en": "Last Grade Servants"}, {"id": "vfa", "level": "10", "ml": "വില്ലേജ് ഫീൽഡ് അസിസ്റ്റന്റ്", "en": "Village Field Assistant"}, {"id": "oa", "level": "10", "ml": "ഓഫീസ് അറ്റൻഡന്റ്", "en": "Office Attendant"}, {"id": "p10", "level": "10", "ml": "പത്താം തല പ്രാഥമിക പരീക്ഷ (പൊതു)", "en": "10th Level Common Preliminary"}]}, "questions": [{"id": "h1", "s": "history", "q": "ഇന്ത്യൻ നാഷണൽ കോൺഗ്രസ് രൂപീകരിച്ച വർഷം?", "o": ["1857", "1885", "1905", "1920"], "a": 1, "ex": "1885 ഡിസംബർ 28-ന് ബോംബെയിലെ ഗോകുൽദാസ് തേജ്പാൽ സംസ്കൃത കോളേജിൽ വെച്ചാണ് കോൺഗ്രസ് രൂപീകരിച്ചത്. എ.ഒ. ഹ്യൂം ആണ് സ്ഥാപകൻ.", "rel": ["ആദ്യ പ്രസിഡന്റ്: ഡബ്ല്യു.സി. ബാനർജി", "ആദ്യ സമ്മേളനത്തിൽ 72 പ്രതിനിധികൾ", "കോൺഗ്രസിന്റെ ആദ്യ വനിതാ പ്രസിഡന്റ്: ആനി ബസന്റ് (1917)", "ആദ്യ ഇന്ത്യൻ വനിതാ പ്രസിഡന്റ്: സരോജിനി നായിഡു (1925)"]}, {"id": "h2", "s": "history", "q": "ജാലിയൻവാലാബാഗ് കൂട്ടക്കൊല നടന്ന വർഷം?", "o": ["1917", "1919", "1921", "1930"], "a": 1, "ex": "1919 ഏപ്രിൽ 13-ന് (ബൈശാഖി ദിനം) പഞ്ചാബിലെ അമൃത്സറിൽ ജനറൽ ഡയറിന്റെ ഉത്തരവിൽ നിരായുധരായ ജനങ്ങൾക്കു നേരെ വെടിവെച്ചു. റൗലറ്റ് നിയമത്തിനെതിരായ പ്രതിഷേധമായിരുന്നു പശ്ചാത്തലം.", "rel": ["പ്രതിഷേധിച്ച് ടാഗോർ 'സർ' പദവി ഉപേക്ഷിച്ചു", "അന്വേഷണത്തിന് ഹണ്ടർ കമ്മീഷൻ", "ഡയറിനെ വധിച്ചത്: ഉദ്ധം സിംഗ് (1940, ലണ്ടൻ)", "ഗാന്ധിജി കൈസർ-ഇ-ഹിന്ദ് പദവി തിരിച്ചു നൽകി"]}, {"id": "h3", "s": "history", "q": "ഗാന്ധിജി ദണ്ഡി യാത്ര ആരംഭിച്ചത് എവിടെ നിന്ന്?", "o": ["വാർധ", "സബർമതി ആശ്രമം", "പോർബന്തർ", "ചമ്പാരൻ"], "a": 1, "ex": "1930 മാർച്ച് 12-ന് 78 അനുയായികളോടൊപ്പം സബർമതി ആശ്രമത്തിൽ നിന്ന് ആരംഭിച്ചു. ഏപ്രിൽ 6-ന് ദണ്ഡി കടപ്പുറത്ത് ഉപ്പ് നിയമം ലംഘിച്ചു. സിവിൽ നിയമലംഘന പ്രസ്ഥാനത്തിന്റെ തുടക്കം.", "rel": ["ദൂരം ഏകദേശം 390 കി.മീ, 24 ദിവസം", "കേരളത്തിൽ ഉപ്പുസത്യാഗ്രഹം: പയ്യന്നൂർ (കെ. കേളപ്പൻ നേതൃത്വം)", "ഗാന്ധി-ഇർവിൻ ഉടമ്പടി: 1931"]}, {"id": "h4", "s": "history", "q": "ക്വിറ്റ് ഇന്ത്യാ സമരം ആരംഭിച്ച വർഷം?", "o": ["1930", "1939", "1942", "1946"], "a": 2, "ex": "1942 ഓഗസ്റ്റ് 8-ന് ബോംബെയിലെ ഗോവാലിയ ടാങ്ക് മൈതാനത്ത് (ഓഗസ്റ്റ് ക്രാന്തി മൈതാനം) ചേർന്ന കോൺഗ്രസ് സമ്മേളനമാണ് പ്രമേയം പാസാക്കിയത്. ഗാന്ധിജി 'പ്രവർത്തിക്കുക അല്ലെങ്കിൽ മരിക്കുക' എന്ന് ആഹ്വാനം ചെയ്തു.", "rel": ["ഓഗസ്റ്റ് 9: ക്വിറ്റ് ഇന്ത്യാ ദിനം", "'ക്വിറ്റ് ഇന്ത്യ' എന്ന പദം രൂപപ്പെടുത്തിയത്: യൂസഫ് മെഹ്റലി", "കേരളത്തിൽ: കീഴരിയൂർ ബോംബ് കേസ്"]}, {"id": "h5", "s": "history", "q": "1857-ലെ ഒന്നാം സ്വാതന്ത്ര്യ സമരം ആരംഭിച്ചത് എവിടെ?", "o": ["മീററ്റ്", "ഡൽഹി", "ലഖ്നൗ", "കാൺപൂർ"], "a": 0, "ex": "1857 മേയ് 10-ന് മീററ്റിലെ ശിപായിമാരാണ് കലാപം ആരംഭിച്ചത്. തുടർന്ന് അവർ ഡൽഹിയിലെത്തി ബഹദൂർ ഷാ സഫറിനെ ചക്രവർത്തിയായി പ്രഖ്യാപിച്ചു.", "rel": ["ആദ്യ രക്തസാക്ഷി: മംഗൽ പാണ്ഡെ (ബാരക്പൂർ, 1857 മാർച്ച് 29)", "ഝാൻസി: റാണി ലക്ഷ്മീബായ്", "കാൺപൂർ: നാനാ സാഹിബ്", "'ഒന്നാം സ്വാതന്ത്ര്യ സമരം' എന്ന് വിശേഷിപ്പിച്ചത്: വി.ഡി. സവർക്കർ"]}, {"id": "h6", "s": "history", "q": "'ഇന്ത്യയുടെ വന്ദ്യവയോധികൻ' (Grand Old Man of India) എന്നറിയപ്പെടുന്നത്?", "o": ["ഗോപാലകൃഷ്ണ ഗോഖലെ", "ദാദാഭായ് നവറോജി", "ബാലഗംഗാധര തിലകൻ", "സുരേന്ദ്രനാഥ് ബാനർജി"], "a": 1, "ex": "ദാദാഭായ് നവറോജി ബ്രിട്ടീഷ് ഭരണം ഇന്ത്യയുടെ സമ്പത്ത് ചോർത്തുന്നു എന്ന 'ചോർച്ചാ സിദ്ധാന്തം' (Drain Theory) അവതരിപ്പിച്ചു. ബ്രിട്ടീഷ് പാർലമെന്റ് അംഗമായ ആദ്യ ഇന്ത്യക്കാരൻ.", "rel": ["കൃതി: Poverty and Un-British Rule in India", "ഇന്ത്യയിൽ ആദ്യമായി ദേശീയ വരുമാനം കണക്കാക്കി", "മൂന്ന് തവണ കോൺഗ്രസ് പ്രസിഡന്റ്"]}, {"id": "h7", "s": "history", "q": "പ്ലാസി യുദ്ധം നടന്ന വർഷം?", "o": ["1757", "1764", "1761", "1799"], "a": 0, "ex": "1757-ൽ റോബർട്ട് ക്ലൈവിന്റെ നേതൃത്വത്തിൽ ഈസ്റ്റ് ഇന്ത്യാ കമ്പനി ബംഗാൾ നവാബ് സിറാജ്-ഉദ്-ദൗളയെ പരാജയപ്പെടുത്തി. ഇന്ത്യയിൽ ബ്രിട്ടീഷ് ആധിപത്യത്തിന്റെ തുടക്കം.", "rel": ["ബക്സാർ യുദ്ധം: 1764", "മൂന്നാം പാനിപ്പത്ത് യുദ്ധം: 1761", "നാലാം മൈസൂർ യുദ്ധം (ടിപ്പുവിന്റെ മരണം): 1799"]}, {"id": "h8", "s": "history", "q": "ഒന്നാം പാനിപ്പത്ത് യുദ്ധത്തിൽ ബാബർ പരാജയപ്പെടുത്തിയത് ആരെ?", "o": ["റാണാ സംഗ", "ഇബ്രാഹിം ലോദി", "ഹേമു", "ഷേർഷാ"], "a": 1, "ex": "1526-ൽ ബാബർ ഇബ്രാഹിം ലോദിയെ തോൽപ്പിച്ച് ഇന്ത്യയിൽ മുഗൾ സാമ്രാജ്യം സ്ഥാപിച്ചു. ദില്ലി സുൽത്താനേറ്റിന്റെ അവസാനം.", "rel": ["രണ്ടാം പാനിപ്പത്ത് (1556): അക്ബർ x ഹേമു", "മൂന്നാം പാനിപ്പത്ത് (1761): അഹമ്മദ് ഷാ അബ്ദാലി x മറാത്തർ", "ബാബറിന്റെ ആത്മകഥ: ബാബർനാമ (തുസുക്-ഇ-ബാബരി)"]}, {"id": "h9", "s": "history", "q": "1905-ൽ ബംഗാൾ വിഭജനം നടപ്പാക്കിയ വൈസ്രോയി?", "o": ["റിപ്പൺ പ്രഭു", "കഴ്സൺ പ്രഭു", "മിന്റോ പ്രഭു", "ഡൽഹൗസി പ്രഭു"], "a": 1, "ex": "കഴ്സൺ പ്രഭു 1905-ൽ ബംഗാൾ വിഭജിച്ചു. ഇതിനെതിരെ സ്വദേശി പ്രസ്ഥാനം ശക്തമായി. 1911-ൽ ഹാർഡിഞ്ച് II വിഭജനം റദ്ദാക്കി.", "rel": ["വിഭജന ദിനം (ഒക്ടോബർ 16) വിലാപ ദിനമായി ആചരിച്ചു", "1911-ൽ തലസ്ഥാനം കൊൽക്കത്തയിൽ നിന്ന് ഡൽഹിയിലേക്ക് മാറ്റി", "ഇന്ത്യയിൽ തദ്ദേശ സ്വയംഭരണത്തിന്റെ പിതാവ്: റിപ്പൺ പ്രഭു"]}, {"id": "h10", "s": "history", "q": "'സ്വരാജ് എന്റെ ജന്മാവകാശമാണ്, ഞാനത് നേടുക തന്നെ ചെയ്യും' എന്ന് പ്രഖ്യാപിച്ചത്?", "o": ["ബാലഗംഗാധര തിലകൻ", "ലാലാ ലജ്പത് റായ്", "ഭഗത് സിംഗ്", "സുഭാഷ് ചന്ദ്രബോസ്"], "a": 0, "ex": "ലോകമാന്യ ബാലഗംഗാധര തിലകന്റെ പ്രസിദ്ധമായ മുദ്രാവാക്യം. 'ഇന്ത്യൻ അശാന്തിയുടെ പിതാവ്' എന്ന് ബ്രിട്ടീഷുകാർ വിളിച്ചു.", "rel": ["തിലകന്റെ പത്രങ്ങൾ: കേസരി (മറാത്തി), മറാത്ത (ഇംഗ്ലീഷ്)", "ഗണേശോത്സവം, ശിവാജി ഉത്സവം ജനകീയമാക്കി", "ലാൽ-ബാൽ-പാൽ: ലാലാ ലജ്പത് റായ്, ബാലഗംഗാധര തിലകൻ, ബിപിൻ ചന്ദ്രപാൽ"]}, {"id": "h11", "s": "history", "q": "സതി നിരോധിച്ച ഗവർണർ ജനറൽ?", "o": ["വാറൻ ഹേസ്റ്റിംഗ്സ്", "കോൺവാലിസ്", "വില്യം ബെന്റിക്", "ഡൽഹൗസി"], "a": 2, "ex": "1829-ൽ വില്യം ബെന്റിക് പ്രഭു സതി നിരോധിച്ചു. ഇതിനായി ശക്തമായി പ്രവർത്തിച്ചത് രാജാ റാംമോഹൻ റോയ് ആണ്.", "rel": ["രാജാ റാംമോഹൻ റോയ്: 'ഇന്ത്യൻ നവോത്ഥാനത്തിന്റെ പിതാവ്', ബ്രഹ്മസമാജം (1828)", "ദത്തവകാശ നിരോധന നയം: ഡൽഹൗസി", "ശാശ്വത ഭൂനികുതി വ്യവസ്ഥ: കോൺവാലിസ്"]}, {"id": "h12", "s": "history", "q": "ഹാരപ്പൻ സംസ്കാരത്തിലെ കപ്പൽനിർമ്മാണശാല (ഡോക്ക്‌യാർഡ്) കണ്ടെത്തിയ സ്ഥലം?", "o": ["മോഹൻജൊദാരോ", "കാലിബംഗൻ", "ലോഥൽ", "ഹാരപ്പ"], "a": 2, "ex": "ഗുജറാത്തിലെ ലോഥലിലാണ് ഡോക്ക്‌യാർഡ് കണ്ടെത്തിയത്. ഹാരപ്പൻ ജനതയുടെ കടൽ വ്യാപാരത്തിന് തെളിവാണിത്.", "rel": ["മഹാസ്നാനഘട്ടം (Great Bath): മോഹൻജൊദാരോ", "ഉഴുതുമറിച്ച വയൽ: കാലിബംഗൻ (രാജസ്ഥാൻ)", "ഹാരപ്പ ആദ്യം കണ്ടെത്തിയത്: ദയാറാം സാഹ്നി (1921)"]}, {"id": "h13", "s": "history", "q": "ശ്രീബുദ്ധൻ ആദ്യ പ്രഭാഷണം (ധർമ്മചക്രപ്രവർത്തനം) നടത്തിയ സ്ഥലം?", "o": ["ബോധ്ഗയ", "ലുംബിനി", "സാരനാഥ്", "കുശിനഗരം"], "a": 2, "ex": "ബോധോദയത്തിന് ശേഷം ബുദ്ധൻ ആദ്യമായി പ്രഭാഷണം നടത്തിയത് സാരനാഥിലെ മാൻതോട്ടത്തിലാണ്.", "rel": ["ജനനം: ലുംബിനി (നേപ്പാൾ)", "ബോധോദയം: ബോധ്ഗയ (ബിഹാർ)", "മഹാപരിനിർവാണം: കുശിനഗരം", "ഇന്ത്യയുടെ ദേശീയ ചിഹ്നം: സാരനാഥിലെ അശോക സ്തംഭം"]}, {"id": "h14", "s": "history", "q": "ഗാന്ധിജി ഇന്ത്യയിൽ നടത്തിയ ആദ്യ സത്യാഗ്രഹം?", "o": ["ഖേദ", "അഹമ്മദാബാദ് മിൽ സമരം", "ചമ്പാരൻ", "ബർദോളി"], "a": 2, "ex": "1917-ൽ ബിഹാറിലെ ചമ്പാരനിൽ നീലം കർഷകർക്കു വേണ്ടിയാണ് ഗാന്ധിജി ഇന്ത്യയിലെ ആദ്യ സത്യാഗ്രഹം നടത്തിയത്.", "rel": ["ആദ്യ നിരാഹാര സമരം: അഹമ്മദാബാദ് മിൽ സമരം (1918)", "ഖേദ സത്യാഗ്രഹം: 1918", "ഗാന്ധിജി ദക്ഷിണാഫ്രിക്കയിൽ നിന്ന് മടങ്ങിയത്: 1915 ജനുവരി 9 (പ്രവാസി ഭാരതീയ ദിനം)"]}, {"id": "h15", "s": "history", "q": "'ഡൽഹി ചലോ' എന്ന് ആഹ്വാനം ചെയ്തത്?", "o": ["ജവഹർലാൽ നെഹ്റു", "സുഭാഷ് ചന്ദ്രബോസ്", "ഭഗത് സിംഗ്", "ചന്ദ്രശേഖർ ആസാദ്"], "a": 1, "ex": "ഇന്ത്യൻ നാഷണൽ ആർമിയുടെ (INA) നേതാവായ സുഭാഷ് ചന്ദ്രബോസിന്റെ ആഹ്വാനം. 'ജയ് ഹിന്ദ്', 'എനിക്ക് രക്തം തരൂ, ഞാൻ നിങ്ങൾക്ക് സ്വാതന്ത്ര്യം തരാം' എന്നിവയും അദ്ദേഹത്തിന്റേതാണ്.", "rel": ["നേതാജി ഫോർവേഡ് ബ്ലോക്ക് സ്ഥാപിച്ചു (1939)", "INA-യിലെ വനിതാ വിഭാഗം: ഝാൻസി റാണി റെജിമെന്റ് (ക്യാപ്റ്റൻ ലക്ഷ്മി)", "ഗാന്ധിജിയെ 'രാഷ്ട്രപിതാവ്' എന്ന് ആദ്യം വിളിച്ചത്: സുഭാഷ് ചന്ദ്രബോസ്"]}, {"id": "h16", "s": "history", "q": "സൈമൺ കമ്മീഷൻ ഇന്ത്യയിലെത്തിയ വർഷം?", "o": ["1919", "1927", "1928", "1935"], "a": 2, "ex": "1928-ൽ സൈമൺ കമ്മീഷൻ ഇന്ത്യയിലെത്തി. ഇന്ത്യക്കാരായ അംഗങ്ങൾ ഇല്ലാത്തതിനാൽ 'സൈമൺ ഗോ ബാക്ക്' മുദ്രാവാക്യത്തോടെ ബഹിഷ്കരിച്ചു. (1927-ൽ നിയമിച്ചു, 1928-ൽ എത്തി.)", "rel": ["ലാഹോറിലെ പ്രതിഷേധത്തിൽ ലാത്തിയടിയേറ്റ് ലാലാ ലജ്പത് റായ് മരിച്ചു", "ലാലാ ലജ്പത് റായ്: 'പഞ്ചാബ് കേസരി'", "പ്രതികരണമായി നെഹ്റു റിപ്പോർട്ട് (1928)"]}, {"id": "r1", "s": "renaissance", "q": "'ഒരു ജാതി, ഒരു മതം, ഒരു ദൈവം മനുഷ്യന്' എന്ന് പറഞ്ഞത്?", "o": ["ചട്ടമ്പി സ്വാമികൾ", "ശ്രീനാരായണ ഗുരു", "അയ്യങ്കാളി", "സഹോദരൻ അയ്യപ്പൻ"], "a": 1, "ex": "ശ്രീനാരായണ ഗുരുവിന്റെ പ്രസിദ്ധമായ സന്ദേശം. ജാതിവ്യവസ്ഥയ്ക്കെതിരെ ശക്തമായി പ്രവർത്തിച്ചു.", "rel": ["'മതമേതായാലും മനുഷ്യൻ നന്നായാൽ മതി'", "'വിദ്യകൊണ്ട് പ്രബുദ്ധരാകുവിൻ, സംഘടനകൊണ്ട് ശക്തരാകുവിൻ'", "ജനനം: 1856, ചെമ്പഴന്തി", "സമാധി: 1928, ശിവഗിരി"]}, {"id": "r2", "s": "renaissance", "q": "ശ്രീനാരായണ ഗുരു അരുവിപ്പുറത്ത് ശിവപ്രതിഷ്ഠ നടത്തിയ വർഷം?", "o": ["1888", "1903", "1856", "1912"], "a": 0, "ex": "1888-ൽ നെയ്യാറ്റിൻകരയ്ക്കടുത്ത് അരുവിപ്പുറത്ത് ഗുരു ശിവപ്രതിഷ്ഠ നടത്തി. 'ഇത് നമ്മുടെ ശിവൻ' എന്ന് പറഞ്ഞ് സവർണ മേധാവിത്വത്തെ വെല്ലുവിളിച്ചു.", "rel": ["ആദ്യമായി കണ്ണാടി പ്രതിഷ്ഠ: കളവങ്കോടം (1927)", "ശിവഗിരി മഠം: 1904", "ആലുവ അദ്വൈതാശ്രമം: 1913, സർവമത സമ്മേളനം: 1924"]}, {"id": "r3", "s": "renaissance", "q": "SNDP യോഗം രൂപീകരിച്ച വർഷം?", "o": ["1888", "1903", "1907", "1914"], "a": 1, "ex": "ശ്രീനാരായണ ധർമ്മ പരിപാലന യോഗം 1903 മേയ് 15-ന് രൂപീകരിച്ചു. ഡോ. പല്പുവിന്റെ ശ്രമഫലമായാണ് രൂപീകരണം.", "rel": ["ആദ്യ പ്രസിഡന്റ്: ശ്രീനാരായണ ഗുരു", "ആദ്യ ജനറൽ സെക്രട്ടറി: കുമാരനാശാൻ", "മുഖപത്രം: വിവേകോദയം"]}, {"id": "r4", "s": "renaissance", "q": "സാധുജന പരിപാലന സംഘം സ്ഥാപിച്ചത്?", "o": ["പൊയ്കയിൽ യോഹന്നാൻ", "അയ്യങ്കാളി", "പണ്ഡിറ്റ് കറുപ്പൻ", "വാഗ്ഭടാനന്ദൻ"], "a": 1, "ex": "അയ്യങ്കാളി 1907-ൽ സാധുജന പരിപാലന സംഘം സ്ഥാപിച്ചു. പൊതുവഴിയിൽ സഞ്ചരിക്കാനും വിദ്യാഭ്യാസത്തിനുമുള്ള അവകാശത്തിനായി പോരാടി.", "rel": ["വില്ലുവണ്ടി യാത്ര: 1893", "കല്ലുമാല സമരം (പെരിനാട് ലഹള): 1915", "കേരളത്തിലെ ആദ്യ കർഷകത്തൊഴിലാളി സമരം നയിച്ചു", "ശ്രീമൂലം പ്രജാസഭാംഗമായി (1911)"]}, {"id": "r5", "s": "renaissance", "q": "വൈക്കം സത്യാഗ്രഹം ആരംഭിച്ച വർഷം?", "o": ["1921", "1924", "1931", "1936"], "a": 1, "ex": "1924 മാർച്ച് 30-ന് ആരംഭിച്ചു. വൈക്കം ക്ഷേത്രത്തിനു ചുറ്റുമുള്ള വഴികളിൽ എല്ലാ ജാതിക്കാർക്കും സഞ്ചാര സ്വാതന്ത്ര്യത്തിനായിരുന്നു സമരം. 603 ദിവസം നീണ്ടു നിന്നു.", "rel": ["പ്രധാന നേതാവ്: ടി.കെ. മാധവൻ", "ഗാന്ധിജി വൈക്കം സന്ദർശിച്ചു (1925)", "'വൈക്കം വീരർ': ഇ.വി. രാമസ്വാമി നായ്ക്കർ (പെരിയാർ)", "സവർണ ജാഥ നയിച്ചത്: മന്നത്ത് പത്മനാഭൻ"]}, {"id": "r6", "s": "renaissance", "q": "'കേരള ഗാന്ധി' എന്നറിയപ്പെടുന്നത്?", "o": ["കെ. കേളപ്പൻ", "ടി.കെ. മാധവൻ", "എ.കെ. ഗോപാലൻ", "മന്നത്ത് പത്മനാഭൻ"], "a": 0, "ex": "കെ. കേളപ്പൻ. 1931-ലെ ഗുരുവായൂർ സത്യാഗ്രഹത്തിന്റെ നേതാവ്. പയ്യന്നൂരിലെ ഉപ്പുസത്യാഗ്രഹത്തിനും നേതൃത്വം നൽകി.", "rel": ["ഗുരുവായൂർ സത്യാഗ്രഹം: 1931-32", "വളണ്ടിയർ ക്യാപ്റ്റൻ: എ.കെ. ഗോപാലൻ", "NSS-ന്റെ ആദ്യ പ്രസിഡന്റ്: കെ. കേളപ്പൻ"]}, {"id": "r7", "s": "renaissance", "q": "ക്ഷേത്രപ്രവേശന വിളംബരം പുറപ്പെടുവിച്ചത്?", "o": ["സ്വാതി തിരുനാൾ", "ശ്രീമൂലം തിരുനാൾ", "ശ്രീ ചിത്തിര തിരുനാൾ", "റാണി സേതുലക്ഷ്മി ബായ്"], "a": 2, "ex": "1936 നവംബർ 12-ന് തിരുവിതാംകൂർ മഹാരാജാവ് ശ്രീ ചിത്തിര തിരുനാൾ ബാലരാമവർമ്മ ക്ഷേത്രപ്രവേശന വിളംബരം പുറപ്പെടുവിച്ചു. എല്ലാ ഹിന്ദുക്കൾക്കും സർക്കാർ ക്ഷേത്രങ്ങളിൽ പ്രവേശനം ലഭിച്ചു.", "rel": ["അന്നത്തെ ദിവാൻ: സി.പി. രാമസ്വാമി അയ്യർ", "'ആധുനിക ഇന്ത്യയിലെ അത്ഭുതം' എന്ന് ഗാന്ധിജി വിശേഷിപ്പിച്ചു", "നവംബർ 12: ക്ഷേത്രപ്രവേശന വിളംബര ദിനം"]}, {"id": "r8", "s": "renaissance", "q": "'വേദാധികാര നിരൂപണം' എന്ന കൃതി രചിച്ചത്?", "o": ["ശ്രീനാരായണ ഗുരു", "ചട്ടമ്പി സ്വാമികൾ", "വാഗ്ഭടാനന്ദൻ", "ബ്രഹ്മാനന്ദ ശിവയോഗി"], "a": 1, "ex": "ചട്ടമ്പി സ്വാമികൾ. എല്ലാവർക്കും വേദം പഠിക്കാൻ അധികാരമുണ്ടെന്ന് സ്ഥാപിക്കുന്ന കൃതി.", "rel": ["മറ്റ് കൃതികൾ: പ്രാചീന മലയാളം, ക്രിസ്തുമതച്ഛേദനം", "ബാല്യകാല നാമം: അയ്യപ്പൻ (കുഞ്ഞൻ)", "ജനനം: കൊല്ലൂർ (കണ്ണമ്മൂല), 1853", "സമാധി: പന്മന (1924)"]}, {"id": "r9", "s": "renaissance", "q": "വൈകുണ്ഠ സ്വാമികൾ സ്ഥാപിച്ച സംഘടന?", "o": ["സമത്വ സമാജം", "ആത്മവിദ്യാ സംഘം", "പ്രത്യക്ഷ രക്ഷാ ദൈവസഭ", "സഹോദര സംഘം"], "a": 0, "ex": "1836-ൽ വൈകുണ്ഠ സ്വാമികൾ സമത്വ സമാജം സ്ഥാപിച്ചു. കേരളത്തിലെ ആദ്യ സാമൂഹ്യ പരിഷ്കരണ സംഘടനയായി കണക്കാക്കുന്നു.", "rel": ["യഥാർത്ഥ പേര്: മുടിചൂടും പെരുമാൾ (മുത്തുക്കുട്ടി)", "ബ്രിട്ടീഷ് ഭരണത്തെ 'വെൺനീചഭരണം' എന്ന് വിശേഷിപ്പിച്ചു", "പ്രത്യക്ഷ രക്ഷാ ദൈവസഭ: പൊയ്കയിൽ യോഹന്നാൻ"]}, {"id": "r10", "s": "renaissance", "q": "നായർ സർവീസ് സൊസൈറ്റി (NSS) സ്ഥാപിച്ചത്?", "o": ["സി. കൃഷ്ണപിള്ള", "മന്നത്ത് പത്മനാഭൻ", "കെ. കേളപ്പൻ", "ആർ. ശങ്കർ"], "a": 1, "ex": "1914 ഒക്ടോബർ 31-ന് മന്നത്ത് പത്മനാഭന്റെ നേതൃത്വത്തിൽ NSS രൂപീകരിച്ചു. ആദ്യ പേര് 'നായർ ഭൃത്യജന സംഘം'.", "rel": ["ആദ്യ പ്രസിഡന്റ്: കെ. കേളപ്പൻ", "ആദ്യ സെക്രട്ടറി: മന്നത്ത് പത്മനാഭൻ", "മന്നത്തിന് പദ്മഭൂഷൺ (1966)", "ആസ്ഥാനം: പെരുന്ന, ചങ്ങനാശ്ശേരി"]}, {"id": "r11", "s": "renaissance", "q": "'മാറുമറയ്ക്കൽ സമരം' എന്നറിയപ്പെടുന്ന പ്രക്ഷോഭം?", "o": ["ചാന്നാർ ലഹള", "മലയാളി മെമ്മോറിയൽ", "കുറിച്യർ ലഹള", "പുന്നപ്ര-വയലാർ"], "a": 0, "ex": "തെക്കൻ തിരുവിതാംകൂറിലെ ചാന്നാർ സ്ത്രീകൾക്ക് മേൽവസ്ത്രം ധരിക്കാനുള്ള അവകാശത്തിനായി നടന്ന സമരം. 1859-ൽ ഉത്രം തിരുനാൾ മഹാരാജാവ് അവകാശം അനുവദിച്ചു.", "rel": ["'മേൽമുണ്ട് സമരം' എന്നും അറിയപ്പെടുന്നു", "കുറിച്യർ ലഹള: 1812, വയനാട്", "പുന്നപ്ര-വയലാർ സമരം: 1946"]}, {"id": "r12", "s": "renaissance", "q": "വാഗ്ഭടാനന്ദൻ സ്ഥാപിച്ച സംഘടന?", "o": ["സമത്വ സമാജം", "ആത്മവിദ്യാ സംഘം", "ജ്ഞാനോദയം സഭ", "യോഗക്ഷേമ സഭ"], "a": 1, "ex": "1917-ൽ വാഗ്ഭടാനന്ദൻ ആത്മവിദ്യാ സംഘം സ്ഥാപിച്ചു. വിഗ്രഹാരാധനയെയും അനാചാരങ്ങളെയും എതിർത്തു.", "rel": ["യഥാർത്ഥ പേര്: വയലേരി കുഞ്ഞിക്കണ്ണൻ", "ഊരാളുങ്കൽ ലേബർ കോൺട്രാക്ട് സൊസൈറ്റിയുടെ പ്രചോദനം", "യോഗക്ഷേമ സഭ (1908): നമ്പൂതിരി സമുദായം, വി.ടി. ഭട്ടതിരിപ്പാട് പ്രവർത്തകൻ"]}, {"id": "r13", "s": "renaissance", "q": "1917-ൽ ചെറായിയിൽ 'പന്തിഭോജനം' സംഘടിപ്പിച്ചത്?", "o": ["സഹോദരൻ അയ്യപ്പൻ", "പണ്ഡിറ്റ് കറുപ്പൻ", "ടി.കെ. മാധവൻ", "കുമാരനാശാൻ"], "a": 0, "ex": "ജാതിവ്യത്യാസമില്ലാതെ ഒന്നിച്ചിരുന്ന് ഭക്ഷണം കഴിക്കുന്ന മിശ്രഭോജനം സഹോദരൻ അയ്യപ്പൻ സംഘടിപ്പിച്ചു. സഹോദര സംഘവും അദ്ദേഹം സ്ഥാപിച്ചു.", "rel": ["'ജാതി വേണ്ട, മതം വേണ്ട, ദൈവം വേണ്ട മനുഷ്യന്' — സഹോദരൻ അയ്യപ്പൻ", "പ്രസിദ്ധീകരണം: സഹോദരൻ", "'പുലയൻ അയ്യപ്പൻ' എന്ന് വിളിക്കപ്പെട്ടു"]}, {"id": "r14", "s": "renaissance", "q": "1896-ലെ ഈഴവ മെമ്മോറിയലിന് നേതൃത്വം നൽകിയത്?", "o": ["ഡോ. പല്പു", "ജി.പി. പിള്ള", "കുമാരനാശാൻ", "സി. കേശവൻ"], "a": 0, "ex": "സർക്കാർ ജോലികളിലും വിദ്യാഭ്യാസത്തിലും ഈഴവർക്ക് അവസരം ആവശ്യപ്പെട്ട് 13,176 പേർ ഒപ്പിട്ട ഹർജി ഡോ. പല്പുവിന്റെ നേതൃത്വത്തിൽ ശ്രീമൂലം തിരുനാളിന് സമർപ്പിച്ചു.", "rel": ["മലയാളി മെമ്മോറിയൽ (1891): ജി.പി. പിള്ള നേതൃത്വം", "ഡോ. പല്പു: 'ഈഴവരുടെ രാഷ്ട്രീയ പിതാവ്'", "നിവർത്തന പ്രക്ഷോഭം (1932): സി. കേശവൻ"]}, {"id": "r15", "s": "renaissance", "q": "കേരളീയൻ സ്ഥാപിച്ച ആദ്യ അച്ചടിശാലയായ സെന്റ് ജോസഫ്സ് പ്രസ്സ് സ്ഥാപിച്ചത്?", "o": ["ചാവറ കുര്യാക്കോസ് ഏലിയാസ്", "ബെഞ്ചമിൻ ബെയ്‌ലി", "ഹെർമൻ ഗുണ്ടർട്ട്", "അർണോസ് പാതിരി"], "a": 0, "ex": "1846-ൽ കോട്ടയത്തിനടുത്ത് മാന്നാനത്ത് വിശുദ്ധ ചാവറ കുര്യാക്കോസ് ഏലിയാസ് സ്ഥാപിച്ചു. 'ഓരോ പള്ളിക്കൊപ്പം ഒരു പള്ളിക്കൂടം' എന്ന ആശയവും അദ്ദേഹത്തിന്റേതാണ്.", "rel": ["കേരളത്തിലെ ആദ്യ അച്ചടിശാല: CMS പ്രസ്സ്, കോട്ടയം (ബെഞ്ചമിൻ ബെയ്‌ലി, 1821)", "ആദ്യ മലയാള പത്രം: രാജ്യസമാചാരം (1847, ഗുണ്ടർട്ട്)", "ചാവറ അച്ചനെ വിശുദ്ധനായി പ്രഖ്യാപിച്ചത്: 2014"]}, {"id": "g1", "s": "geography", "q": "കേരളത്തിലെ ഏറ്റവും നീളം കൂടിയ നദി?", "o": ["ഭാരതപ്പുഴ", "പമ്പ", "പെരിയാർ", "ചാലിയാർ"], "a": 2, "ex": "പെരിയാർ (244 കി.മീ). 'കേരളത്തിന്റെ ജീവരേഖ' എന്നറിയപ്പെടുന്നു. ഇടുക്കി അണക്കെട്ട് പെരിയാറിലാണ്.", "rel": ["രണ്ടാമത്: ഭാരതപ്പുഴ (209 കി.മീ) — 'നിള'", "മൂന്നാമത്: പമ്പ (176 കി.മീ) — 'ദക്ഷിണ ഭാഗീരഥി'", "കേരളത്തിൽ 44 നദികൾ: 41 പടിഞ്ഞാറോട്ട്, 3 കിഴക്കോട്ട്"]}, {"id": "g2", "s": "geography", "q": "താഴെ പറയുന്നവയിൽ കിഴക്കോട്ട് ഒഴുകുന്ന നദി ഏത്?", "o": ["ചാലിയാർ", "കബനി", "വളപട്ടണം", "കല്ലട"], "a": 1, "ex": "കേരളത്തിൽ കിഴക്കോട്ട് ഒഴുകുന്ന 3 നദികൾ: കബനി, ഭവാനി, പാമ്പാർ. ഇവ കാവേരിയുടെ പോഷകനദികളാണ്.", "rel": ["കബനി: വയനാട് (ഏറ്റവും വലുത്)", "ഭവാനി: പാലക്കാട് (അട്ടപ്പാടി)", "പാമ്പാർ: ഇടുക്കി (ഏറ്റവും ചെറുത്)"]}, {"id": "g3", "s": "geography", "q": "കേരളത്തിലെ ഏറ്റവും ഉയരം കൂടിയ കൊടുമുടി?", "o": ["ആനമുടി", "മീശപ്പുലിമല", "അഗസ്ത്യകൂടം", "ചെമ്പ്ര"], "a": 0, "ex": "ഇടുക്കി ജില്ലയിലെ ആനമുടി (2695 മീ). ദക്ഷിണേന്ത്യയിലെ ഏറ്റവും ഉയരം കൂടിയ കൊടുമുടിയും ഇതാണ്. ഇരവികുളം ദേശീയോദ്യാനത്തിലാണ്.", "rel": ["രണ്ടാമത്: മീശപ്പുലിമല", "ഇരവികുളം: വരയാടുകൾ (നീലഗിരി താർ)", "നീലക്കുറിഞ്ഞി 12 വർഷത്തിലൊരിക്കൽ പൂക്കുന്നു"]}, {"id": "g4", "s": "geography", "q": "ഇന്ത്യൻ സ്റ്റാൻഡേർഡ് സമയം (IST) കണക്കാക്കുന്ന രേഖാംശം?", "o": ["77½° കിഴക്ക്", "82½° കിഴക്ക്", "88½° കിഴക്ക്", "68° കിഴക്ക്"], "a": 1, "ex": "ഉത്തർപ്രദേശിലെ മിർസാപൂരിലൂടെ കടന്നുപോകുന്ന 82½° കിഴക്ക് രേഖാംശമാണ് IST-യുടെ അടിസ്ഥാനം. ഗ്രീനിച്ച് സമയത്തേക്കാൾ 5½ മണിക്കൂർ മുന്നിൽ.", "rel": ["ഒരു ഡിഗ്രി രേഖാംശ വ്യത്യാസം = 4 മിനിറ്റ് സമയ വ്യത്യാസം", "ഗ്രീനിച്ച് രേഖ: 0° രേഖാംശം", "ഇന്ത്യയിൽ ആദ്യം സൂര്യനുദിക്കുന്നത്: അരുണാചൽ പ്രദേശ് (ഡോങ്)"]}, {"id": "g5", "s": "geography", "q": "ഉത്തരായന രേഖ (Tropic of Cancer) കടന്നുപോകുന്ന ഇന്ത്യൻ സംസ്ഥാനങ്ങളുടെ എണ്ണം?", "o": ["6", "7", "8", "9"], "a": 2, "ex": "8 സംസ്ഥാനങ്ങൾ: ഗുജറാത്ത്, രാജസ്ഥാൻ, മധ്യപ്രദേശ്, ഛത്തീസ്ഗഢ്, ജാർഖണ്ഡ്, പശ്ചിമ ബംഗാൾ, ത്രിപുര, മിസോറം.", "rel": ["ഓർക്കാൻ: 'ഗുരാ മഛ ജാപ ത്രിമി'", "ഉത്തരായന രേഖ: 23½° വടക്ക് അക്ഷാംശം", "ഇന്ത്യയെ ഏകദേശം രണ്ടായി വിഭജിക്കുന്നു"]}, {"id": "g6", "s": "geography", "q": "കേരളത്തിലെ ഏറ്റവും വലിയ കായൽ?", "o": ["അഷ്ടമുടി കായൽ", "വേമ്പനാട്ട് കായൽ", "ശാസ്താംകോട്ട കായൽ", "കായംകുളം കായൽ"], "a": 1, "ex": "വേമ്പനാട്ട് കായൽ കേരളത്തിലെ ഏറ്റവും വലിയ കായലാണ്. നെഹ്റു ട്രോഫി വള്ളംകളി നടക്കുന്ന പുന്നമടക്കായൽ ഇതിന്റെ ഭാഗമാണ്.", "rel": ["ഏറ്റവും വലിയ ശുദ്ധജല തടാകം: ശാസ്താംകോട്ട (കൊല്ലം)", "റാംസർ സൈറ്റുകൾ: വേമ്പനാട്, അഷ്ടമുടി, ശാസ്താംകോട്ട", "വേമ്പനാട്ടിലെ ദ്വീപ്: പാതിരാമണൽ, വില്ലിംഗ്ടൺ ഐലൻഡ്"]}, {"id": "g7", "s": "geography", "q": "വിസ്തീർണ്ണത്തിൽ കേരളത്തിലെ ഏറ്റവും വലിയ ജില്ല?", "o": ["ഇടുക്കി", "പാലക്കാട്", "മലപ്പുറം", "വയനാട്"], "a": 1, "ex": "പാലക്കാട് (ഏകദേശം 4480 ച.കി.മീ). 1997-ൽ ഇടുക്കിയുടെ ഒരു ഭാഗം (കുട്ടമ്പുഴ) എറണാകുളത്തേക്ക് മാറ്റിയതോടെ പാലക്കാട് ഒന്നാമതായി.", "rel": ["ഏറ്റവും ചെറിയ ജില്ല: ആലപ്പുഴ", "ജനസംഖ്യ കൂടിയ ജില്ല: മലപ്പുറം", "ജനസംഖ്യ കുറഞ്ഞ ജില്ല: വയനാട്", "കേരളത്തിൽ 14 ജില്ലകൾ"]}, {"id": "g8", "s": "geography", "q": "പശ്ചിമഘട്ടത്തിലെ ഏറ്റവും വലിയ ചുരം?", "o": ["താമരശ്ശേരി ചുരം", "ആരുവാമൊഴി ചുരം", "പാലക്കാട് ചുരം", "ബോഡിനായ്ക്കന്നൂർ ചുരം"], "a": 2, "ex": "പാലക്കാട് ചുരം (ഏകദേശം 30-40 കി.മീ വീതി) കേരളത്തെ തമിഴ്നാടുമായി ബന്ധിപ്പിക്കുന്നു. ഇതിലൂടെ കിഴക്കൻ കാറ്റ് കേരളത്തിലെത്തുന്നു.", "rel": ["താമരശ്ശേരി ചുരം: കോഴിക്കോട് – വയനാട്", "ആരുവാമൊഴി: തിരുവനന്തപുരം – കന്യാകുമാരി", "പേരമ്പാടി ചുരം: കണ്ണൂർ – കുടക്"]}, {"id": "g9", "s": "geography", "q": "കേരളത്തിൽ വടക്കുകിഴക്കൻ മൺസൂൺ അറിയപ്പെടുന്നത്?", "o": ["ഇടവപ്പാതി", "തുലാവർഷം", "കാലവർഷം", "വേനൽമഴ"], "a": 1, "ex": "ഒക്ടോബർ-നവംബർ മാസങ്ങളിൽ ലഭിക്കുന്ന വടക്കുകിഴക്കൻ മൺസൂൺ 'തുലാവർഷം' എന്നറിയപ്പെടുന്നു. തെക്കുപടിഞ്ഞാറൻ മൺസൂൺ (ജൂൺ) 'ഇടവപ്പാതി/കാലവർഷം'.", "rel": ["കേരളത്തിൽ ഏറ്റവും കൂടുതൽ മഴ: തെക്കുപടിഞ്ഞാറൻ മൺസൂൺ", "വേനൽമഴ: 'മാംഗോ ഷവർ' (കാപ്പി പൂക്കാൻ സഹായം — 'ചെറി ബ്ലോസം')", "മൺസൂൺ കേരളത്തിലെത്തുന്നത് സാധാരണ ജൂൺ 1-ന്"]}, {"id": "g10", "s": "geography", "q": "വിസ്തീർണ്ണത്തിൽ ഇന്ത്യയിലെ ഏറ്റവും വലിയ സംസ്ഥാനം?", "o": ["മധ്യപ്രദേശ്", "മഹാരാഷ്ട്ര", "രാജസ്ഥാൻ", "ഉത്തർപ്രദേശ്"], "a": 2, "ex": "രാജസ്ഥാൻ ആണ് വിസ്തീർണ്ണത്തിൽ ഏറ്റവും വലിയ സംസ്ഥാനം. ഏറ്റവും ചെറുത് ഗോവ.", "rel": ["ജനസംഖ്യ കൂടിയ സംസ്ഥാനം: ഉത്തർപ്രദേശ്", "ഥാർ മരുഭൂമി: രാജസ്ഥാൻ", "ഏറ്റവും വലിയ കേന്ദ്രഭരണ പ്രദേശം: ലഡാക്ക്"]}, {"id": "g11", "s": "geography", "q": "സൈലന്റ് വാലി ദേശീയോദ്യാനം സ്ഥിതി ചെയ്യുന്ന ജില്ല?", "o": ["ഇടുക്കി", "വയനാട്", "പാലക്കാട്", "മലപ്പുറം"], "a": 2, "ex": "പാലക്കാട് ജില്ലയിലെ മണ്ണാർക്കാടിനടുത്ത്. 1984-ൽ ദേശീയോദ്യാനമായി പ്രഖ്യാപിച്ചു. കുന്തിപ്പുഴ ഇതിലൂടെ ഒഴുകുന്നു.", "rel": ["സംരക്ഷിത ജീവി: സിംഹവാലൻ കുരങ്ങ്", "കേരളത്തിലെ ആദ്യ ദേശീയോദ്യാനം: ഇരവികുളം (1978)", "കേരളത്തിൽ 6 ദേശീയോദ്യാനങ്ങൾ", "പെരിയാർ കടുവാ സങ്കേതം: ഇടുക്കി (തേക്കടി)"]}, {"id": "g12", "s": "geography", "q": "ഇന്ത്യയിലെ ഏറ്റവും നീളം കൂടിയ നദി?", "o": ["ഗോദാവരി", "ബ്രഹ്മപുത്ര", "ഗംഗ", "സിന്ധു"], "a": 2, "ex": "ഗംഗ (ഏകദേശം 2525 കി.മീ) ആണ് ഇന്ത്യയിലൂടെ ഏറ്റവും കൂടുതൽ ദൂരം ഒഴുകുന്ന നദി. ഇന്ത്യയുടെ ദേശീയ നദിയും ഗംഗയാണ്.", "rel": ["ഉത്ഭവം: ഗംഗോത്രി ഹിമാനി (ഭാഗീരഥി)", "ഉപദ്വീപിലെ ഏറ്റവും നീളം കൂടിയ നദി: ഗോദാവരി ('ദക്ഷിണ ഗംഗ')", "ദേശീയ ജലജീവി: ഗംഗാ ഡോൾഫിൻ"]}, {"id": "e1", "s": "economics", "q": "ആസൂത്രണ കമ്മീഷന് പകരമായി നിലവിൽ വന്ന സ്ഥാപനം?", "o": ["ധനകാര്യ കമ്മീഷൻ", "നീതി ആയോഗ്", "ദേശീയ വികസന സമിതി", "റിസർവ് ബാങ്ക്"], "a": 1, "ex": "2015 ജനുവരി 1-ന് നീതി ആയോഗ് (NITI Aayog — National Institution for Transforming India) നിലവിൽ വന്നു. അധ്യക്ഷൻ പ്രധാനമന്ത്രിയാണ്.", "rel": ["ആസൂത്രണ കമ്മീഷൻ രൂപീകരണം: 1950 മാർച്ച് 15", "ആദ്യ പഞ്ചവത്സര പദ്ധതി: 1951-56 (കൃഷിക്ക് ഊന്നൽ)", "രണ്ടാം പദ്ധതി: വ്യവസായം (മഹലനോബിസ് മാതൃക)"]}, {"id": "e2", "s": "economics", "q": "റിസർവ് ബാങ്ക് ഓഫ് ഇന്ത്യ സ്ഥാപിതമായ വർഷം?", "o": ["1935", "1947", "1949", "1969"], "a": 0, "ex": "1935 ഏപ്രിൽ 1-ന് സ്ഥാപിച്ചു. 1949-ൽ ദേശസാൽക്കരിച്ചു. ആസ്ഥാനം മുംബൈ.", "rel": ["ആദ്യ ഗവർണർ: ഓസ്ബോൺ സ്മിത്ത്", "ആദ്യ ഇന്ത്യൻ ഗവർണർ: സി.ഡി. ദേശ്മുഖ്", "ഹിൽട്ടൺ യങ് കമ്മീഷൻ ശുപാർശ പ്രകാരം രൂപീകരണം", "ഒരു രൂപ നോട്ട് ഒഴികെയുള്ള കറൻസി പുറത്തിറക്കുന്നു"]}, {"id": "e3", "s": "economics", "q": "ഇന്ത്യയിൽ ചരക്ക് സേവന നികുതി (GST) നിലവിൽ വന്നത്?", "o": ["2016 ഏപ്രിൽ 1", "2017 ജൂലൈ 1", "2018 ജനുവരി 1", "2015 ഒക്ടോബർ 2"], "a": 1, "ex": "2017 ജൂലൈ 1-ന് GST നിലവിൽ വന്നു. 101-ാം ഭരണഘടനാ ഭേദഗതിയിലൂടെയാണ് നടപ്പാക്കിയത്.", "rel": ["GST ബിൽ ആദ്യം പാസാക്കിയ സംസ്ഥാനം: അസം", "GST കൗൺസിൽ അധ്യക്ഷൻ: കേന്ദ്ര ധനമന്ത്രി", "GST ആദ്യം നടപ്പാക്കിയ രാജ്യം: ഫ്രാൻസ് (1954)"]}, {"id": "e4", "s": "economics", "q": "ഇന്ത്യയിൽ 14 ബാങ്കുകൾ ദേശസാൽക്കരിച്ച വർഷം?", "o": ["1955", "1969", "1980", "1991"], "a": 1, "ex": "1969 ജൂലൈ 19-ന് ഇന്ദിരാഗാന്ധി സർക്കാർ 14 വാണിജ്യ ബാങ്കുകൾ ദേശസാൽക്കരിച്ചു. 1980-ൽ 6 ബാങ്കുകൾ കൂടി.", "rel": ["ഇംപീരിയൽ ബാങ്ക് SBI ആയത്: 1955", "ഇന്ത്യയിലെ ഏറ്റവും വലിയ ബാങ്ക്: SBI", "1991: സാമ്പത്തിക ഉദാരവൽക്കരണം (LPG പരിഷ്കാരങ്ങൾ)"]}, {"id": "e5", "s": "economics", "q": "ഇന്ത്യയിലെ ഹരിതവിപ്ലവത്തിന്റെ പിതാവ്?", "o": ["വർഗീസ് കുര്യൻ", "എം.എസ്. സ്വാമിനാഥൻ", "നോർമൻ ബോർലോഗ്", "സി. സുബ്രഹ്മണ്യം"], "a": 1, "ex": "എം.എസ്. സ്വാമിനാഥൻ. അത്യുൽപാദനശേഷിയുള്ള ഗോതമ്പ് ഇനങ്ങൾ ഉപയോഗിച്ച് ഭക്ഷ്യോൽപ്പാദനം വർദ്ധിപ്പിച്ചു. 2024-ൽ ഭാരതരത്നം (മരണാനന്തരം).", "rel": ["ലോക ഹരിതവിപ്ലവത്തിന്റെ പിതാവ്: നോർമൻ ബോർലോഗ്", "ധവളവിപ്ലവം (പാൽ): വർഗീസ് കുര്യൻ", "നീല വിപ്ലവം: മത്സ്യം", "മഞ്ഞ വിപ്ലവം: എണ്ണക്കുരു"]}, {"id": "e6", "s": "economics", "q": "ഇന്ത്യയിൽ 'ധവളവിപ്ലവത്തിന്റെ പിതാവ്' എന്നറിയപ്പെടുന്നത്?", "o": ["വർഗീസ് കുര്യൻ", "എം.എസ്. സ്വാമിനാഥൻ", "വിക്രം സാരാഭായ്", "ജെ.ആർ.ഡി. ടാറ്റ"], "a": 0, "ex": "മലയാളിയായ (കോഴിക്കോട്) ഡോ. വർഗീസ് കുര്യൻ 'ഓപ്പറേഷൻ ഫ്ലഡ്' വഴി ഇന്ത്യയെ ലോകത്തെ ഏറ്റവും വലിയ പാൽ ഉൽപ്പാദക രാജ്യമാക്കി.", "rel": ["അമുൽ (AMUL) — ആനന്ദ്, ഗുജറാത്ത്", "നവംബർ 26: ദേശീയ ക്ഷീരദിനം (കുര്യന്റെ ജന്മദിനം)", "ആത്മകഥ: 'I Too Had a Dream'"]}, {"id": "e7", "s": "economics", "q": "ഇന്ത്യയിൽ ആദ്യമായി ദേശീയ വരുമാനം കണക്കാക്കിയത്?", "o": ["പി.സി. മഹലനോബിസ്", "ദാദാഭായ് നവറോജി", "വി.കെ.ആർ.വി. റാവു", "അമർത്യ സെൻ"], "a": 1, "ex": "ദാദാഭായ് നവറോജി 1867-68-ൽ ആദ്യമായി ഇന്ത്യയുടെ ദേശീയ വരുമാനം കണക്കാക്കി. ശാസ്ത്രീയമായി കണക്കാക്കിയത് ഡോ. വി.കെ.ആർ.വി. റാവു.", "rel": ["ദേശീയ വരുമാന കമ്മിറ്റി (1949) അധ്യക്ഷൻ: പി.സി. മഹലനോബിസ്", "ഇന്ത്യൻ സ്ഥിതിവിവരക്കണക്കിന്റെ പിതാവ്: പി.സി. മഹലനോബിസ്", "സാമ്പത്തിക നൊബേൽ നേടിയ ഇന്ത്യക്കാരൻ: അമർത്യ സെൻ (1998)"]}, {"id": "c1", "s": "constitution", "q": "ഭരണഘടനാ നിർമ്മാണ സഭയുടെ സ്ഥിരം അധ്യക്ഷൻ?", "o": ["ഡോ. ബി.ആർ. അംബേദ്കർ", "ഡോ. രാജേന്ദ്ര പ്രസാദ്", "സച്ചിദാനന്ദ സിൻഹ", "ജവഹർലാൽ നെഹ്റു"], "a": 1, "ex": "ഡോ. രാജേന്ദ്ര പ്രസാദ് ആയിരുന്നു സ്ഥിരം അധ്യക്ഷൻ. ആദ്യ യോഗത്തിലെ താൽക്കാലിക അധ്യക്ഷൻ സച്ചിദാനന്ദ സിൻഹ.", "rel": ["ഡ്രാഫ്റ്റിംഗ് കമ്മിറ്റി ചെയർമാൻ: ഡോ. ബി.ആർ. അംബേദ്കർ", "ആദ്യ യോഗം: 1946 ഡിസംബർ 9", "ഭരണഘടന തയ്യാറാക്കാൻ: 2 വർഷം 11 മാസം 18 ദിവസം", "ആമുഖത്തിന് അടിസ്ഥാനം: നെഹ്റുവിന്റെ ലക്ഷ്യപ്രമേയം"]}, {"id": "c2", "s": "constitution", "q": "ഇന്ത്യൻ ഭരണഘടന നിലവിൽ വന്നത്?", "o": ["1947 ഓഗസ്റ്റ് 15", "1949 നവംബർ 26", "1950 ജനുവരി 26", "1952 ഏപ്രിൽ 17"], "a": 2, "ex": "1950 ജനുവരി 26-ന് ഭരണഘടന നിലവിൽ വന്നു (റിപ്പബ്ലിക് ദിനം). 1949 നവംബർ 26-നാണ് ഭരണഘടന അംഗീകരിച്ചത് (ഭരണഘടനാ ദിനം).", "rel": ["ജനുവരി 26 തിരഞ്ഞെടുക്കാൻ കാരണം: 1930-ലെ പൂർണ്ണ സ്വരാജ് ദിനം", "നവംബർ 26: ദേശീയ നിയമ ദിനം", "ഇന്ത്യയുടെ ആദ്യ രാഷ്ട്രപതി: ഡോ. രാജേന്ദ്ര പ്രസാദ്"]}, {"id": "c3", "s": "constitution", "q": "മൗലികാവകാശങ്ങൾ ഉൾപ്പെടുന്ന ഭരണഘടനാ ഭാഗം?", "o": ["ഭാഗം II", "ഭാഗം III", "ഭാഗം IV", "ഭാഗം IV-A"], "a": 1, "ex": "ഭാഗം III-ൽ (അനുച്ഛേദം 12 മുതൽ 35 വരെ) മൗലികാവകാശങ്ങൾ. ഇവ അമേരിക്കൻ ഭരണഘടനയിൽ നിന്ന് സ്വീകരിച്ചതാണ്. 'ഇന്ത്യയുടെ മാഗ്നാകാർട്ട' എന്നറിയപ്പെടുന്നു.", "rel": ["ഭാഗം II: പൗരത്വം", "ഭാഗം IV: നിർദ്ദേശക തത്വങ്ങൾ (അയർലൻഡ്)", "ഭാഗം IV-A: മൗലിക കടമകൾ (റഷ്യ)", "ഇപ്പോൾ 6 മൗലികാവകാശങ്ങൾ (സ്വത്തവകാശം 44-ാം ഭേദഗതിയിലൂടെ നീക്കി)"]}, {"id": "c4", "s": "constitution", "q": "'ഭരണഘടനയുടെ ഹൃദയവും ആത്മാവും' എന്ന് ഡോ. അംബേദ്കർ വിശേഷിപ്പിച്ച അനുച്ഛേദം?", "o": ["അനുച്ഛേദം 14", "അനുച്ഛേദം 21", "അനുച്ഛേദം 32", "അനുച്ഛേദം 368"], "a": 2, "ex": "അനുച്ഛേദം 32 — ഭരണഘടനാപരമായ പരിഹാരങ്ങൾക്കുള്ള അവകാശം. മൗലികാവകാശങ്ങൾ ലംഘിക്കപ്പെട്ടാൽ നേരിട്ട് സുപ്രീംകോടതിയെ സമീപിക്കാം.", "rel": ["5 റിട്ടുകൾ: ഹേബിയസ് കോർപ്പസ്, മാൻഡമസ്, പ്രൊഹിബിഷൻ, സെർഷ്യോററി, ക്വോ വാറന്റോ", "ഹൈക്കോടതിക്ക് റിട്ട് അധികാരം: അനുച്ഛേദം 226", "അനുച്ഛേദം 21: ജീവിക്കാനുള്ള അവകാശം", "അനുച്ഛേദം 368: ഭരണഘടനാ ഭേദഗതി"]}, {"id": "c5", "s": "constitution", "q": "മൗലിക കടമകൾ ഭരണഘടനയിൽ കൂട്ടിച്ചേർത്ത ഭേദഗതി?", "o": ["24-ാം ഭേദഗതി", "42-ാം ഭേദഗതി", "44-ാം ഭേദഗതി", "73-ാം ഭേദഗതി"], "a": 1, "ex": "1976-ലെ 42-ാം ഭേദഗതിയിലൂടെ സ്വരൺ സിംഗ് കമ്മിറ്റി ശുപാർശ പ്രകാരം ഭാഗം IV-A, അനുച്ഛേദം 51A കൂട്ടിച്ചേർത്തു. ആദ്യം 10 കടമകൾ.", "rel": ["11-ാമത്തെ കടമ (6-14 വയസ്സുള്ള കുട്ടികൾക്ക് വിദ്യാഭ്യാസം) ചേർത്തത്: 86-ാം ഭേദഗതി (2002)", "42-ാം ഭേദഗതി: 'മിനി ഭരണഘടന'", "ആമുഖത്തിൽ 'സോഷ്യലിസ്റ്റ്, മതേതര, അഖണ്ഡത' ചേർത്തതും 42-ാം ഭേദഗതി"]}, {"id": "c6", "s": "constitution", "q": "വോട്ടിംഗ് പ്രായം 21-ൽ നിന്ന് 18 ആക്കി കുറച്ച ഭേദഗതി?", "o": ["52-ാം", "61-ാം", "73-ാം", "86-ാം"], "a": 1, "ex": "1988-ലെ 61-ാം ഭരണഘടനാ ഭേദഗതി (രാജീവ് ഗാന്ധി സർക്കാർ, 1989-ൽ പ്രാബല്യത്തിൽ) വോട്ടിംഗ് പ്രായം 18 ആക്കി.", "rel": ["52-ാം ഭേദഗതി (1985): കൂറുമാറ്റ നിരോധനം (10-ാം പട്ടിക)", "ജനുവരി 25: ദേശീയ സമ്മതിദായക ദിനം", "തിരഞ്ഞെടുപ്പ് കമ്മീഷൻ: അനുച്ഛേദം 324"]}, {"id": "c7", "s": "constitution", "q": "ദേശീയ അടിയന്തരാവസ്ഥയെക്കുറിച്ച് പ്രതിപാദിക്കുന്ന അനുച്ഛേദം?", "o": ["352", "356", "360", "370"], "a": 0, "ex": "അനുച്ഛേദം 352 — യുദ്ധം, വിദേശ ആക്രമണം, സായുധ കലാപം എന്നിവയുടെ സാഹചര്യത്തിൽ ദേശീയ അടിയന്തരാവസ്ഥ.", "rel": ["356: സംസ്ഥാനത്ത് രാഷ്ട്രപതി ഭരണം", "360: സാമ്പത്തിക അടിയന്തരാവസ്ഥ (ഇതുവരെ പ്രഖ്യാപിച്ചിട്ടില്ല)", "ദേശീയ അടിയന്തരാവസ്ഥ 3 തവണ: 1962, 1971, 1975"]}, {"id": "c8", "s": "constitution", "q": "രാജ്യസഭയുടെ അധ്യക്ഷൻ ആര്?", "o": ["രാഷ്ട്രപതി", "ഉപരാഷ്ട്രപതി", "ലോക്സഭാ സ്പീക്കർ", "പ്രധാനമന്ത്രി"], "a": 1, "ex": "ഉപരാഷ്ട്രപതിയാണ് രാജ്യസഭയുടെ എക്സ്-ഒഫിഷ്യോ ചെയർമാൻ.", "rel": ["രാജ്യസഭ: സ്ഥിരം സഭ, പിരിച്ചുവിടാനാവില്ല", "അംഗങ്ങളിൽ മൂന്നിലൊന്ന് 2 വർഷം കൂടുമ്പോൾ വിരമിക്കുന്നു", "രാഷ്ട്രപതി നാമനിർദ്ദേശം ചെയ്യുന്നത്: 12 അംഗങ്ങൾ", "കേരളത്തിൽ നിന്നുള്ള രാജ്യസഭാംഗങ്ങൾ: 9"]}, {"id": "c9", "s": "constitution", "q": "വിദ്യാഭ്യാസം മൗലികാവകാശമാക്കിയ (അനുച്ഛേദം 21A) ഭേദഗതി?", "o": ["42-ാം", "73-ാം", "86-ാം", "93-ാം"], "a": 2, "ex": "2002-ലെ 86-ാം ഭേദഗതി 6 മുതൽ 14 വയസ്സ് വരെയുള്ള കുട്ടികൾക്ക് സൗജന്യവും നിർബന്ധിതവുമായ വിദ്യാഭ്യാസം മൗലികാവകാശമാക്കി.", "rel": ["വിദ്യാഭ്യാസ അവകാശ നിയമം (RTE): 2009", "RTE പ്രാബല്യത്തിൽ: 2010 ഏപ്രിൽ 1", "ഇതേ ഭേദഗതി 11-ാം മൗലിക കടമയും ചേർത്തു"]}, {"id": "c10", "s": "constitution", "q": "പഞ്ചായത്തീരാജ് സ്ഥാപനങ്ങൾക്ക് ഭരണഘടനാ പദവി നൽകിയ ഭേദഗതി?", "o": ["72-ാം", "73-ാം", "74-ാം", "61-ാം"], "a": 1, "ex": "1992-ലെ 73-ാം ഭേദഗതി (1993 ഏപ്രിൽ 24-ന് പ്രാബല്യത്തിൽ). ഭാഗം IX, 11-ാം പട്ടിക (29 വിഷയങ്ങൾ) ചേർത്തു.", "rel": ["ഏപ്രിൽ 24: ദേശീയ പഞ്ചായത്തീരാജ് ദിനം", "74-ാം ഭേദഗതി: നഗരപാലിക സ്ഥാപനങ്ങൾ (12-ാം പട്ടിക, 18 വിഷയങ്ങൾ)", "പഞ്ചായത്തീരാജിന് ശുപാർശ: ബൽവന്ത് റായ് മേത്ത കമ്മിറ്റി (1957)", "ഇന്ത്യയിൽ ആദ്യം നടപ്പാക്കിയത്: രാജസ്ഥാൻ (നാഗൗർ, 1959)"]}, {"id": "c11", "s": "constitution", "q": "രാഷ്ട്രപതിയെ ഇംപീച്ച് ചെയ്യുന്ന നടപടിക്രമം പ്രതിപാദിക്കുന്ന അനുച്ഛേദം?", "o": ["52", "61", "72", "123"], "a": 1, "ex": "അനുച്ഛേദം 61 — ഭരണഘടനാ ലംഘനത്തിന് പാർലമെന്റിന് രാഷ്ട്രപതിയെ ഇംപീച്ച് ചെയ്യാം.", "rel": ["52: ഇന്ത്യയ്ക്ക് ഒരു രാഷ്ട്രപതി ഉണ്ടായിരിക്കും", "72: രാഷ്ട്രപതിയുടെ മാപ്പ് നൽകാനുള്ള അധികാരം", "123: ഓർഡിനൻസ് പുറപ്പെടുവിക്കാനുള്ള അധികാരം", "രാഷ്ട്രപതിയാകാൻ കുറഞ്ഞ പ്രായം: 35"]}, {"id": "v1", "s": "civics", "q": "വിവരാവകാശ നിയമം (RTI) പ്രാബല്യത്തിൽ വന്നത്?", "o": ["2005 ജൂൺ 15", "2005 ഒക്ടോബർ 12", "2009 ഓഗസ്റ്റ് 4", "2002 ഡിസംബർ 10"], "a": 1, "ex": "2005 ജൂണിൽ പാസാക്കി, 2005 ഒക്ടോബർ 12-ന് പ്രാബല്യത്തിൽ വന്നു. അപേക്ഷ ലഭിച്ച് 30 ദിവസത്തിനകം വിവരം നൽകണം.", "rel": ["ജീവനെയോ സ്വാതന്ത്ര്യത്തെയോ ബാധിക്കുന്ന വിവരം: 48 മണിക്കൂറിനകം", "ഇന്ത്യയിൽ ആദ്യ RTI അപേക്ഷ: ഷാഹിദ് റാസ ബർണി (പൂനെ)", "വിവരാവകാശ നിയമത്തിന് വഴിയൊരുക്കിയ പ്രസ്ഥാനം: മസ്ദൂർ കിസാൻ ശക്തി സംഘടൻ (രാജസ്ഥാൻ)"]}, {"id": "v2", "s": "civics", "q": "കേരളത്തിലെ ആദ്യ മുഖ്യമന്ത്രി?", "o": ["പട്ടം താണുപിള്ള", "ഇ.എം.എസ്. നമ്പൂതിരിപ്പാട്", "സി. അച്യുതമേനോൻ", "ആർ. ശങ്കർ"], "a": 1, "ex": "1957 ഏപ്രിൽ 5-ന് ഇ.എം.എസ്. നമ്പൂതിരിപ്പാട് കേരളത്തിന്റെ ആദ്യ മുഖ്യമന്ത്രിയായി. ലോകത്ത് ബാലറ്റിലൂടെ അധികാരത്തിലെത്തിയ ആദ്യ കമ്മ്യൂണിസ്റ്റ് സർക്കാരുകളിലൊന്ന്.", "rel": ["കേരള സംസ്ഥാന രൂപീകരണം: 1956 നവംബർ 1", "ആദ്യ ഗവർണർ: ബി. രാമകൃഷ്ണ റാവു", "ആദ്യ സ്പീക്കർ: ആർ. ശങ്കരനാരായണൻ തമ്പി", "1959-ൽ വിമോചന സമരത്തെ തുടർന്ന് സർക്കാർ പിരിച്ചുവിട്ടു"]}, {"id": "v3", "s": "civics", "q": "ദേശീയ ഉപഭോക്തൃ ദിനം?", "o": ["മാർച്ച് 15", "ഡിസംബർ 24", "ഒക്ടോബർ 12", "നവംബർ 26"], "a": 1, "ex": "1986 ഡിസംബർ 24-ന് ഉപഭോക്തൃ സംരക്ഷണ നിയമം നിലവിൽ വന്നതിന്റെ ഓർമ്മയ്ക്ക് ഡിസംബർ 24 ദേശീയ ഉപഭോക്തൃ ദിനമായി ആചരിക്കുന്നു.", "rel": ["ലോക ഉപഭോക്തൃ ദിനം: മാർച്ച് 15", "പുതിയ ഉപഭോക്തൃ സംരക്ഷണ നിയമം: 2019 (2020 ജൂലൈ 20 മുതൽ)", "ജില്ലാ കമ്മീഷൻ: 1 കോടി രൂപ വരെയുള്ള പരാതികൾ (2019 നിയമപ്രകാരം; പിന്നീട് പരിധി പുതുക്കി)"]}, {"id": "v4", "s": "civics", "lv": ["12"], "q": "കുട്ടികളെ ലൈംഗിക അതിക്രമങ്ങളിൽ നിന്ന് സംരക്ഷിക്കുന്ന പോക്സോ (POCSO) നിയമം നിലവിൽ വന്ന വർഷം?", "o": ["2005", "2010", "2012", "2015"], "a": 2, "ex": "Protection of Children from Sexual Offences Act, 2012. 18 വയസ്സിൽ താഴെയുള്ളവരെ കുട്ടികളായി കണക്കാക്കുന്നു.", "rel": ["ബാലനീതി നിയമം (Juvenile Justice): 2015", "ഗാർഹിക പീഡന നിരോധന നിയമം: 2005", "സ്ത്രീധന നിരോധന നിയമം: 1961", "ചൈൽഡ്‌ലൈൻ ഹെൽപ്‌ലൈൻ: 1098"]}, {"id": "v5", "s": "civics", "lv": ["12"], "q": "കേരള പോലീസ് ആക്ട് നിലവിൽ വന്ന വർഷം?", "o": ["1960", "2001", "2011", "2016"], "a": 2, "ex": "കേരള പോലീസ് ആക്ട്, 2011 — 1960-ലെ പഴയ നിയമത്തിന് പകരമായി നിലവിൽ വന്നു. ജനസൗഹൃദ പോലീസിംഗിന് ഊന്നൽ നൽകുന്നു.", "rel": ["ജനമൈത്രി സുരക്ഷാ പദ്ധതി: 2008", "പോലീസ് ഹെൽപ്‌ലൈൻ: 112 (അടിയന്തര സഹായം)", "സ്ത്രീ ഹെൽപ്‌ലൈൻ: 181 / പിങ്ക് പോലീസ്"]}, {"id": "v6", "s": "civics", "lv": ["12"], "q": "ഇന്ത്യയുടെ ആദ്യ ലോക്പാൽ?", "o": ["പിനാകി ചന്ദ്ര ഘോഷ്", "എ.എം. ഖാൻവിൽക്കർ", "അണ്ണാ ഹസാരെ", "എൻ. സന്തോഷ് ഹെഗ്ഡെ"], "a": 0, "ex": "2019 മാർച്ചിൽ ജസ്റ്റിസ് പിനാകി ചന്ദ്ര ഘോഷ് ആദ്യ ലോക്പാലായി നിയമിതനായി. ലോക്പാൽ-ലോകായുക്ത നിയമം: 2013.", "rel": ["കേരള ലോകായുക്ത നിലവിൽ വന്നത്: 1999", "ലോക്പാൽ ബില്ലിനായി സമരം: അണ്ണാ ഹസാരെ (2011)", "'ഓംബുഡ്സ്മാൻ' ആശയം: സ്വീഡൻ"]}, {"id": "v7", "s": "civics", "q": "കേരള പഞ്ചായത്തീരാജ് നിയമം നിലവിൽ വന്ന വർഷം?", "o": ["1960", "1992", "1994", "1996"], "a": 2, "ex": "കേരള പഞ്ചായത്തീരാജ് നിയമം 1994. 73-ാം ഭരണഘടനാ ഭേദഗതിയുടെ അടിസ്ഥാനത്തിൽ. 1996-ൽ ജനകീയാസൂത്രണം ആരംഭിച്ചു.", "rel": ["കേരള മുനിസിപ്പാലിറ്റി നിയമം: 1994", "ജനകീയാസൂത്രണം: 1996 ഓഗസ്റ്റ് 17 (9-ാം പദ്ധതി)", "കേരളത്തിൽ 941 ഗ്രാമപഞ്ചായത്തുകൾ", "തദ്ദേശ സ്ഥാപനങ്ങളിൽ സ്ത്രീകൾക്ക് 50% സംവരണം"]}, {"id": "a1", "s": "arts", "q": "ജ്ഞാനപീഠ പുരസ്കാരം നേടിയ ആദ്യ മലയാളി?", "o": ["തകഴി ശിവശങ്കരപ്പിള്ള", "ജി. ശങ്കരക്കുറുപ്പ്", "എസ്.കെ. പൊറ്റെക്കാട്ട്", "എം.ടി. വാസുദേവൻ നായർ"], "a": 1, "ex": "1965-ൽ 'ഓടക്കുഴൽ' എന്ന കൃതിക്ക് ജി. ശങ്കരക്കുറുപ്പിന് ലഭിച്ചു. ഇത് ആദ്യത്തെ ജ്ഞാനപീഠ പുരസ്കാരം കൂടിയാണ്.", "rel": ["തകഴി: 1984 (കയർ)", "എസ്.കെ. പൊറ്റെക്കാട്ട്: 1980 (ഒരു ദേശത്തിന്റെ കഥ)", "എം.ടി.: 1995", "ഒ.എൻ.വി. കുറുപ്പ്: 2007, അക്കിത്തം: 2019", "ജ്ഞാനപീഠം നേടിയ മലയാളികൾ: 6"]}, {"id": "a2", "s": "arts", "q": "കേരള കലാമണ്ഡലം സ്ഥാപിച്ചത്?", "o": ["കുമാരനാശാൻ", "വള്ളത്തോൾ നാരായണമേനോൻ", "ഉള്ളൂർ", "കുഞ്ചൻ നമ്പ്യാർ"], "a": 1, "ex": "1930-ൽ മഹാകവി വള്ളത്തോൾ നാരായണമേനോൻ (മുകുന്ദരാജയുടെ സഹായത്തോടെ) കലാമണ്ഡലം സ്ഥാപിച്ചു. തൃശ്ശൂർ ജില്ലയിലെ ചെറുതുരുത്തിയിൽ.", "rel": ["കല്പിത സർവകലാശാല പദവി: 2006", "വള്ളത്തോളിന്റെ കൃതികൾ: ചിത്രയോഗം, മഗ്ദലനമറിയം", "ആധുനിക കവിത്രയം: കുമാരനാശാൻ, ഉള്ളൂർ, വള്ളത്തോൾ"]}, {"id": "a3", "s": "arts", "q": "ഓട്ടൻതുള്ളലിന്റെ ഉപജ്ഞാതാവ്?", "o": ["കുഞ്ചൻ നമ്പ്യാർ", "ചെറുശ്ശേരി", "എഴുത്തച്ഛൻ", "കൊട്ടാരക്കര തമ്പുരാൻ"], "a": 0, "ex": "കുഞ്ചൻ നമ്പ്യാർ. സാമൂഹ്യ വിമർശനവും ഹാസ്യവും നിറഞ്ഞ കലാരൂപം. 'ജനകീയ കവി' എന്നറിയപ്പെടുന്നു.", "rel": ["തുള്ളൽ 3 തരം: ഓട്ടൻ, ശീതങ്കൻ, പറയൻ", "ജന്മസ്ഥലം: കിള്ളിക്കുറിശ്ശിമംഗലം (പാലക്കാട്)", "കഥകളിയുടെ ആദിരൂപമായ രാമനാട്ടം: കൊട്ടാരക്കര തമ്പുരാൻ"]}, {"id": "a4", "s": "arts", "q": "'മലയാള ഭാഷയുടെ പിതാവ്' എന്നറിയപ്പെടുന്നത്?", "o": ["കുഞ്ചൻ നമ്പ്യാർ", "തുഞ്ചത്ത് രാമാനുജൻ എഴുത്തച്ഛൻ", "ചെറുശ്ശേരി", "ഹെർമൻ ഗുണ്ടർട്ട്"], "a": 1, "ex": "തുഞ്ചത്ത് രാമാനുജൻ എഴുത്തച്ഛൻ. 'അധ്യാത്മരാമായണം കിളിപ്പാട്ട്' പ്രധാന കൃതി. കിളിപ്പാട്ട് പ്രസ്ഥാനത്തിന്റെ ഉപജ്ഞാതാവ്.", "rel": ["ജന്മസ്ഥലം: തിരൂർ (തുഞ്ചൻപറമ്പ്, മലപ്പുറം)", "മലയാളം ശ്രേഷ്ഠഭാഷാ പദവി: 2013", "ആദ്യ മലയാള നിഘണ്ടു (മലയാളം-ഇംഗ്ലീഷ്): ബെഞ്ചമിൻ ബെയ്‌ലി", "ലക്ഷണമൊത്ത ആദ്യ നോവൽ: ഇന്ദുലേഖ (ഒ. ചന്തുമേനോൻ, 1889)"]}, {"id": "a5", "s": "arts", "q": "ഇന്ത്യ ആദ്യമായി ക്രിക്കറ്റ് ലോകകപ്പ് നേടിയ വർഷം?", "o": ["1975", "1983", "2007", "2011"], "a": 1, "ex": "1983-ൽ കപിൽ ദേവിന്റെ നേതൃത്വത്തിൽ ഇംഗ്ലണ്ടിലെ ലോർഡ്സിൽ വെസ്റ്റ് ഇൻഡീസിനെ തോൽപ്പിച്ചു.", "rel": ["2011 ഏകദിന ലോകകപ്പ്: എം.എസ്. ധോണി", "2007 T20 ലോകകപ്പ്: ധോണി", "2024 T20 ലോകകപ്പ്: രോഹിത് ശർമ്മ", "ക്രിക്കറ്റ് ലോകകപ്പ് ആദ്യമായി നടന്നത്: 1975"]}, {"id": "a6", "s": "arts", "q": "ദേശീയ കായിക ദിനം?", "o": ["ഓഗസ്റ്റ് 29", "ജനുവരി 12", "നവംബർ 14", "ഒക്ടോബർ 2"], "a": 0, "ex": "ഹോക്കി മാന്ത്രികൻ മേജർ ധ്യാൻ ചന്ദിന്റെ ജന്മദിനമായ ഓഗസ്റ്റ് 29 ദേശീയ കായിക ദിനമായി ആചരിക്കുന്നു.", "rel": ["ഖേൽ രത്ന പുരസ്കാരം ഇപ്പോൾ 'മേജർ ധ്യാൻ ചന്ദ് ഖേൽ രത്ന'", "ജനുവരി 12: ദേശീയ യുവജന ദിനം (വിവേകാനന്ദ ജയന്തി)", "ഇന്ത്യയുടെ ദേശീയ കായിക വിനോദമായി ഔദ്യോഗിക പ്രഖ്യാപനമില്ല (ഹോക്കി എന്ന് പൊതുവെ കരുതുന്നു)"]}, {"id": "a7", "s": "arts", "q": "ഒളിമ്പിക്സിൽ വ്യക്തിഗത സ്വർണം നേടിയ ആദ്യ ഇന്ത്യക്കാരൻ?", "o": ["നീരജ് ചോപ്ര", "അഭിനവ് ബിന്ദ്ര", "രാജ്യവർധൻ സിംഗ് റാത്തോഡ്", "ലിയാണ്ടർ പേസ്"], "a": 1, "ex": "2008 ബെയ്ജിംഗ് ഒളിമ്പിക്സിൽ 10 മീ. എയർ റൈഫിൾ ഷൂട്ടിംഗിൽ അഭിനവ് ബിന്ദ്ര സ്വർണം നേടി.", "rel": ["അത്‌ലറ്റിക്സിൽ ആദ്യ ഒളിമ്പിക് സ്വർണം: നീരജ് ചോപ്ര (ജാവലിൻ, ടോക്കിയോ 2020)", "ഒളിമ്പിക്സിൽ മെഡൽ നേടിയ ആദ്യ ഇന്ത്യൻ വനിത: കർണ്ണം മല്ലേശ്വരി (2000)", "ഒളിമ്പിക് ഫൈനലിലെത്തിയ ആദ്യ മലയാളി വനിത: പി.ടി. ഉഷ (1984)"]}, {"id": "a8", "s": "arts", "q": "മലയാളത്തിലെ ലക്ഷണമൊത്ത ആദ്യ നോവൽ?", "o": ["കുന്ദലത", "ഇന്ദുലേഖ", "മാർത്താണ്ഡവർമ്മ", "ശാരദ"], "a": 1, "ex": "1889-ൽ ഒ. ചന്തുമേനോൻ രചിച്ച 'ഇന്ദുലേഖ'. മലയാളത്തിലെ ആദ്യ നോവൽ 'കുന്ദലത' (അപ്പു നെടുങ്ങാടി, 1887).", "rel": ["ആദ്യ ചരിത്ര നോവൽ: മാർത്താണ്ഡവർമ്മ (സി.വി. രാമൻപിള്ള, 1891)", "'ശാരദ': ഒ. ചന്തുമേനോന്റെ അപൂർണ്ണ നോവൽ", "ആദ്യ മലയാള ചെറുകഥ: വാസനാവികൃതി (വേങ്ങയിൽ കുഞ്ഞിരാമൻ നായനാർ)"]}, {"id": "k1", "s": "computer", "q": "'കമ്പ്യൂട്ടറിന്റെ പിതാവ്' എന്നറിയപ്പെടുന്നത്?", "o": ["അലൻ ട്യൂറിംഗ്", "ചാൾസ് ബാബേജ്", "ബിൽ ഗേറ്റ്സ്", "ജോൺ വോൺ ന്യൂമാൻ"], "a": 1, "ex": "അനലിറ്റിക്കൽ എഞ്ചിൻ രൂപകൽപ്പന ചെയ്ത ചാൾസ് ബാബേജ്. ആധുനിക കമ്പ്യൂട്ടറിന്റെ അടിസ്ഥാന ഘടകങ്ങൾ അതിലുണ്ടായിരുന്നു.", "rel": ["ആദ്യ കമ്പ്യൂട്ടർ പ്രോഗ്രാമർ: അഡാ ലവ്‌ലേസ്", "കൃത്രിമബുദ്ധിയുടെ പിതാവ്: ജോൺ മക്കാർത്തി", "ആധുനിക കമ്പ്യൂട്ടർ ശാസ്ത്രത്തിന്റെ പിതാവ്: അലൻ ട്യൂറിംഗ്"]}, {"id": "k2", "s": "computer", "q": "1 കിലോബൈറ്റ് (KB) = ?", "o": ["1000 ബൈറ്റ്", "1024 ബൈറ്റ്", "1024 ബിറ്റ്", "8 ബൈറ്റ്"], "a": 1, "ex": "കമ്പ്യൂട്ടർ മെമ്മറിയിൽ 1 KB = 2¹⁰ = 1024 ബൈറ്റ്.", "rel": ["1 ബൈറ്റ് = 8 ബിറ്റ്", "1 നിബിൾ = 4 ബിറ്റ്", "1 MB = 1024 KB, 1 GB = 1024 MB, 1 TB = 1024 GB"]}, {"id": "k3", "s": "computer", "q": "താഴെ പറയുന്നവയിൽ ഇൻപുട്ട് ഉപകരണം ഏത്?", "o": ["മോണിറ്റർ", "പ്രിന്റർ", "കീബോർഡ്", "സ്പീക്കർ"], "a": 2, "ex": "കീബോർഡ് വഴി കമ്പ്യൂട്ടറിലേക്ക് വിവരങ്ങൾ നൽകുന്നു — ഇൻപുട്ട് ഉപകരണം. മോണിറ്റർ, പ്രിന്റർ, സ്പീക്കർ എന്നിവ ഔട്ട്പുട്ട് ഉപകരണങ്ങളാണ്.", "rel": ["മറ്റ് ഇൻപുട്ട്: മൗസ്, സ്കാനർ, മൈക്രോഫോൺ, ജോയ്സ്റ്റിക്", "ടച്ച് സ്ക്രീൻ: ഇൻപുട്ടും ഔട്ട്പുട്ടും", "കമ്പ്യൂട്ടറിന്റെ തലച്ചോർ: CPU (Central Processing Unit)"]}, {"id": "k4", "s": "computer", "q": "വേൾഡ് വൈഡ് വെബ് (WWW) കണ്ടുപിടിച്ചത്?", "o": ["ടിം ബെർണേഴ്സ് ലീ", "വിന്റൺ സെർഫ്", "മാർക്ക് സക്കർബർഗ്", "ലാറി പേജ്"], "a": 0, "ex": "1989-ൽ CERN-ൽ പ്രവർത്തിക്കുമ്പോൾ ടിം ബെർണേഴ്സ് ലീ WWW വികസിപ്പിച്ചു.", "rel": ["ഇന്റർനെറ്റിന്റെ പിതാവ്: വിന്റൺ സെർഫ്", "ആദ്യ വെബ് ബ്രൗസർ: WorldWideWeb (Nexus)", "HTML: HyperText Markup Language", "HTTP: HyperText Transfer Protocol"]}, {"id": "k5", "s": "computer", "q": "വൈദ്യുതി നിലച്ചാൽ ഉള്ളടക്കം നഷ്ടപ്പെടുന്ന മെമ്മറി?", "o": ["ROM", "RAM", "ഹാർഡ് ഡിസ്ക്", "പെൻഡ്രൈവ്"], "a": 1, "ex": "RAM (Random Access Memory) ഒരു വോളറ്റൈൽ മെമ്മറിയാണ് — വൈദ്യുതി പോയാൽ വിവരങ്ങൾ നഷ്ടമാകും. ROM നോൺ-വോളറ്റൈൽ.", "rel": ["ROM: Read Only Memory", "കാഷെ മെമ്മറി: ഏറ്റവും വേഗതയുള്ള മെമ്മറി", "കമ്പ്യൂട്ടർ ഓണാകുമ്പോൾ നടക്കുന്ന പ്രക്രിയ: ബൂട്ടിംഗ്"]}, {"id": "k6", "s": "computer", "q": "ഇന്ത്യ വികസിപ്പിച്ച ആദ്യ സൂപ്പർ കമ്പ്യൂട്ടർ?", "o": ["ആദിത്യ", "പരം 8000", "പ്രത്യുഷ്", "സാഗ"], "a": 1, "ex": "1991-ൽ C-DAC (പൂനെ) വിജയ് ഭട്കറുടെ നേതൃത്വത്തിൽ 'പരം 8000' വികസിപ്പിച്ചു.", "rel": ["ഇന്ത്യൻ സൂപ്പർ കമ്പ്യൂട്ടറിന്റെ പിതാവ്: വിജയ് ഭട്കർ", "സൂപ്പർ കമ്പ്യൂട്ടറിന്റെ പിതാവ്: സെയ്മൂർ ക്രേ", "കാലാവസ്ഥാ പ്രവചനത്തിന്: പ്രത്യുഷ്, മിഹിർ"]}, {"id": "b1", "s": "biology", "q": "മനുഷ്യശരീരത്തിലെ ഏറ്റവും വലിയ ഗ്രന്ഥി?", "o": ["പാൻക്രിയാസ്", "തൈറോയ്ഡ്", "കരൾ", "പിറ്റ്യൂട്ടറി"], "a": 2, "ex": "കരൾ (Liver) ആണ് ഏറ്റവും വലിയ ഗ്രന്ഥി. പിത്തരസം ഉൽപ്പാദിപ്പിക്കുന്നു, വിഷാംശങ്ങൾ നീക്കുന്നു.", "rel": ["ഏറ്റവും വലിയ അവയവം: ത്വക്ക്", "ഏറ്റവും വലിയ അന്തഃസ്രാവി ഗ്രന്ഥി: തൈറോയ്ഡ്", "'മാസ്റ്റർ ഗ്രന്ഥി': പിറ്റ്യൂട്ടറി", "പിത്തരസം സംഭരിക്കുന്നത്: പിത്താശയം"]}, {"id": "b2", "s": "biology", "q": "രക്തം കട്ടപിടിക്കാൻ സഹായിക്കുന്ന വിറ്റാമിൻ?", "o": ["വിറ്റാമിൻ A", "വിറ്റാമിൻ C", "വിറ്റാമിൻ D", "വിറ്റാമിൻ K"], "a": 3, "ex": "വിറ്റാമിൻ K രക്തം കട്ടപിടിക്കുന്നതിന് ആവശ്യമായ ഘടകങ്ങളുടെ ഉൽപ്പാദനത്തിന് സഹായിക്കുന്നു.", "rel": ["രക്തം കട്ടപിടിക്കാൻ സഹായിക്കുന്ന കോശങ്ങൾ: പ്ലേറ്റ്ലെറ്റുകൾ", "രക്തം കട്ടപിടിക്കാത്ത രോഗം: ഹീമോഫീലിയ ('രാജകീയ രോഗം')", "കൊഴുപ്പിൽ ലയിക്കുന്ന വിറ്റാമിനുകൾ: A, D, E, K"]}, {"id": "b3", "s": "biology", "q": "സ്കർവി രോഗത്തിന് കാരണം ഏത് വിറ്റാമിന്റെ കുറവാണ്?", "o": ["വിറ്റാമിൻ A", "വിറ്റാമിൻ B1", "വിറ്റാമിൻ C", "വിറ്റാമിൻ D"], "a": 2, "ex": "വിറ്റാമിൻ C (അസ്കോർബിക് ആസിഡ്) കുറവ് മോണയിൽ നിന്ന് രക്തസ്രാവം ഉണ്ടാക്കുന്ന സ്കർവിക്ക് കാരണമാകുന്നു. നെല്ലിക്ക, ഓറഞ്ച്, നാരങ്ങ എന്നിവയിൽ ധാരാളം.", "rel": ["നിശാന്ധത: വിറ്റാമിൻ A", "ബെറിബെറി: വിറ്റാമിൻ B1 (തയാമിൻ)", "കണ (റിക്കറ്റ്സ്): വിറ്റാമിൻ D", "പെല്ലഗ്ര: വിറ്റാമിൻ B3 (നിയാസിൻ)"]}, {"id": "b4", "s": "biology", "q": "'സാർവത്രിക ദാതാവ്' (Universal Donor) എന്നറിയപ്പെടുന്ന രക്തഗ്രൂപ്പ്?", "o": ["A", "B", "AB", "O"], "a": 3, "ex": "O ഗ്രൂപ്പ് (പ്രത്യേകിച്ച് O നെഗറ്റീവ്) രക്തത്തിൽ A, B ആന്റിജനുകൾ ഇല്ലാത്തതിനാൽ ആർക്കും നൽകാം.", "rel": ["സാർവത്രിക സ്വീകർത്താവ്: AB ഗ്രൂപ്പ്", "രക്തഗ്രൂപ്പ് കണ്ടുപിടിച്ചത്: കാൾ ലാൻഡ്സ്റ്റെയ്നർ", "Rh ഘടകം കണ്ടെത്തിയത്: റീസസ് കുരങ്ങിൽ", "ലോക രക്തദാന ദിനം: ജൂൺ 14"]}, {"id": "b5", "s": "biology", "q": "മനുഷ്യശരീരത്തിലെ ഏറ്റവും നീളം കൂടിയ അസ്ഥി?", "o": ["ടിബിയ", "ഹ്യൂമറസ്", "ഫീമർ (തുടയെല്ല്)", "ഫിബുല"], "a": 2, "ex": "തുടയെല്ല് (ഫീമർ) ആണ് ഏറ്റവും നീളവും ബലവുമുള്ള അസ്ഥി.", "rel": ["ഏറ്റവും ചെറിയ അസ്ഥി: സ്റ്റേപ്പിസ് (ചെവിയിൽ)", "മുതിർന്നവരിൽ 206 അസ്ഥികൾ", "നവജാത ശിശുവിൽ ഏകദേശം 300 അസ്ഥികൾ", "അസ്ഥികളെക്കുറിച്ചുള്ള പഠനം: ഓസ്റ്റിയോളജി"]}, {"id": "b6", "s": "biology", "q": "ഇൻസുലിൻ ഉൽപ്പാദിപ്പിക്കുന്ന ഗ്രന്ഥി?", "o": ["കരൾ", "പാൻക്രിയാസ്", "അഡ്രിനൽ", "തൈറോയ്ഡ്"], "a": 1, "ex": "പാൻക്രിയാസിലെ ഐലറ്റ്സ് ഓഫ് ലാംഗർഹാൻസിലെ ബീറ്റ കോശങ്ങൾ ഇൻസുലിൻ ഉൽപ്പാദിപ്പിക്കുന്നു. രക്തത്തിലെ പഞ്ചസാരയുടെ അളവ് നിയന്ത്രിക്കുന്നു.", "rel": ["ഇൻസുലിൻ കുറവ്: പ്രമേഹം (Diabetes mellitus)", "ഗ്ലൂക്കഗോൺ: ആൽഫ കോശങ്ങൾ", "'അടിയന്തര ഹോർമോൺ': അഡ്രിനാലിൻ", "ലോക പ്രമേഹ ദിനം: നവംബർ 14"]}, {"id": "b7", "s": "biology", "q": "കോശത്തിന്റെ 'ഊർജ്ജനിലയം' (Powerhouse) എന്നറിയപ്പെടുന്നത്?", "o": ["ന്യൂക്ലിയസ്", "റൈബോസോം", "മൈറ്റോകോൺഡ്രിയ", "ലൈസോസോം"], "a": 2, "ex": "മൈറ്റോകോൺഡ്രിയയിൽ കോശശ്വസനം നടന്ന് ATP രൂപത്തിൽ ഊർജ്ജം ഉൽപ്പാദിപ്പിക്കുന്നു.", "rel": ["'ആത്മഹത്യാ സഞ്ചി': ലൈസോസോം", "പ്രോട്ടീൻ നിർമ്മാണം: റൈബോസോം", "കോശത്തിന്റെ നിയന്ത്രണകേന്ദ്രം: ന്യൂക്ലിയസ്", "കോശം കണ്ടെത്തിയത്: റോബർട്ട് ഹുക്ക് (1665)"]}, {"id": "b8", "s": "biology", "q": "മലേറിയ പരത്തുന്ന കൊതുക്?", "o": ["ക്യൂലക്സ്", "ഈഡിസ്", "അനോഫിലസ് പെൺകൊതുക്", "മാൻസോണിയ"], "a": 2, "ex": "പ്ലാസ്മോഡിയം എന്ന പ്രോട്ടോസോവയാണ് മലേറിയക്ക് കാരണം. ഇത് പരത്തുന്നത് അനോഫിലസ് പെൺകൊതുകാണ്.", "rel": ["ഡെങ്കി, ചിക്കുൻഗുനിയ, സിക്ക: ഈഡിസ് കൊതുക്", "മന്ത് (ഫൈലേറിയ): ക്യൂലക്സ്", "മലേറിയക്ക് മരുന്ന്: ക്വിനിൻ (സിങ്കോണ മരത്തിൽ നിന്ന്)", "ലോക മലേറിയ ദിനം: ഏപ്രിൽ 25"]}, {"id": "b9", "s": "biology", "q": "പെനിസിലിൻ കണ്ടുപിടിച്ചത്?", "o": ["ലൂയി പാസ്ചർ", "എഡ്വേർഡ് ജെന്നർ", "അലക്സാണ്ടർ ഫ്ലെമിംഗ്", "റോബർട്ട് കോക്ക്"], "a": 2, "ex": "1928-ൽ അലക്സാണ്ടർ ഫ്ലെമിംഗ് പെനിസിലിൻ കണ്ടുപിടിച്ചു — ലോകത്തിലെ ആദ്യ ആന്റിബയോട്ടിക്.", "rel": ["വസൂരി വാക്സിൻ: എഡ്വേർഡ് ജെന്നർ", "പേവിഷ വാക്സിൻ: ലൂയി പാസ്ചർ", "ക്ഷയരോഗാണു കണ്ടെത്തിയത്: റോബർട്ട് കോക്ക്", "പോളിയോ വാക്സിൻ: ജോനാസ് സാൽക്ക്"]}, {"id": "b10", "s": "biology", "q": "പ്രകാശസംശ്ലേഷണ (Photosynthesis) സമയത്ത് സസ്യങ്ങൾ പുറത്തുവിടുന്ന വാതകം?", "o": ["കാർബൺ ഡയോക്സൈഡ്", "ഓക്സിജൻ", "നൈട്രജൻ", "ഹൈഡ്രജൻ"], "a": 1, "ex": "സസ്യങ്ങൾ CO₂, ജലം, സൂര്യപ്രകാശം എന്നിവ ഉപയോഗിച്ച് ഗ്ലൂക്കോസ് നിർമ്മിക്കുകയും ഓക്സിജൻ പുറത്തുവിടുകയും ചെയ്യുന്നു.", "rel": ["നടക്കുന്നത്: ഹരിതകണം (ക്ലോറോപ്ലാസ്റ്റ്)", "പച്ചനിറത്തിന് കാരണം: ക്ലോറോഫിൽ", "പുറത്തുവിടുന്ന ഓക്സിജൻ വരുന്നത് ജലത്തിൽ നിന്ന്"]}, {"id": "b11", "s": "biology", "q": "സാധാരണ മനുഷ്യന്റെ രക്തസമ്മർദ്ദം?", "o": ["120/80 mmHg", "140/100 mmHg", "100/60 mmHg", "80/120 mmHg"], "a": 0, "ex": "സാധാരണ രക്തസമ്മർദ്ദം 120/80 mmHg. 120 സിസ്റ്റോളിക്, 80 ഡയസ്റ്റോളിക് മർദ്ദം.", "rel": ["രക്തസമ്മർദ്ദം അളക്കുന്ന ഉപകരണം: സ്ഫിഗ്മോമാനോമീറ്റർ", "സാധാരണ ശരീര താപനില: 37°C (98.6°F)", "ഹൃദയമിടിപ്പ്: മിനിറ്റിൽ ഏകദേശം 72", "ഒരു മുതിർന്ന വ്യക്തിയിൽ ഏകദേശം 5-6 ലിറ്റർ രക്തം"]}, {"id": "b12", "s": "biology", "q": "നിശാന്ധതയ്ക്ക് (Night blindness) കാരണം ഏത് വിറ്റാമിന്റെ കുറവ്?", "o": ["വിറ്റാമിൻ A", "വിറ്റാമിൻ B12", "വിറ്റാമിൻ E", "വിറ്റാമിൻ K"], "a": 0, "ex": "വിറ്റാമിൻ A (റെറ്റിനോൾ) കുറവ് നിശാന്ധതയ്ക്ക് കാരണമാകുന്നു. കാരറ്റ്, പപ്പായ, ഇലക്കറികൾ എന്നിവയിൽ ധാരാളം.", "rel": ["കാരറ്റിലെ ബീറ്റാ കരോട്ടിൻ വിറ്റാമിൻ A ആയി മാറുന്നു", "വിറ്റാമിൻ B12-ൽ കോബാൾട്ട് അടങ്ങിയിരിക്കുന്നു", "വിറ്റാമിൻ E: 'പ്രത്യുൽപാദന വിറ്റാമിൻ'", "സൂര്യപ്രകാശത്തിൽ നിന്ന്: വിറ്റാമിൻ D"]}, {"id": "p1", "s": "physics", "q": "ശബ്ദം ഏറ്റവും വേഗത്തിൽ സഞ്ചരിക്കുന്ന മാധ്യമം?", "o": ["വായു", "ജലം", "ഖരം (ഉരുക്ക്)", "ശൂന്യത"], "a": 2, "ex": "ഖരവസ്തുക്കളിൽ കണികകൾ അടുത്തടുത്തായതിനാൽ ശബ്ദം ഏറ്റവും വേഗത്തിൽ സഞ്ചരിക്കുന്നു. ശൂന്യതയിൽ ശബ്ദത്തിന് സഞ്ചരിക്കാനാവില്ല.", "rel": ["വായുവിൽ ശബ്ദവേഗം: ഏകദേശം 340 മീ/സെ", "ശബ്ദത്തിന്റെ തീവ്രതയുടെ യൂണിറ്റ്: ഡെസിബെൽ (dB)", "മനുഷ്യന് കേൾക്കാവുന്ന ആവൃത്തി: 20 Hz – 20,000 Hz", "20,000 Hz-ന് മുകളിൽ: അൾട്രാസോണിക്"]}, {"id": "p2", "s": "physics", "q": "ബലത്തിന്റെ (Force) SI യൂണിറ്റ്?", "o": ["ജൂൾ", "ന്യൂട്ടൺ", "വാട്ട്", "പാസ്കൽ"], "a": 1, "ex": "ബലത്തിന്റെ SI യൂണിറ്റ് ന്യൂട്ടൺ (N). 1 N = 1 kg·m/s².", "rel": ["പ്രവൃത്തി/ഊർജ്ജം: ജൂൾ", "പവർ: വാട്ട് (1 HP = 746 W)", "മർദ്ദം: പാസ്കൽ", "ന്യൂട്ടന്റെ രണ്ടാം ചലന നിയമം: F = ma"]}, {"id": "p3", "s": "physics", "q": "ആകാശം നീലനിറത്തിൽ കാണപ്പെടാൻ കാരണം?", "o": ["പ്രതിഫലനം", "അപവർത്തനം", "വിസരണം", "ഡിഫ്രാക്ഷൻ"], "a": 2, "ex": "അന്തരീക്ഷത്തിലെ കണികകൾ തരംഗദൈർഘ്യം കുറഞ്ഞ നീല പ്രകാശത്തെ കൂടുതൽ വിസരണം (Scattering) ചെയ്യുന്നതിനാൽ ആകാശം നീലയായി കാണുന്നു.", "rel": ["സൂര്യോദയ/അസ്തമയ സമയത്ത് ചുവപ്പ്: വിസരണം", "മഴവില്ല്: പ്രകീർണനം (Dispersion)", "രാമൻ പ്രഭാവം: പ്രകാശ വിസരണവുമായി ബന്ധപ്പെട്ടത് (1928)", "അപകട സിഗ്നലിന് ചുവപ്പ്: ഏറ്റവും കുറവ് വിസരണം"]}, {"id": "p4", "s": "physics", "q": "ദേശീയ ശാസ്ത്രദിനമായി ആചരിക്കുന്ന ഫെബ്രുവരി 28 ഏത് കണ്ടുപിടിത്തത്തിന്റെ ഓർമ്മയാണ്?", "o": ["രാമൻ പ്രഭാവം", "ആപേക്ഷികതാ സിദ്ധാന്തം", "ബോസ്-ഐൻസ്റ്റൈൻ സ്ഥിതിവിവരം", "ചന്ദ്രശേഖർ പരിധി"], "a": 0, "ex": "1928 ഫെബ്രുവരി 28-ന് സി.വി. രാമൻ 'രാമൻ പ്രഭാവം' പ്രഖ്യാപിച്ചു. ഇതിന് 1930-ൽ ഭൗതികശാസ്ത്ര നൊബേൽ ലഭിച്ചു.", "rel": ["ശാസ്ത്രത്തിൽ നൊബേൽ നേടിയ ആദ്യ ഏഷ്യക്കാരൻ: സി.വി. രാമൻ", "ഭാരതരത്നം: 1954", "ചന്ദ്രശേഖർ പരിധി: എസ്. ചന്ദ്രശേഖർ (നൊബേൽ 1983)"]}, {"id": "p5", "s": "physics", "q": "വൈദ്യുത പ്രതിരോധത്തിന്റെ (Resistance) യൂണിറ്റ്?", "o": ["ആമ്പിയർ", "വോൾട്ട്", "ഓം", "കൂളോം"], "a": 2, "ex": "പ്രതിരോധത്തിന്റെ യൂണിറ്റ് ഓം (Ω). ഓം നിയമം: V = IR.", "rel": ["വൈദ്യുത പ്രവാഹം: ആമ്പിയർ", "പൊട്ടൻഷ്യൽ വ്യത്യാസം: വോൾട്ട്", "ചാർജ്: കൂളോം", "വൈദ്യുതോർജ്ജത്തിന്റെ വാണിജ്യ യൂണിറ്റ്: കിലോവാട്ട് അവർ (kWh) = 1 യൂണിറ്റ്"]}, {"id": "p6", "s": "physics", "q": "ജലത്തിന് ഏറ്റവും കൂടുതൽ സാന്ദ്രതയുള്ള താപനില?", "o": ["0°C", "4°C", "37°C", "100°C"], "a": 1, "ex": "4°C-ൽ ജലത്തിന് പരമാവധി സാന്ദ്രത. ഇതിനെ ജലത്തിന്റെ 'അസാധാരണ വികാസം' (Anomalous expansion) എന്ന് വിളിക്കുന്നു. അതിനാൽ തണുപ്പുകാലത്ത് കുളങ്ങളുടെ അടിയിൽ ജലജീവികൾ ജീവിക്കുന്നു.", "rel": ["ജലത്തിന്റെ തിളനില: 100°C (സമുദ്രനിരപ്പിൽ)", "ഐസിന്റെ ദ്രവണാങ്കം: 0°C", "−40°-ൽ സെൽഷ്യസും ഫാരൻഹീറ്റും തുല്യം"]}, {"id": "p7", "s": "physics", "q": "ഹ്രസ്വദൃഷ്ടി (Myopia) പരിഹരിക്കാൻ ഉപയോഗിക്കുന്ന ലെൻസ്?", "o": ["കോൺവെക്സ് ലെൻസ്", "കോൺകേവ് ലെൻസ്", "സിലിണ്ട്രിക്കൽ ലെൻസ്", "ബൈഫോക്കൽ ലെൻസ്"], "a": 1, "ex": "ഹ്രസ്വദൃഷ്ടിയിൽ ദൂരെയുള്ളവ കാണാൻ കഴിയില്ല. കോൺകേവ് (അവതല) ലെൻസ് ഉപയോഗിച്ച് പരിഹരിക്കുന്നു.", "rel": ["ദീർഘദൃഷ്ടി (Hypermetropia): കോൺവെക്സ് ലെൻസ്", "അസ്റ്റിഗ്മാറ്റിസം: സിലിണ്ട്രിക്കൽ ലെൻസ്", "വെള്ളെഴുത്ത് (Presbyopia): ബൈഫോക്കൽ ലെൻസ്", "ലെൻസിന്റെ പവർ: ഡയോപ്റ്റർ"]}, {"id": "p8", "s": "physics", "q": "ശൂന്യതയിൽ പ്രകാശത്തിന്റെ വേഗത?", "o": ["3 × 10⁵ m/s", "3 × 10⁸ m/s", "3 × 10⁸ km/s", "340 m/s"], "a": 1, "ex": "ശൂന്യതയിൽ പ്രകാശവേഗം ഏകദേശം 3 × 10⁸ മീ/സെ (3 ലക്ഷം കി.മീ/സെ).", "rel": ["സൂര്യപ്രകാശം ഭൂമിയിലെത്താൻ: ഏകദേശം 8 മിനിറ്റ് 20 സെക്കൻഡ്", "ചന്ദ്രനിൽ നിന്ന്: ഏകദേശം 1.3 സെക്കൻഡ്", "പ്രകാശവർഷം: ദൂരത്തിന്റെ യൂണിറ്റ്"]}, {"id": "ch1", "s": "chemistry", "q": "അടുക്കള ഉപ്പിന്റെ രാസനാമം?", "o": ["സോഡിയം ബൈകാർബണേറ്റ്", "സോഡിയം ക്ലോറൈഡ്", "സോഡിയം കാർബണേറ്റ്", "കാൽസ്യം ക്ലോറൈഡ്"], "a": 1, "ex": "അടുക്കള ഉപ്പ് സോഡിയം ക്ലോറൈഡ് (NaCl) ആണ്.", "rel": ["അപ്പക്കാരം (Baking soda): സോഡിയം ബൈകാർബണേറ്റ് (NaHCO₃)", "അലക്കുകാരം (Washing soda): സോഡിയം കാർബണേറ്റ്", "ബ്ലീച്ചിംഗ് പൗഡർ: കാൽസ്യം ഓക്സിക്ലോറൈഡ്", "പ്ലാസ്റ്റർ ഓഫ് പാരിസ്: കാൽസ്യം സൾഫേറ്റ് ഹെമിഹൈഡ്രേറ്റ്"]}, {"id": "ch2", "s": "chemistry", "q": "സാധാരണ താപനിലയിൽ ദ്രാവകാവസ്ഥയിലുള്ള ലോഹം?", "o": ["സോഡിയം", "മെർക്കുറി (രസം)", "ബ്രോമിൻ", "ഗാലിയം"], "a": 1, "ex": "മെർക്കുറി (Hg) ആണ് സാധാരണ താപനിലയിൽ ദ്രാവകമായ ലോഹം. ബ്രോമിൻ ദ്രാവകമായ അലോഹമാണ്.", "rel": ["ദ്രാവക അലോഹം: ബ്രോമിൻ", "തെർമോമീറ്ററിൽ ഉപയോഗിക്കുന്നു: മെർക്കുറി", "മെർക്കുറി വിഷബാധ: മിനമാതാ രോഗം", "കൈയിൽ വെച്ചാൽ ഉരുകുന്ന ലോഹം: ഗാലിയം"]}, {"id": "ch3", "s": "chemistry", "q": "'ചിരിപ്പിക്കുന്ന വാതകം' (Laughing gas)?", "o": ["നൈട്രിക് ഓക്സൈഡ്", "നൈട്രസ് ഓക്സൈഡ്", "കാർബൺ മോണോക്സൈഡ്", "അമോണിയ"], "a": 1, "ex": "നൈട്രസ് ഓക്സൈഡ് (N₂O) ആണ് ചിരിപ്പിക്കുന്ന വാതകം. ശസ്ത്രക്രിയകളിൽ അനസ്തേഷ്യക്കായി ഉപയോഗിച്ചിരുന്നു.", "rel": ["ഏറ്റവും ഭാരം കുറഞ്ഞ മൂലകം: ഹൈഡ്രജൻ", "കണ്ണീർ വാതകം: ക്ലോറോപിക്രിൻ / CS വാതകം", "ചതുപ്പ് വാതകം: മീഥെയ്ൻ", "പാചകവാതകം (LPG): പ്രധാനമായും ബ്യൂട്ടെയ്ൻ, പ്രൊപ്പെയ്ൻ"]}, {"id": "ch4", "s": "chemistry", "q": "ആവർത്തനപ്പട്ടികയുടെ (Periodic table) പിതാവ്?", "o": ["ഡാൾട്ടൺ", "ദിമിത്രി മെൻഡലിയേഫ്", "മോസ്‌ലി", "ലാവോസിയെ"], "a": 1, "ex": "1869-ൽ ദിമിത്രി മെൻഡലിയേഫ് അറ്റോമിക ഭാരത്തിന്റെ അടിസ്ഥാനത്തിൽ മൂലകങ്ങളെ ക്രമീകരിച്ചു.", "rel": ["ആധുനിക ആവർത്തന നിയമം (അറ്റോമിക നമ്പർ): ഹെൻറി മോസ്‌ലി", "ആധുനിക രസതന്ത്രത്തിന്റെ പിതാവ്: ലാവോസിയെ", "അണു സിദ്ധാന്തം: ജോൺ ഡാൾട്ടൺ", "ആവർത്തനപ്പട്ടികയിൽ 118 മൂലകങ്ങൾ, 18 ഗ്രൂപ്പ്, 7 പീരിയഡ്"]}, {"id": "ch5", "s": "chemistry", "q": "ഭോപ്പാൽ ദുരന്തത്തിന് കാരണമായ വാതകം?", "o": ["മീഥെയ്ൻ", "ക്ലോറിൻ", "മീഥൈൽ ഐസോസയനേറ്റ്", "ഫോസ്ജീൻ"], "a": 2, "ex": "1984 ഡിസംബർ 2-3 രാത്രി ഭോപ്പാലിലെ യൂണിയൻ കാർബൈഡ് ഫാക്ടറിയിൽ നിന്ന് മീഥൈൽ ഐസോസയനേറ്റ് (MIC) ചോർന്നു.", "rel": ["ഡിസംബർ 2: ദേശീയ മലിനീകരണ നിയന്ത്രണ ദിനം", "ചെർണോബിൽ ആണവ ദുരന്തം: 1986 (യുക്രെയ്ൻ)", "പരിസ്ഥിതി സംരക്ഷണ നിയമം: 1986"]}, {"id": "ch6", "s": "chemistry", "q": "വജ്രം (Diamond) ഏത് മൂലകത്തിന്റെ രൂപാന്തരമാണ്?", "o": ["സിലിക്കൺ", "കാർബൺ", "സൾഫർ", "ഫോസ്ഫറസ്"], "a": 1, "ex": "വജ്രം, ഗ്രാഫൈറ്റ്, ഫുള്ളറീൻ എന്നിവ കാർബണിന്റെ രൂപാന്തരങ്ങളാണ്. ഏറ്റവും കാഠിന്യമുള്ള പ്രകൃതിദത്ത വസ്തു വജ്രം.", "rel": ["വൈദ്യുതി കടത്തിവിടുന്ന അലോഹം: ഗ്രാഫൈറ്റ്", "പെൻസിൽ 'ലെഡ്': ഗ്രാഫൈറ്റ്", "വജ്രത്തിന്റെ തിളക്കത്തിന് കാരണം: പൂർണ്ണ ആന്തരിക പ്രതിഫലനം"]}, {"id": "ch7", "s": "chemistry", "q": "ഓസോൺ പാളിയുടെ ശോഷണത്തിന് പ്രധാന കാരണം?", "o": ["കാർബൺ ഡയോക്സൈഡ്", "ക്ലോറോഫ്ലൂറോ കാർബണുകൾ (CFC)", "നൈട്രജൻ", "ഓക്സിജൻ"], "a": 1, "ex": "റഫ്രിജറേറ്ററുകളിലും എയറോസോളുകളിലും ഉപയോഗിച്ചിരുന്ന CFC-കളിലെ ക്ലോറിൻ ഓസോൺ തന്മാത്രകളെ നശിപ്പിക്കുന്നു.", "rel": ["ഓസോൺ ദിനം: സെപ്റ്റംബർ 16", "മോൺട്രിയൽ ഉടമ്പടി: 1987", "ഓസോൺ പാളി: സ്ട്രാറ്റോസ്ഫിയറിൽ", "ഓസോൺ കനം അളക്കുന്ന യൂണിറ്റ്: ഡോബ്സൺ"]}, {"id": "ch8", "s": "chemistry", "q": "ആസിഡുകളുടെ pH മൂല്യം?", "o": ["7", "7-ൽ കുറവ്", "7-ൽ കൂടുതൽ", "14"], "a": 1, "ex": "pH 7-ൽ കുറവ്: ആസിഡ്; 7: നിർവീര്യം (ശുദ്ധജലം); 7-ൽ കൂടുതൽ: ക്ഷാരം (ബേസ്).", "rel": ["pH സ്കെയിൽ: 0 മുതൽ 14 വരെ", "മനുഷ്യരക്തത്തിന്റെ pH: ഏകദേശം 7.4", "ആമാശയത്തിലെ ആസിഡ്: ഹൈഡ്രോക്ലോറിക് ആസിഡ്", "നാരങ്ങയിൽ: സിട്രിക് ആസിഡ്; പുളിയിൽ: ടാർടാറിക് ആസിഡ്"]}, {"id": "ch9", "s": "chemistry", "q": "ഇരുമ്പ് തുരുമ്പിക്കുമ്പോൾ ഉണ്ടാകുന്ന പദാർത്ഥം?", "o": ["അയൺ സൾഫേറ്റ്", "ജലാംശമുള്ള അയൺ ഓക്സൈഡ്", "അയൺ കാർബണേറ്റ്", "അയൺ ക്ലോറൈഡ്"], "a": 1, "ex": "ഈർപ്പവും ഓക്സിജനും ഉള്ളപ്പോൾ ഇരുമ്പ് ജലാംശമുള്ള അയൺ ഓക്സൈഡ് (Fe₂O₃·xH₂O) ആയി മാറുന്നു — ഇതാണ് തുരുമ്പ്.", "rel": ["തുരുമ്പ് തടയാൻ സിങ്ക് പൂശുന്നത്: ഗാൽവനൈസേഷൻ", "സ്റ്റെയിൻലെസ് സ്റ്റീൽ: ഇരുമ്പ് + ക്രോമിയം + നിക്കൽ", "ഇരുമ്പിന്റെ അയിര്: ഹേമറ്റൈറ്റ്"]}, {"id": "m1", "s": "maths", "q": "ഒരു സംഖ്യയുടെ 25% = 60 ആയാൽ സംഖ്യ ഏത്?", "o": ["150", "200", "240", "300"], "a": 2, "ex": "25% = 1/4. സംഖ്യ × 1/4 = 60 ⇒ സംഖ്യ = 60 × 4 = 240.", "rel": ["എളുപ്പവഴി: 10% = 1/10, 20% = 1/5, 25% = 1/4, 50% = 1/2", "x-ന്റെ y% = y-ന്റെ x%", "12½% = 1/8, 33⅓% = 1/3"]}, {"id": "m2", "s": "maths", "q": "12 പേർ 10 ദിവസം കൊണ്ട് ചെയ്തു തീർക്കുന്ന ജോലി 8 പേർ എത്ര ദിവസം കൊണ്ട് ചെയ്യും?", "o": ["12", "15", "18", "20"], "a": 1, "ex": "ആകെ ജോലി = 12 × 10 = 120 ആൾദിവസം. 8 പേർക്ക്: 120 ÷ 8 = 15 ദിവസം.", "rel": ["സൂത്രവാക്യം: M₁ × D₁ = M₂ × D₂", "ആളുകൾ കൂടിയാൽ ദിവസം കുറയും (വിപരീത അനുപാതം)", "A ഒരു ജോലി x ദിവസം, B y ദിവസം: ഒന്നിച്ച് xy/(x+y) ദിവസം"]}, {"id": "m3", "s": "maths", "q": "72 കി.മീ/മണിക്കൂർ = എത്ര മീറ്റർ/സെക്കൻഡ്?", "o": ["15", "18", "20", "25"], "a": 2, "ex": "കി.മീ/മ നെ മീ/സെ ആക്കാൻ 5/18 കൊണ്ട് ഗുണിക്കുക: 72 × 5/18 = 20 മീ/സെ.", "rel": ["മീ/സെ → കി.മീ/മ: 18/5 കൊണ്ട് ഗുണിക്കുക", "36 കി.മീ/മ = 10 മീ/സെ", "വേഗം = ദൂരം ÷ സമയം"]}, {"id": "m4", "s": "maths", "q": "1000 രൂപയ്ക്ക് 10% സാധാരണ പലിശ നിരക്കിൽ 3 വർഷത്തെ പലിശ എത്ര?", "o": ["100", "300", "331", "1300"], "a": 1, "ex": "സാധാരണ പലിശ = PNR/100 = 1000 × 3 × 10 / 100 = 300 രൂപ.", "rel": ["കൂട്ടുപലിശ (3 വർഷം, 10%) = 331 രൂപ", "കൂട്ടുപലിശ തുക = P(1 + R/100)ⁿ", "2 വർഷത്തെ CI-യും SI-യും തമ്മിലുള്ള വ്യത്യാസം = P(R/100)²"]}, {"id": "m5", "s": "maths", "q": "ഒരു വസ്തു 800 രൂപയ്ക്ക് വാങ്ങി 1000 രൂപയ്ക്ക് വിറ്റാൽ ലാഭശതമാനം?", "o": ["20%", "25%", "30%", "200%"], "a": 1, "ex": "ലാഭം = 1000 − 800 = 200. ലാഭ% = (ലാഭം ÷ വാങ്ങിയ വില) × 100 = 200/800 × 100 = 25%.", "rel": ["ലാഭ%/നഷ്ട% എപ്പോഴും വാങ്ങിയ വിലയുടെ (CP) അടിസ്ഥാനത്തിൽ", "വിറ്റ വില = CP × (100 + ലാഭ%)/100", "ഡിസ്കൗണ്ട് കണക്കാക്കുന്നത് പരസ്യവിലയുടെ (MP) അടിസ്ഥാനത്തിൽ"]}, {"id": "m6", "s": "maths", "q": "1 മുതൽ 50 വരെയുള്ള എണ്ണൽ സംഖ്യകളുടെ തുക?", "o": ["1250", "1275", "1300", "2550"], "a": 1, "ex": "n(n+1)/2 = 50 × 51 / 2 = 1275.", "rel": ["ആദ്യ n ഒറ്റസംഖ്യകളുടെ തുക = n²", "ആദ്യ n ഇരട്ടസംഖ്യകളുടെ തുക = n(n+1)", "ആദ്യ n സംഖ്യകളുടെ വർഗ്ഗങ്ങളുടെ തുക = n(n+1)(2n+1)/6"]}, {"id": "m7", "s": "maths", "q": "12, 18, 24 എന്നിവയുടെ ല.സാ.ഗു (LCM)?", "o": ["36", "48", "72", "144"], "a": 2, "ex": "12 = 2²×3, 18 = 2×3², 24 = 2³×3. LCM = 2³ × 3² = 8 × 9 = 72.", "rel": ["ഉ.സാ.ഘ (HCF) = 6", "രണ്ട് സംഖ്യകളുടെ ഗുണനഫലം = LCM × HCF", "LCM കണ്ടെത്താൻ: ഓരോ അഭാജ്യ ഘടകത്തിന്റെയും ഏറ്റവും വലിയ കൃതി"]}, {"id": "m8", "s": "maths", "q": "5 സംഖ്യകളുടെ ശരാശരി 20. ഒരു സംഖ്യ കൂടി ചേർത്തപ്പോൾ ശരാശരി 22 ആയി. ചേർത്ത സംഖ്യ?", "o": ["22", "30", "32", "42"], "a": 2, "ex": "ആദ്യ തുക = 5 × 20 = 100. പുതിയ തുക = 6 × 22 = 132. ചേർത്ത സംഖ്യ = 132 − 100 = 32.", "rel": ["ശരാശരി = ആകെ തുക ÷ എണ്ണം", "എളുപ്പവഴി: പുതിയ ശരാശരി + (പഴയ എണ്ണം × ശരാശരി വർദ്ധനവ്) = 22 + 5×2 = 32", "ആദ്യ n എണ്ണൽ സംഖ്യകളുടെ ശരാശരി = (n+1)/2"]}, {"id": "m9", "s": "maths", "q": "√1764 = ?", "o": ["38", "42", "44", "48"], "a": 1, "ex": "42 × 42 = 1764. അവസാന അക്കം 4 ആയതിനാൽ വർഗ്ഗമൂലം 2-ലോ 8-ലോ അവസാനിക്കും; 40² = 1600, 45² = 2025 — അതിനാൽ 42.", "rel": ["വർഗ്ഗമൂലം വേഗം: അവസാന അക്കം നോക്കുക (1→1/9, 4→2/8, 9→3/7, 6→4/6, 5→5)", "25² = 625, 35² = 1225", "ഒരു പൂർണ്ണവർഗ്ഗം 2, 3, 7, 8-ൽ അവസാനിക്കില്ല"]}, {"id": "m10", "s": "maths", "q": "400 രൂപ 3 : 5 എന്ന അനുപാതത്തിൽ ഭാഗിച്ചാൽ വലിയ ഭാഗം?", "o": ["150", "200", "240", "250"], "a": 3, "ex": "ആകെ ഭാഗങ്ങൾ = 3 + 5 = 8. ഒരു ഭാഗം = 400 ÷ 8 = 50. വലിയ ഭാഗം = 5 × 50 = 250.", "rel": ["ചെറിയ ഭാഗം = 150", "a:b, b:c തന്നാൽ a:b:c കണ്ടെത്താൻ b തുല്യമാക്കുക", "അനുപാതം മാറില്ല: രണ്ടിനെയും ഒരേ സംഖ്യകൊണ്ട് ഗുണിച്ചാൽ"]}, {"id": "m11", "s": "maths", "q": "150 മീ നീളമുള്ള ഒരു തീവണ്ടി 54 കി.മീ/മ വേഗത്തിൽ ഒരു വൈദ്യുത പോസ്റ്റ് കടക്കാൻ എടുക്കുന്ന സമയം?", "o": ["8 സെക്കൻഡ്", "10 സെക്കൻഡ്", "12 സെക്കൻഡ്", "15 സെക്കൻഡ്"], "a": 1, "ex": "54 × 5/18 = 15 മീ/സെ. പോസ്റ്റ് കടക്കാൻ തീവണ്ടിയുടെ നീളം മാത്രം സഞ്ചരിക്കണം: 150 ÷ 15 = 10 സെക്കൻഡ്.", "rel": ["പ്ലാറ്റ്ഫോം/പാലം കടക്കാൻ: തീവണ്ടിയുടെ നീളം + പ്ലാറ്റ്ഫോമിന്റെ നീളം", "എതിർദിശയിൽ: ആപേക്ഷിക വേഗം = വേഗങ്ങളുടെ തുക", "ഒരേ ദിശയിൽ: വേഗങ്ങളുടെ വ്യത്യാസം"]}, {"id": "m12", "s": "maths", "q": "ഒരു വസ്തുവിന്റെ വില 20% കൂട്ടിയ ശേഷം 20% കുറച്ചാൽ ആകെ മാറ്റം?", "o": ["മാറ്റമില്ല", "4% കുറവ്", "4% വർദ്ധനവ്", "2% കുറവ്"], "a": 1, "ex": "100 → 20% കൂടി 120 → 20% കുറഞ്ഞ് 96. ആകെ 4% കുറവ്. സൂത്രം: x + y + xy/100 = 20 − 20 − 400/100 = −4%.", "rel": ["ഒരേ ശതമാനം കൂട്ടി കുറച്ചാൽ എപ്പോഴും കുറവ് = x²/100 %", "തുടർച്ചയായ രണ്ട് മാറ്റങ്ങൾ: x + y + xy/100", "ജനസംഖ്യാ വളർച്ച: കൂട്ടുപലിശ സൂത്രവാക്യം പോലെ"]}, {"id": "m13", "s": "maths", "q": "ഒരു ചതുരത്തിന്റെ നീളം 12 സെ.മീ, വീതി 8 സെ.മീ. ചുറ്റളവ്?", "o": ["20 സെ.മീ", "40 സെ.മീ", "96 സെ.മീ", "48 സെ.മീ"], "a": 1, "ex": "ചുറ്റളവ് = 2 × (നീളം + വീതി) = 2 × (12 + 8) = 40 സെ.മീ.", "rel": ["പരപ്പളവ് = നീളം × വീതി = 96 ച.സെ.മീ", "സമചതുരത്തിന്റെ ചുറ്റളവ് = 4a, പരപ്പളവ് = a²", "വൃത്തത്തിന്റെ ചുറ്റളവ് = 2πr, പരപ്പളവ് = πr²"]}, {"id": "m14", "s": "maths", "q": "0.125 നെ ഭിന്നസംഖ്യയാക്കിയാൽ?", "o": ["1/4", "1/8", "1/5", "3/8"], "a": 1, "ex": "0.125 = 125/1000 = 1/8.", "rel": ["1/4 = 0.25, 3/4 = 0.75", "1/5 = 0.2, 1/8 = 0.125, 3/8 = 0.375", "1/3 = 0.333…, 2/3 = 0.666…"]}, {"id": "x1", "s": "mental", "q": "2, 6, 12, 20, 30, ? — അടുത്ത സംഖ്യ?", "o": ["40", "42", "44", "48"], "a": 1, "ex": "വ്യത്യാസം: 4, 6, 8, 10, 12. അതിനാൽ 30 + 12 = 42. (n × (n+1): 1×2, 2×3, 3×4 … 6×7 = 42)", "rel": ["ശ്രേണിയിൽ ആദ്യം വ്യത്യാസം നോക്കുക", "പിന്നെ അനുപാതം (×2, ×3) നോക്കുക", "വർഗ്ഗം/ഘനം (1, 4, 9, 16 / 1, 8, 27) പരിശോധിക്കുക"]}, {"id": "x2", "s": "mental", "q": "CAT = 24 എങ്കിൽ DOG = ?", "o": ["24", "26", "27", "30"], "a": 1, "ex": "അക്ഷരങ്ങളുടെ സ്ഥാന സംഖ്യകളുടെ തുക: C(3)+A(1)+T(20) = 24. D(4)+O(15)+G(7) = 26.", "rel": ["ഓർക്കാൻ: E=5, J=10, O=15, T=20, Y=25 ('EJOTY')", "പിന്നിൽ നിന്നുള്ള സ്ഥാനം = 27 − മുന്നിൽ നിന്നുള്ള സ്ഥാനം", "A ↔ Z, B ↔ Y വിപരീത ജോഡികൾ"]}, {"id": "x3", "s": "mental", "q": "ഒരാൾ വടക്കോട്ട് 5 കി.മീ നടന്നു, പിന്നെ വലത്തോട്ട് തിരിഞ്ഞ് 3 കി.മീ, വീണ്ടും വലത്തോട്ട് തിരിഞ്ഞ് 5 കി.മീ നടന്നു. ആരംഭ സ്ഥാനത്തു നിന്ന് അയാൾ എവിടെ?", "o": ["3 കി.മീ കിഴക്ക്", "3 കി.മീ പടിഞ്ഞാറ്", "5 കി.മീ തെക്ക്", "8 കി.മീ കിഴക്ക്"], "a": 0, "ex": "വടക്ക് 5 → വലത്തോട്ട് (കിഴക്ക്) 3 → വലത്തോട്ട് (തെക്ക്) 5. വടക്ക്-തെക്ക് നീക്കങ്ങൾ റദ്ദാകും. ബാക്കി 3 കി.മീ കിഴക്ക്.", "rel": ["വടക്ക് നോക്കി നിൽക്കുമ്പോൾ വലത്: കിഴക്ക്, ഇടത്: പടിഞ്ഞാറ്", "ദിശാ ചോദ്യങ്ങൾക്ക് ചിത്രം വരയ്ക്കുക", "കോണോടുകോൺ ദൂരം: പൈഥഗോറസ് സിദ്ധാന്തം (3-4-5)"]}, {"id": "x4", "s": "mental", "q": "കൂട്ടത്തിൽ പെടാത്തത് ഏത്: 8, 27, 64, 100, 125", "o": ["8", "27", "100", "125"], "a": 2, "ex": "8 = 2³, 27 = 3³, 64 = 4³, 125 = 5³ — എല്ലാം ഘനസംഖ്യകൾ. 100 ഘനമല്ല (10² ആണ്).", "rel": ["1 മുതൽ 10 വരെ ഘനങ്ങൾ: 1, 8, 27, 64, 125, 216, 343, 512, 729, 1000", "64 വർഗ്ഗവും ഘനവുമാണ് (8², 4³)", "1 മുതൽ 30 വരെ വർഗ്ഗങ്ങൾ ഓർത്തിരിക്കുക"]}, {"id": "x5", "s": "mental", "q": "ഒരു ഫോട്ടോ ചൂണ്ടി രാമു പറഞ്ഞു: 'ഇയാളുടെ അമ്മ എന്റെ അമ്മയുടെ ഏക മകളാണ്.' ഫോട്ടോയിലെ ആൾ രാമുവിന്റെ ആര്?", "o": ["സഹോദരൻ", "സഹോദരിയുടെ മകൻ", "മകൻ", "അമ്മാവൻ"], "a": 1, "ex": "രാമുവിന്റെ അമ്മയുടെ ഏക മകൾ = രാമുവിന്റെ സഹോദരി. ഫോട്ടോയിലെ ആളുടെ അമ്മ രാമുവിന്റെ സഹോദരി ആയതിനാൽ അയാൾ രാമുവിന്റെ സഹോദരിയുടെ മകൻ (മരുമകൻ).", "rel": ["ബന്ധ ചോദ്യങ്ങൾ അവസാന ഭാഗത്തുനിന്ന് വിശദീകരിക്കുക", "'അച്ഛന്റെ ഏക മകൻ' — സംസാരിക്കുന്നത് പുരുഷനെങ്കിൽ അയാൾ തന്നെ", "കുടുംബവൃക്ഷം വരച്ച് പരിശോധിക്കുക"]}, {"id": "x6", "s": "mental", "q": "ക്ലോക്കിൽ സമയം 3:30 ആകുമ്പോൾ മണിക്കൂർ സൂചിക്കും മിനിറ്റ് സൂചിക്കും ഇടയിലുള്ള കോൺ?", "o": ["90°", "75°", "60°", "105°"], "a": 1, "ex": "കോൺ = |30H − 5.5M| = |30×3 − 5.5×30| = |90 − 165| = 75°.", "rel": ["സൂത്രം: θ = |30H − 11M/2|", "മിനിറ്റ് സൂചി ഓരോ മിനിറ്റിലും 6° നീങ്ങുന്നു", "മണിക്കൂർ സൂചി ഓരോ മിനിറ്റിലും 0.5° നീങ്ങുന്നു", "ഒരു ദിവസം സൂചികൾ 22 തവണ നേർക്കുനേർ (ഒന്നിക്കുന്നു)"]}, {"id": "x7", "s": "mental", "q": "2024 ജനുവരി 1 തിങ്കളാഴ്ച ആയിരുന്നെങ്കിൽ 2025 ജനുവരി 1 ഏത് ദിവസം?", "o": ["ചൊവ്വ", "ബുധൻ", "വ്യാഴം", "തിങ്കൾ"], "a": 1, "ex": "2024 അധിവർഷം (366 ദിവസം = 52 ആഴ്ച + 2 ദിവസം). അതിനാൽ 2 ദിവസം മുന്നോട്ട്: തിങ്കൾ → ബുധൻ.", "rel": ["സാധാരണ വർഷം: 1 ഒറ്റദിവസം; അധിവർഷം: 2 ഒറ്റദിവസം", "അധിവർഷം: 4 കൊണ്ട് ഹരിക്കാവുന്നത് (നൂറ്റാണ്ട് വർഷങ്ങൾ 400 കൊണ്ട്)", "ഒരു സാധാരണ വർഷത്തിലെ ആദ്യ ദിവസവും അവസാന ദിവസവും ഒന്നായിരിക്കും"]}, {"id": "x8", "s": "mental", "q": "PEN എന്നതിനെ QFO എന്ന് കോഡ് ചെയ്താൽ BOOK എങ്ങനെ കോഡ് ചെയ്യാം?", "o": ["CPPL", "APPJ", "CQQL", "DPPM"], "a": 0, "ex": "ഓരോ അക്ഷരവും അക്ഷരമാലയിൽ ഒരു സ്ഥാനം മുന്നോട്ട്: P→Q, E→F, N→O. അതിനാൽ B→C, O→P, O→P, K→L = CPPL.", "rel": ["കോഡിംഗിൽ ആദ്യം +1, −1, +2 പോലുള്ള നീക്കം നോക്കുക", "അക്ഷരങ്ങൾ തിരിച്ചിട്ടതാണോ (reverse) എന്നും പരിശോധിക്കുക"]}, {"id": "x9", "s": "mental", "q": "കണ്ണ് : കാഴ്ച :: ചെവി : ?", "o": ["ശബ്ദം", "കേൾവി", "തല", "സംസാരം"], "a": 1, "ex": "കണ്ണിന്റെ ധർമ്മം കാഴ്ച; അതുപോലെ ചെവിയുടെ ധർമ്മം കേൾവി.", "rel": ["സമാനബന്ധ ചോദ്യങ്ങളിൽ ആദ്യ ജോഡിയുടെ ബന്ധം കൃത്യമായി കണ്ടെത്തുക", "ഉദാ: ഡോക്ടർ : ആശുപത്രി :: അധ്യാപകൻ : സ്കൂൾ"]}, {"id": "x10", "s": "mental", "q": "40 പേരുള്ള ഒരു വരിയിൽ അനു ഇടത്തുനിന്ന് 15-ാമതാണ്. വലത്തുനിന്ന് എത്രാമത്?", "o": ["25", "26", "24", "27"], "a": 1, "ex": "വലത്തുനിന്നുള്ള സ്ഥാനം = ആകെ − ഇടത്തുനിന്നുള്ള സ്ഥാനം + 1 = 40 − 15 + 1 = 26.", "rel": ["ആകെ ആളുകൾ = ഇടത് സ്ഥാനം + വലത് സ്ഥാനം − 1", "രണ്ടുപേർക്കിടയിലുള്ളവരുടെ എണ്ണം കണക്കാക്കുമ്പോൾ ശ്രദ്ധിക്കുക"]}, {"id": "x11", "s": "mental", "q": "3, 9, 27, 81, ? — അടുത്ത സംഖ്യ?", "o": ["162", "243", "324", "729"], "a": 1, "ex": "ഓരോ സംഖ്യയും മുൻ സംഖ്യയുടെ 3 മടങ്ങ്: 81 × 3 = 243 (3⁵).", "rel": ["ഗുണോത്തര ശ്രേണി (GP): ഒരേ അനുപാതം", "സമാന്തര ശ്രേണി (AP): ഒരേ വ്യത്യാസം", "3-ന്റെ കൃതികൾ: 3, 9, 27, 81, 243, 729"]}, {"id": "en1", "s": "english", "q": "Choose the synonym of 'ABUNDANT'.", "o": ["Scarce", "Plentiful", "Rare", "Empty"], "a": 1, "ex": "'Abundant' എന്നാൽ ധാരാളമുള്ള. പര്യായം: Plentiful. Scarce, Rare എന്നിവ വിപരീതാർത്ഥം.", "rel": ["Antonym of Abundant: Scarce", "Synonyms: Ample, Copious, Profuse", "PSC-യിൽ synonym/antonym ചോദ്യങ്ങൾ സ്ഥിരം"]}, {"id": "en2", "s": "english", "q": "He is ___ honest man.", "o": ["a", "an", "the", "no article"], "a": 1, "ex": "'honest'-ലെ 'h' ഉച്ചരിക്കില്ല; സ്വരശബ്ദത്തിൽ (o) തുടങ്ങുന്നതിനാൽ 'an'.", "rel": ["an hour, an heir, an MLA, an honour", "a university, a European, a one-rupee coin (സ്വരാക്ഷരം ആണെങ്കിലും 'യു/വ' ശബ്ദം)", "ശബ്ദം നോക്കി തീരുമാനിക്കുക, അക്ഷരമല്ല"]}, {"id": "en3", "s": "english", "q": "Change into passive voice: 'She writes a letter.'", "o": ["A letter is written by her.", "A letter was written by her.", "A letter is being written by her.", "A letter has been written by her."], "a": 0, "ex": "Simple present (writes) → is/am/are + V3 (written). അതിനാൽ: A letter is written by her.", "rel": ["Simple past → was/were + V3", "Present continuous → is/am/are + being + V3", "Present perfect → has/have + been + V3", "Modals → can/will + be + V3"]}, {"id": "en4", "s": "english", "q": "One word for 'a person who cannot read or write':", "o": ["Illegible", "Illiterate", "Ignorant", "Innocent"], "a": 1, "ex": "Illiterate = എഴുത്തും വായനയും അറിയാത്തയാൾ. Illegible = വായിക്കാൻ കഴിയാത്ത (കൈയക്ഷരം).", "rel": ["Omnipotent: സർവശക്തൻ", "Omniscient: സർവജ്ഞൻ", "Bibliophile: പുസ്തകപ്രേമി", "Philanthropist: മനുഷ്യസ്നേഹി"]}, {"id": "en5", "s": "english", "q": "Choose the correctly spelt word.", "o": ["Accomodation", "Acommodation", "Accommodation", "Acomodation"], "a": 2, "ex": "Accommodation — രണ്ട് 'c', രണ്ട് 'm'.", "rel": ["Committee, Embarrass, Necessary, Occurrence", "Separate (not 'seperate')", "Receive (i before e except after c)"]}, {"id": "en6", "s": "english", "q": "He is coming, ___?", "o": ["is he", "isn't he", "doesn't he", "won't he"], "a": 1, "ex": "Positive statement → negative tag. 'is' ഉപയോഗിച്ചതിനാൽ tag: isn't he?", "rel": ["Negative statement → positive tag: He isn't coming, is he?", "I am → aren't I?", "Let's → shall we?", "Everyone/Nobody → they"]}, {"id": "en7", "s": "english", "q": "Meaning of the idiom 'A piece of cake':", "o": ["Very easy", "A sweet dish", "A small share", "Very costly"], "a": 0, "ex": "'A piece of cake' = വളരെ എളുപ്പമുള്ള കാര്യം.", "rel": ["Once in a blue moon: വളരെ അപൂർവ്വമായി", "Break the ice: സംഭാഷണം തുടങ്ങുക", "Hit the nail on the head: കൃത്യമായി പറയുക", "Burn the midnight oil: രാത്രി വൈകിയും പഠിക്കുക"]}, {"id": "ml1", "s": "malayalam", "q": "'ആന' എന്ന പദത്തിന്റെ പര്യായം?", "o": ["അശ്വം", "ഗജം", "വൃഷഭം", "മൃഗേന്ദ്രൻ"], "a": 1, "ex": "ആനയുടെ പര്യായങ്ങൾ: ഗജം, കരി, ദന്തി, ഹസ്തി, കുഞ്ജരം. അശ്വം = കുതിര, വൃഷഭം = കാള, മൃഗേന്ദ്രൻ = സിംഹം.", "rel": ["കുതിര: അശ്വം, വാജി, തുരഗം, ഹയം", "സൂര്യൻ: ആദിത്യൻ, ഭാസ്കരൻ, ദിനകരൻ, രവി", "ചന്ദ്രൻ: ശശി, ഇന്ദു, ഹിമാംശു, സോമൻ"]}, {"id": "ml2", "s": "malayalam", "q": "'ഉദയം' എന്ന പദത്തിന്റെ വിപരീതം?", "o": ["പ്രഭാതം", "അസ്തമയം", "പ്രദോഷം", "ഉച്ച"], "a": 1, "ex": "ഉദയം × അസ്തമയം.", "rel": ["ആദി × അന്ത്യം", "ഉത്കർഷം × അപകർഷം", "ശാശ്വതം × നശ്വരം", "സ്വാഗതം × വിട"]}, {"id": "ml3", "s": "malayalam", "q": "'നിങ്ങൾ' എന്ന സർവനാമം ഏത് പുരുഷനാണ്?", "o": ["ഉത്തമപുരുഷൻ", "മധ്യമപുരുഷൻ", "പ്രഥമപുരുഷൻ", "ഇവയൊന്നുമല്ല"], "a": 1, "ex": "കേൾക്കുന്നയാളെ കുറിക്കുന്നത് മധ്യമപുരുഷൻ: നീ, നിങ്ങൾ, താങ്കൾ.", "rel": ["ഉത്തമപുരുഷൻ (സംസാരിക്കുന്നയാൾ): ഞാൻ, ഞങ്ങൾ, നാം", "പ്രഥമപുരുഷൻ (മൂന്നാമതൊരാൾ): അവൻ, അവൾ, അത്, അവർ", "'നാം' — ഉൾപ്പെടുത്തൽ ബഹുവചനം"]}, {"id": "ml4", "s": "malayalam", "q": "'ചെന്താമര' പിരിച്ചെഴുതുക.", "o": ["ചെൻ + താമര", "ചെം + താമര", "ചെ + താമര", "ചെന്ത് + ആമര"], "a": 1, "ex": "ചെം + താമര = ചെന്താമര. 'ം' എന്നത് 'ന്' ആയി മാറുന്നു — ആദേശസന്ധി.", "rel": ["സന്ധികൾ 4: ലോപം, ആഗമം, ദ്വിത്വം, ആദേശം", "ആദേശസന്ധി: ഒരു വർണ്ണത്തിന് പകരം മറ്റൊന്ന് (നൽ + മ = നന്മ)", "ലോപസന്ധി: കണ്ടു + ഇല്ല = കണ്ടില്ല"]}, {"id": "ml5", "s": "malayalam", "q": "'ആകാശക്കോട്ട കെട്ടുക' എന്ന ശൈലിയുടെ അർത്ഥം?", "o": ["വലിയ വീട് പണിയുക", "അസാധ്യമായ കാര്യങ്ങൾ സ്വപ്നം കാണുക", "കഠിനാധ്വാനം ചെയ്യുക", "യുദ്ധത്തിന് തയ്യാറെടുക്കുക"], "a": 1, "ex": "നടക്കാത്ത കാര്യങ്ങളെക്കുറിച്ച് മനോരാജ്യം കാണുക എന്നർത്ഥം.", "rel": ["'കടലാസ് പുലി': പുറമേ ശക്തനെന്ന് തോന്നുന്ന ദുർബലൻ", "'മുതലക്കണ്ണീർ': കപടദുഃഖം", "'അഴകിയ രാവണൻ': ഉള്ളിൽ ദുഷ്ടത മറച്ച് നല്ലവനായി നടിക്കുന്നവൻ", "'ഇരുതലക്കൊള്ളി': രണ്ടു ഭാഗത്തും ദോഷം"]}, {"id": "ml6", "s": "malayalam", "q": "'കുട്ടികൾ' എന്ന പദം ഏത് വചനം?", "o": ["ഏകവചനം", "ബഹുവചനം", "സലിംഗ ബഹുവചനം", "പൂജക ബഹുവചനം"], "a": 1, "ex": "'-കൾ' പ്രത്യയം ചേർന്ന ബഹുവചനം (അലിംഗ ബഹുവചനം).", "rel": ["പൂജക ബഹുവചനം: ബഹുമാനസൂചകമായി ഒരാളെ ബഹുവചനത്തിൽ പറയുന്നത് — ഉദാ: ഗുരുക്കൾ", "സലിംഗ ബഹുവചനം: '-മാർ/-ർ' — അധ്യാപകർ, മിടുക്കന്മാർ", "അലിംഗ ബഹുവചനം: '-കൾ' — മരങ്ങൾ, കുട്ടികൾ"]}], "notes": {"history": {"sections": [{"h": "ദേശീയ പ്രസ്ഥാനം — പ്രധാന വർഷങ്ങൾ", "pts": ["1857: ഒന്നാം സ്വാതന്ത്ര്യ സമരം (മീററ്റ്)", "1885: ഇന്ത്യൻ നാഷണൽ കോൺഗ്രസ് (ബോംബെ)", "1905: ബംഗാൾ വിഭജനം, സ്വദേശി പ്രസ്ഥാനം", "1906: മുസ്ലിം ലീഗ് (ധാക്ക)", "1919: റൗലറ്റ് നിയമം, ജാലിയൻവാലാബാഗ്", "1920: നിസ്സഹകരണ പ്രസ്ഥാനം", "1922: ചൗരിചൗര സംഭവം — നിസ്സഹകരണം പിൻവലിച്ചു", "1928: സൈമൺ കമ്മീഷൻ", "1929: ലാഹോർ സമ്മേളനം — പൂർണ്ണ സ്വരാജ് പ്രമേയം", "1930: ദണ്ഡി യാത്ര, സിവിൽ നിയമലംഘനം", "1942: ക്വിറ്റ് ഇന്ത്യാ സമരം", "1947 ഓഗസ്റ്റ് 15: സ്വാതന്ത്ര്യം"]}, {"h": "പ്രധാന യുദ്ധങ്ങൾ", "pts": ["1526: ഒന്നാം പാനിപ്പത്ത് — ബാബർ x ഇബ്രാഹിം ലോദി", "1556: രണ്ടാം പാനിപ്പത്ത് — അക്ബർ x ഹേമു", "1757: പ്ലാസി — ക്ലൈവ് x സിറാജ്-ഉദ്-ദൗള", "1761: മൂന്നാം പാനിപ്പത്ത് — അബ്ദാലി x മറാത്തർ", "1764: ബക്സാർ"]}, {"h": "ഗവർണർ ജനറൽമാർ / വൈസ്രോയിമാർ", "pts": ["വില്യം ബെന്റിക്: സതി നിരോധനം (1829)", "ഡൽഹൗസി: ദത്തവകാശ നിരോധനം, ഇന്ത്യയിലെ ആദ്യ റെയിൽവേ (1853)", "റിപ്പൺ: തദ്ദേശ സ്വയംഭരണത്തിന്റെ പിതാവ്", "കഴ്സൺ: ബംഗാൾ വിഭജനം (1905)", "മൗണ്ട് ബാറ്റൺ: അവസാന വൈസ്രോയി"]}], "facts": ["ഇന്ത്യയിലെ ആദ്യ തീവണ്ടി ഓടിയത് 1853 ഏപ്രിൽ 16-ന് ബോംബെ മുതൽ താനെ വരെ.", "ഗാന്ധിജിയെ 'രാഷ്ട്രപിതാവ്' എന്ന് ആദ്യം വിളിച്ചത് സുഭാഷ് ചന്ദ്രബോസ്.", "ഗാന്ധിജിയുടെ രാഷ്ട്രീയ ഗുരു: ഗോപാലകൃഷ്ണ ഗോഖലെ.", "ഭഗത് സിംഗ്, രാജ്ഗുരു, സുഖ്ദേവ് എന്നിവരെ തൂക്കിലേറ്റിയത് 1931 മാർച്ച് 23-ന്.", "ഇന്ത്യയുടെ ആദ്യ പ്രധാനമന്ത്രി ജവഹർലാൽ നെഹ്റു; ജന്മദിനം നവംബർ 14 ശിശുദിനം."]}, "renaissance": {"sections": [{"h": "ശ്രീനാരായണ ഗുരു (1856-1928)", "pts": ["ജനനം: ചെമ്പഴന്തി (തിരുവനന്തപുരം)", "അരുവിപ്പുറം പ്രതിഷ്ഠ: 1888", "SNDP യോഗം: 1903", "ശിവഗിരി മഠം: 1904", "ആലുവ സർവമത സമ്മേളനം: 1924", "കൃതികൾ: ആത്മോപദേശ ശതകം, ദൈവദശകം, ജാതി മീമാംസ"]}, {"h": "അയ്യങ്കാളി (1863-1941)", "pts": ["ജനനം: വെങ്ങാനൂർ", "വില്ലുവണ്ടി യാത്ര: 1893", "സാധുജന പരിപാലന സംഘം: 1907", "കല്ലുമാല സമരം: 1915", "'പുലയരാജാവ്' എന്ന് ഗാന്ധിജി വിശേഷിപ്പിച്ചു"]}, {"h": "സത്യാഗ്രഹങ്ങൾ", "pts": ["വൈക്കം സത്യാഗ്രഹം: 1924-25 — ടി.കെ. മാധവൻ", "ഗുരുവായൂർ സത്യാഗ്രഹം: 1931-32 — കെ. കേളപ്പൻ", "പാലിയം സത്യാഗ്രഹം: 1947-48", "ക്ഷേത്രപ്രവേശന വിളംബരം: 1936 നവംബർ 12"]}, {"h": "സംഘടനകളും സ്ഥാപകരും", "pts": ["സമത്വ സമാജം (1836): വൈകുണ്ഠ സ്വാമികൾ", "യോഗക്ഷേമ സഭ (1908): നമ്പൂതിരി സമുദായം", "NSS (1914): മന്നത്ത് പത്മനാഭൻ", "ആത്മവിദ്യാ സംഘം (1917): വാഗ്ഭടാനന്ദൻ", "സഹോദര സംഘം (1917): സഹോദരൻ അയ്യപ്പൻ", "പ്രത്യക്ഷ രക്ഷാ ദൈവസഭ (1909): പൊയ്കയിൽ യോഹന്നാൻ", "അരയ സമാജം: പണ്ഡിറ്റ് കറുപ്പൻ"]}], "facts": ["പണ്ഡിറ്റ് കറുപ്പന്റെ 'ജാതിക്കുമ്മി' ജാതിവ്യവസ്ഥയെ വിമർശിക്കുന്ന കൃതിയാണ്.", "വി.ടി. ഭട്ടതിരിപ്പാടിന്റെ നാടകം: 'അടുക്കളയിൽ നിന്ന് അരങ്ങത്തേക്ക്' (1929).", "കുമാരനാശാന്റെ 'ദുരവസ്ഥ' ജാതിവ്യവസ്ഥയെ ചോദ്യം ചെയ്യുന്ന കാവ്യമാണ്.", "'കേരളത്തിന്റെ വിവേകാനന്ദൻ' — ആഗമാനന്ദ സ്വാമികൾ.", "ബ്രഹ്മാനന്ദ ശിവയോഗി ആനന്ദമഹാസഭ സ്ഥാപിച്ചു."]}, "geography": {"sections": [{"h": "കേരളം — അടിസ്ഥാന വിവരങ്ങൾ", "pts": ["രൂപീകരണം: 1956 നവംബർ 1", "ജില്ലകൾ: 14", "വലിയ ജില്ല: പാലക്കാട്; ചെറുത്: ആലപ്പുഴ", "നദികൾ: 44 (41 പടിഞ്ഞാറോട്ട്, 3 കിഴക്കോട്ട്)", "നീളം കൂടിയ നദി: പെരിയാർ (244 കി.മീ)", "ഉയരം കൂടിയ കൊടുമുടി: ആനമുടി (2695 മീ)", "വലിയ കായൽ: വേമ്പനാട്; വലിയ ശുദ്ധജല തടാകം: ശാസ്താംകോട്ട"]}, {"h": "ഇന്ത്യ", "pts": ["വിസ്തീർണ്ണത്തിൽ ഏറ്റവും വലിയ സംസ്ഥാനം: രാജസ്ഥാൻ; ചെറുത്: ഗോവ", "IST: 82½° കിഴക്ക് (മിർസാപൂർ)", "ഉത്തരായന രേഖ: 8 സംസ്ഥാനങ്ങൾ", "നീളം കൂടിയ നദി: ഗംഗ", "ഉപദ്വീപിലെ നീളം കൂടിയ നദി: ഗോദാവരി"]}], "facts": ["കേരളത്തിലെ ഏറ്റവും വടക്കേയറ്റത്തെ നദി മഞ്ചേശ്വരം പുഴ; തെക്കേയറ്റം നെയ്യാർ.", "ഇന്ത്യയിലെ ഏറ്റവും തെക്കേ അറ്റം: ഇന്ദിരാ പോയിന്റ് (നിക്കോബാർ).", "കേരളത്തിലെ ആദ്യ ദേശീയോദ്യാനം: ഇരവികുളം.", "കേരളത്തിന്റെ സംസ്ഥാന മൃഗം ആന, പക്ഷി മലമുഴക്കി വേഴാമ്പൽ, മത്സ്യം കരിമീൻ, പുഷ്പം കണിക്കൊന്ന, വൃക്ഷം തെങ്ങ്."]}, "economics": {"sections": [{"h": "പ്രധാന വസ്തുതകൾ", "pts": ["RBI: 1935 (ദേശസാൽക്കരണം 1949)", "ആസൂത്രണ കമ്മീഷൻ: 1950 → നീതി ആയോഗ്: 2015", "ബാങ്ക് ദേശസാൽക്കരണം: 1969 (14), 1980 (6)", "GST: 2017 ജൂലൈ 1", "ഉദാരവൽക്കരണം: 1991"]}, {"h": "വിപ്ലവങ്ങൾ", "pts": ["ഹരിത: ഭക്ഷ്യധാന്യം — എം.എസ്. സ്വാമിനാഥൻ", "ധവള: പാൽ — വർഗീസ് കുര്യൻ", "നീല: മത്സ്യം", "മഞ്ഞ: എണ്ണക്കുരു", "പിങ്ക്: മാംസം/ഉള്ളി", "സുവർണ്ണ: ഹോർട്ടികൾച്ചർ/തേൻ"]}], "facts": ["ഇന്ത്യൻ രൂപയുടെ ചിഹ്നം (₹) രൂപകൽപ്പന ചെയ്തത് ഡി. ഉദയകുമാർ (2010).", "ഒരു രൂപ നോട്ട് പുറത്തിറക്കുന്നത് ധനകാര്യ മന്ത്രാലയമാണ് (RBI അല്ല).", "ഇന്ത്യയിലെ ആദ്യ ബാങ്ക്: ബാങ്ക് ഓഫ് ഹിന്ദുസ്ഥാൻ (1770)."]}, "constitution": {"sections": [{"h": "ഭരണഘടന — അടിസ്ഥാനം", "pts": ["അംഗീകരിച്ചത്: 1949 നവംബർ 26", "നിലവിൽ വന്നത്: 1950 ജനുവരി 26", "നിർമ്മാണ സഭ അധ്യക്ഷൻ: ഡോ. രാജേന്ദ്ര പ്രസാദ്", "ഡ്രാഫ്റ്റിംഗ് കമ്മിറ്റി: ഡോ. ബി.ആർ. അംബേദ്കർ"]}, {"h": "ഭാഗങ്ങൾ", "pts": ["ഭാഗം III (12-35): മൗലികാവകാശങ്ങൾ — USA", "ഭാഗം IV (36-51): നിർദ്ദേശക തത്വങ്ങൾ — അയർലൻഡ്", "ഭാഗം IV-A (51A): മൗലിക കടമകൾ — USSR", "ഭാഗം IX: പഞ്ചായത്തുകൾ; ഭാഗം IX-A: നഗരപാലികകൾ"]}, {"h": "പ്രധാന അനുച്ഛേദങ്ങൾ", "pts": ["14: സമത്വം", "17: തൊട്ടുകൂടായ്മ നിരോധനം", "21: ജീവിക്കാനുള്ള അവകാശം; 21A: വിദ്യാഭ്യാസം", "32: ഭരണഘടനാ പരിഹാരങ്ങൾ (ഹൃദയവും ആത്മാവും)", "352/356/360: അടിയന്തരാവസ്ഥകൾ", "368: ഭേദഗതി"]}, {"h": "പ്രധാന ഭേദഗതികൾ", "pts": ["42 (1976): മിനി ഭരണഘടന, മൗലിക കടമകൾ", "44 (1978): സ്വത്തവകാശം മൗലികാവകാശമല്ലാതാക്കി", "61 (1988): വോട്ടിംഗ് പ്രായം 18", "73/74 (1992): പഞ്ചായത്ത്/നഗരപാലിക", "86 (2002): വിദ്യാഭ്യാസ അവകാശം", "101 (2016): GST"]}], "facts": ["ഭരണഘടനയുടെ ആമുഖം 'നാം, ഭാരതത്തിലെ ജനങ്ങൾ' എന്ന് തുടങ്ങുന്നു.", "ഭരണഘടനയുടെ മൂലപ്രതി കൈകൊണ്ട് എഴുതിയത് പ്രേം ബിഹാരി നാരായൺ റൈസാദ.", "ഇന്ത്യൻ ഭരണഘടന ലോകത്തിലെ ഏറ്റവും ദൈർഘ്യമേറിയ എഴുതപ്പെട്ട ഭരണഘടനയാണ്."]}, "civics": {"sections": [{"h": "പ്രധാന നിയമങ്ങൾ", "pts": ["സ്ത്രീധന നിരോധനം: 1961", "ഉപഭോക്തൃ സംരക്ഷണം: 1986 / 2019", "കേരള പഞ്ചായത്തീരാജ്: 1994", "വിവരാവകാശം: 2005", "ഗാർഹിക പീഡന നിരോധനം: 2005", "വിദ്യാഭ്യാസ അവകാശം: 2009", "കേരള പോലീസ് ആക്ട്: 2011", "പോക്സോ: 2012", "ലോക്പാൽ: 2013", "ബാലനീതി: 2015"]}, {"h": "ഹെൽപ്‌ലൈൻ നമ്പറുകൾ", "pts": ["അടിയന്തര സഹായം: 112", "ചൈൽഡ്‌ലൈൻ: 1098", "വനിതാ ഹെൽപ്‌ലൈൻ: 181", "ആംബുലൻസ്: 108", "ഫയർ: 101"]}], "facts": ["കേരളത്തിലെ ആദ്യ ഗവർണർ ബി. രാമകൃഷ്ണ റാവു.", "കേരള നിയമസഭയിൽ 140 അംഗങ്ങൾ.", "കേരളത്തിൽ നിന്ന് 20 ലോക്സഭാ സീറ്റുകൾ, 9 രാജ്യസഭാ സീറ്റുകൾ."]}, "arts": {"sections": [{"h": "ജ്ഞാനപീഠം നേടിയ മലയാളികൾ", "pts": ["ജി. ശങ്കരക്കുറുപ്പ് (1965)", "എസ്.കെ. പൊറ്റെക്കാട്ട് (1980)", "തകഴി ശിവശങ്കരപ്പിള്ള (1984)", "എം.ടി. വാസുദേവൻ നായർ (1995)", "ഒ.എൻ.വി. കുറുപ്പ് (2007)", "അക്കിത്തം അച്യുതൻ നമ്പൂതിരി (2019)"]}, {"h": "കലാരൂപങ്ങൾ", "pts": ["കഥകളി: കൊട്ടാരക്കര തമ്പുരാൻ (രാമനാട്ടം)", "ഓട്ടൻതുള്ളൽ: കുഞ്ചൻ നമ്പ്യാർ", "കൃഷ്ണനാട്ടം: മാനവേദൻ (സാമൂതിരി)", "മോഹിനിയാട്ടം: കേരളത്തിന്റെ ലാസ്യനൃത്തം", "കൂടിയാട്ടം: യുനെസ്കോ പൈതൃക പട്ടികയിൽ (2001)"]}], "facts": ["ആധുനിക കവിത്രയം: കുമാരനാശാൻ, ഉള്ളൂർ, വള്ളത്തോൾ.", "മലയാളത്തിന് ശ്രേഷ്ഠഭാഷാ പദവി ലഭിച്ചത് 2013-ൽ.", "പി.ടി. ഉഷ 'പയ്യോളി എക്സ്പ്രസ്' എന്നറിയപ്പെടുന്നു."]}, "computer": {"sections": [{"h": "അടിസ്ഥാനം", "pts": ["CPU: Central Processing Unit — കമ്പ്യൂട്ടറിന്റെ തലച്ചോർ", "RAM: താൽക്കാലിക (വോളറ്റൈൽ); ROM: സ്ഥിരം", "1 ബൈറ്റ് = 8 ബിറ്റ്; 1 KB = 1024 ബൈറ്റ്", "ഇൻപുട്ട്: കീബോർഡ്, മൗസ്, സ്കാനർ; ഔട്ട്പുട്ട്: മോണിറ്റർ, പ്രിന്റർ"]}], "facts": ["കമ്പ്യൂട്ടറിന്റെ പിതാവ് ചാൾസ് ബാബേജ്; ആദ്യ പ്രോഗ്രാമർ അഡാ ലവ്‌ലേസ്.", "WWW കണ്ടുപിടിച്ചത് ടിം ബെർണേഴ്സ് ലീ (1989).", "ഇന്ത്യയുടെ ആദ്യ സൂപ്പർ കമ്പ്യൂട്ടർ പരം 8000."]}, "biology": {"sections": [{"h": "വിറ്റാമിനുകളും അപര്യാപ്തതാ രോഗങ്ങളും", "pts": ["A: നിശാന്ധത, സീറോഫ്താൽമിയ", "B1: ബെറിബെറി", "B3: പെല്ലഗ്ര", "B12: പെർണീഷ്യസ് അനീമിയ", "C: സ്കർവി", "D: കണ (റിക്കറ്റ്സ്)", "K: രക്തം കട്ടപിടിക്കാതിരിക്കൽ"]}, {"h": "രോഗങ്ങളും രോഗകാരികളും", "pts": ["മലേറിയ: പ്ലാസ്മോഡിയം — അനോഫിലസ്", "ഡെങ്കി: വൈറസ് — ഈഡിസ്", "മന്ത്: ഫൈലേറിയ വിര — ക്യൂലക്സ്", "ക്ഷയം: ബാക്ടീരിയ (മൈക്കോബാക്ടീരിയം)", "എലിപ്പനി: ലെപ്റ്റോസ്പൈറ ബാക്ടീരിയ"]}, {"h": "മനുഷ്യശരീരം", "pts": ["അസ്ഥികൾ: 206", "വലിയ ഗ്രന്ഥി: കരൾ", "വലിയ അവയവം: ത്വക്ക്", "നീളം കൂടിയ അസ്ഥി: ഫീമർ; ചെറുത്: സ്റ്റേപ്പിസ്", "രക്തസമ്മർദ്ദം: 120/80 mmHg"]}], "facts": ["ലോകാരോഗ്യ ദിനം ഏപ്രിൽ 7 — WHO സ്ഥാപിതമായ ദിനം.", "മനുഷ്യരക്തത്തിലെ ചുവന്ന രക്താണുക്കളുടെ ആയുസ്സ് ഏകദേശം 120 ദിവസം.", "രക്തം ശുദ്ധീകരിക്കുന്ന അവയവം: വൃക്ക."]}, "physics": {"sections": [{"h": "SI യൂണിറ്റുകൾ", "pts": ["ബലം: ന്യൂട്ടൺ", "പ്രവൃത്തി/ഊർജ്ജം: ജൂൾ", "പവർ: വാട്ട്", "മർദ്ദം: പാസ്കൽ", "പ്രതിരോധം: ഓം", "ആവൃത്തി: ഹെർട്സ്"]}, {"h": "പ്രകാശം", "pts": ["വേഗം: 3 × 10⁸ മീ/സെ", "ആകാശനീലിമ: വിസരണം", "മഴവില്ല്: പ്രകീർണനം", "ഹ്രസ്വദൃഷ്ടി: കോൺകേവ് ലെൻസ്; ദീർഘദൃഷ്ടി: കോൺവെക്സ് ലെൻസ്"]}], "facts": ["ശബ്ദത്തിന് ശൂന്യതയിൽ സഞ്ചരിക്കാനാവില്ല.", "ജലത്തിന് ഏറ്റവും കൂടുതൽ സാന്ദ്രത 4°C-ൽ.", "ദേശീയ ശാസ്ത്രദിനം ഫെബ്രുവരി 28 — രാമൻ പ്രഭാവം."]}, "chemistry": {"sections": [{"h": "രാസനാമങ്ങൾ", "pts": ["അടുക്കള ഉപ്പ്: സോഡിയം ക്ലോറൈഡ്", "അപ്പക്കാരം: സോഡിയം ബൈകാർബണേറ്റ്", "അലക്കുകാരം: സോഡിയം കാർബണേറ്റ്", "ചുണ്ണാമ്പ്: കാൽസ്യം ഹൈഡ്രോക്സൈഡ്", "ചിരിപ്പിക്കുന്ന വാതകം: നൈട്രസ് ഓക്സൈഡ്"]}, {"h": "വസ്തുതകൾ", "pts": ["ഭാരം കുറഞ്ഞ മൂലകം: ഹൈഡ്രജൻ", "ദ്രാവക ലോഹം: മെർക്കുറി; ദ്രാവക അലോഹം: ബ്രോമിൻ", "ആസിഡ് pH < 7, ക്ഷാരം pH > 7", "ആവർത്തനപ്പട്ടിക: മെൻഡലിയേഫ്"]}], "facts": ["അന്തരീക്ഷത്തിൽ ഏറ്റവും കൂടുതലുള്ള വാതകം നൈട്രജൻ (ഏകദേശം 78%).", "ഭൂവൽക്കത്തിൽ ഏറ്റവും കൂടുതലുള്ള മൂലകം ഓക്സിജൻ; ലോഹം അലുമിനിയം.", "ഏറ്റവും കാഠിന്യമുള്ള പ്രകൃതിദത്ത വസ്തു വജ്രം."]}, "maths": {"sections": [{"h": "ഓർക്കേണ്ട സൂത്രവാക്യങ്ങൾ", "pts": ["കി.മീ/മ → മീ/സെ: × 5/18", "സാധാരണ പലിശ = PNR/100", "കൂട്ടുപലിശ തുക = P(1 + R/100)ⁿ", "ലാഭ% = ലാഭം/CP × 100", "M₁D₁ = M₂D₂", "1 മുതൽ n വരെ തുക = n(n+1)/2", "LCM × HCF = രണ്ട് സംഖ്യകളുടെ ഗുണനഫലം"]}], "facts": ["തുടർച്ചയായി x% കൂട്ടി x% കുറച്ചാൽ ആകെ x²/100 % കുറയും.", "ഒരു പൂർണ്ണവർഗ്ഗം 2, 3, 7, 8 എന്നീ അക്കങ്ങളിൽ അവസാനിക്കില്ല.", "തീവണ്ടി പോസ്റ്റ് കടക്കാൻ: സമയം = തീവണ്ടിയുടെ നീളം ÷ വേഗം."]}, "mental": {"sections": [{"h": "എളുപ്പവഴികൾ", "pts": ["അക്ഷര സ്ഥാനം: EJOTY = 5, 10, 15, 20, 25", "ക്ലോക്ക് കോൺ: |30H − 5.5M|", "അധിവർഷം: 2 ഒറ്റദിവസം; സാധാരണ: 1", "വരിയിലെ സ്ഥാനം: ആകെ = ഇടത് + വലത് − 1", "ദിശ: ചിത്രം വരച്ച് ചെയ്യുക"]}], "facts": ["ഒരു ദിവസം ക്ലോക്കിലെ സൂചികൾ 22 തവണ ഒന്നിക്കുന്നു.", "ഒരു ദിവസം സൂചികൾ 44 തവണ ലംബമാകുന്നു (90°).", "100 വർഷത്തിൽ 5 ഒറ്റദിവസങ്ങൾ."]}, "english": {"sections": [{"h": "Grammar quick notes", "pts": ["a/an: ശബ്ദം അനുസരിച്ച് (an hour, a university)", "Positive sentence → negative question tag", "Passive: be + V3", "Synonym = പര്യായം; Antonym = വിപരീതം"]}], "facts": ["'I am' എന്നതിന്റെ question tag: aren't I?", "'Let's' എന്നതിന്റെ question tag: shall we?"]}, "malayalam": {"sections": [{"h": "വ്യാകരണം", "pts": ["സന്ധി 4: ലോപം, ആഗമം, ദ്വിത്വം, ആദേശം", "പുരുഷൻ: ഉത്തമ (ഞാൻ), മധ്യമ (നീ), പ്രഥമ (അവൻ)", "വചനം: ഏകവചനം, ബഹുവചനം"]}], "facts": ["മലയാള ഭാഷയുടെ പിതാവ്: തുഞ്ചത്ത് എഴുത്തച്ഛൻ.", "മലയാളത്തിലെ ആദ്യ വ്യാകരണ ഗ്രന്ഥം: ലീലാതിലകം (സംസ്കൃതത്തിൽ രചിച്ചത്).", "കേരള പാണിനി: എ.ആർ. രാജരാജവർമ്മ — 'കേരളപാണിനീയം'."]}, "current": {"sections": [{"h": "ആനുകാലികം", "pts": ["ദിവസവും പുതുക്കുന്ന വാർത്തകൾ 'ആനുകാലികം' പേജിൽ കാണാം."]}], "facts": []}}, "ca": {"updated": "2026-12-14", "_note": "Updated automatically every day by tools/update_current_affairs.py (GitHub Action). Items without 'q' are shown only on the current affairs page.", "items": [{"id": "ca-2026-12-nobel-lit", "date": "2026-10-08", "cat": "പുരസ്കാരം", "title": "2026 സാഹിത്യ നൊബേൽ ആൻ കാഴ്സണ്", "summary": "കനേഡിയൻ കവിയും എഴുത്തുകാരിയുമായ ആൻ കാഴ്സണ് 2026-ലെ സാഹിത്യ നൊബേൽ സമ്മാനം ലഭിച്ചു. കവിത, ഗദ്യം, വിവർത്തനം, ക്ലാസിക്കൽ പഠനം എന്നിവ സമന്വയിപ്പിക്കുന്ന രചനകളാണ് അവരുടേത്.", "q": "2026-ലെ സാഹിത്യ നൊബേൽ സമ്മാനം നേടിയത്?", "o": ["ആൻ കാഴ്സൺ", "ഹാൻ കാങ്", "മാർഗരറ്റ് അറ്റ്‌വുഡ്", "സൽമാൻ റുഷ്ദി"], "a": 0, "ex": "ആൻ കാഴ്സൺ (കാനഡ) ആണ് 2026-ലെ സാഹിത്യ നൊബേൽ ജേതാവ്.", "rel": ["2024 സാഹിത്യ നൊബേൽ: ഹാൻ കാങ് (ദക്ഷിണ കൊറിയ)", "സാഹിത്യ നൊബേൽ നേടിയ ആദ്യ ഇന്ത്യക്കാരൻ: രവീന്ദ്രനാഥ ടാഗോർ (1913, ഗീതാഞ്ജലി)", "നൊബേൽ സമ്മാനം ആദ്യം നൽകിയത്: 1901"]}, {"id": "ca-2026-12-nobel-peace", "date": "2026-10-09", "cat": "പുരസ്കാരം", "title": "2026 സമാധാന നൊബേൽ നവി പിള്ളയ്ക്ക്", "summary": "മനുഷ്യാവകാശ സംരക്ഷണത്തിനും അന്താരാഷ്ട്ര നീതിക്കുമായുള്ള ദീർഘകാല പ്രവർത്തനങ്ങൾക്ക് ദക്ഷിണാഫ്രിക്കക്കാരിയായ നവി പിള്ളയ്ക്ക് 2026-ലെ സമാധാന നൊബേൽ. ഐക്യരാഷ്ട്രസഭ മനുഷ്യാവകാശ ഹൈക്കമ്മീഷണറായിരുന്നു. ഇന്ത്യൻ വംശജയാണ്.", "q": "2026-ലെ സമാധാന നൊബേൽ സമ്മാനം ലഭിച്ചത്?", "o": ["നവി പിള്ള", "നർഗീസ് മുഹമ്മദി", "മലാല യൂസഫ്സായ്", "കൈലാഷ് സത്യാർത്ഥി"], "a": 0, "ex": "ഐക്യരാഷ്ട്രസഭ മുൻ മനുഷ്യാവകാശ ഹൈക്കമ്മീഷണർ നവി പിള്ളയ്ക്കാണ് 2026-ലെ സമാധാന നൊബേൽ.", "rel": ["സമാധാന നൊബേൽ പ്രഖ്യാപിക്കുന്നതും നൽകുന്നതും: നോർവേ (ഓസ്ലോ)", "മറ്റ് നൊബേലുകൾ: സ്വീഡൻ (സ്റ്റോക്ക്ഹോം)", "സമാധാന നൊബേൽ നേടിയ ഇന്ത്യക്കാർ: മദർ തെരേസ (1979), കൈലാഷ് സത്യാർത്ഥി (2014)"]}, {"id": "ca-2026-12-nobel-chem", "date": "2026-10-07", "cat": "പുരസ്കാരം", "title": "2026 രസതന്ത്ര നൊബേൽ", "summary": "അസിമെട്രിക് ഓർഗാനിക് സിന്തസിസിലെ നോൺ-ലീനിയർ ഇഫക്ടുകളും ഓട്ടോകാറ്റലിസിസും കണ്ടെത്തിയതിന് ഹെൻറി ബി. കഗാൻ, കെൻസോ സോയ് എന്നിവർക്ക് 2026-ലെ രസതന്ത്ര നൊബേൽ.", "q": "2026-ലെ രസതന്ത്ര നൊബേൽ ഏത് മേഖലയിലെ കണ്ടെത്തലിനാണ്?", "o": ["അസിമെട്രിക് ഓർഗാനിക് സിന്തസിസ്", "പ്രോട്ടീൻ ഘടന പ്രവചനം", "ലിഥിയം-അയൺ ബാറ്ററി", "ക്വാണ്ടം ഡോട്ടുകൾ"], "a": 0, "ex": "ഹെൻറി ബി. കഗാൻ, കെൻസോ സോയ് — അസിമെട്രിക് ഓർഗാനിക് സിന്തസിസിലെ നോൺ-ലീനിയർ ഇഫക്ടുകൾ, ഓട്ടോകാറ്റലിസിസ്.", "rel": ["2024 രസതന്ത്ര നൊബേൽ: പ്രോട്ടീൻ ഘടന (ഡേവിഡ് ബേക്കർ, ഡെമിസ് ഹസ്സാബിസ്, ജോൺ ജമ്പർ)", "2019: ലിഥിയം-അയൺ ബാറ്ററി", "2023: ക്വാണ്ടം ഡോട്ടുകൾ"]}, {"id": "ca-2026-12-ioa", "date": "2026-12-04", "cat": "കായികം", "title": "ഗഗൻ നാരംഗ് ഇന്ത്യൻ ഒളിമ്പിക് അസോസിയേഷൻ പ്രസിഡന്റ്", "summary": "ഒളിമ്പിക് മെഡൽ ജേതാവായ ഷൂട്ടർ ഗഗൻ നാരംഗ് എതിരില്ലാതെ ഇന്ത്യൻ ഒളിമ്പിക് അസോസിയേഷൻ (IOA) പ്രസിഡന്റായി തിരഞ്ഞെടുക്കപ്പെട്ടു.", "q": "2026 ഡിസംബറിൽ ഇന്ത്യൻ ഒളിമ്പിക് അസോസിയേഷൻ പ്രസിഡന്റായി തിരഞ്ഞെടുക്കപ്പെട്ടത്?", "o": ["ഗഗൻ നാരംഗ്", "പി.ടി. ഉഷ", "അഭിനവ് ബിന്ദ്ര", "നീരജ് ചോപ്ര"], "a": 0, "ex": "ഷൂട്ടിംഗ് താരം ഗഗൻ നാരംഗ് എതിരില്ലാതെ IOA പ്രസിഡന്റായി. മുൻഗാമി: പി.ടി. ഉഷ.", "rel": ["ഗഗൻ നാരംഗ്: 2012 ലണ്ടൻ ഒളിമ്പിക്സിൽ 10 മീ എയർ റൈഫിൾ വെങ്കലം", "IOA-യുടെ ആദ്യ വനിതാ പ്രസിഡന്റ്: പി.ടി. ഉഷ (2022)", "IOA ആസ്ഥാനം: ന്യൂഡൽഹി"]}, {"id": "ca-2026-12-drdo", "date": "2026-12-02", "cat": "നിയമനം", "title": "ഡോ. ജഗന്നാഥ് നായക് DRDO ചെയർമാൻ", "summary": "പ്രതിരോധ ഗവേഷണ വികസന സംഘടനയുടെ (DRDO) ചെയർമാനായി ഡോ. ജഗന്നാഥ് നായക് ചുമതലയേറ്റു.", "q": "2026 ഡിസംബറിൽ DRDO ചെയർമാനായി ചുമതലയേറ്റത്?", "o": ["ഡോ. ജഗന്നാഥ് നായക്", "ഡോ. സമീർ വി. കാമത്ത്", "ഡോ. ജി. സതീഷ് റെഡ്ഡി", "ഡോ. വി.കെ. സാരസ്വത്"], "a": 0, "ex": "ഡോ. ജഗന്നാഥ് നായക് 2026 ഡിസംബർ 2-ന് DRDO ചെയർമാനായി.", "rel": ["DRDO സ്ഥാപിതം: 1958", "ആസ്ഥാനം: ന്യൂഡൽഹി", "'മിസൈൽ മാൻ': എ.പി.ജെ. അബ്ദുൽ കലാം (DRDO-യിൽ IGMDP നയിച്ചു)"]}, {"id": "ca-2026-12-ongc", "date": "2026-12-07", "cat": "നിയമനം", "title": "സുനിൽ കുമാർ ONGC ചെയർമാൻ", "summary": "ഓയിൽ ആൻഡ് നാച്ചുറൽ ഗ്യാസ് കോർപ്പറേഷൻ (ONGC) ചെയർമാനായി സുനിൽ കുമാർ ചുമതലയേറ്റു.", "rel": ["ONGC സ്ഥാപിതം: 1956", "ആസ്ഥാനം: ന്യൂഡൽഹി (രജിസ്റ്റേർഡ്), ഡെറാഡൂൺ", "ഇന്ത്യയിലെ ആദ്യ എണ്ണക്കിണർ: ദിഗ്ബോയ് (അസം)"]}, {"id": "ca-2026-12-dgp", "date": "2026-12-06", "cat": "ദേശീയം", "title": "61-ാമത് DGP-IGP സമ്മേളനം തിരുപ്പതിയിൽ", "summary": "സംസ്ഥാന പോലീസ് മേധാവികളുടെ 61-ാമത് അഖിലേന്ത്യാ DGP-IGP സമ്മേളനം ആന്ധ്രാപ്രദേശിലെ തിരുപ്പതിയിൽ നടന്നു. ആഭ്യന്തര സുരക്ഷ, പോലീസ് പരിഷ്കരണം എന്നിവ ചർച്ച ചെയ്തു.", "q": "61-ാമത് അഖിലേന്ത്യാ DGP-IGP സമ്മേളനം (2026 ഡിസംബർ) നടന്നത് എവിടെ?", "o": ["തിരുപ്പതി", "റായ്പൂർ", "ഭുവനേശ്വർ", "ജയ്പൂർ"], "a": 0, "ex": "ആന്ധ്രാപ്രദേശിലെ തിരുപ്പതിയിലാണ് 61-ാമത് DGP-IGP സമ്മേളനം നടന്നത്.", "rel": ["സമ്മേളനം സംഘടിപ്പിക്കുന്നത്: ഇന്റലിജൻസ് ബ്യൂറോ (IB)", "പോലീസ് സ്മൃതി ദിനം: ഒക്ടോബർ 21", "പോലീസ് ലിസ്റ്റിൽ പെടുന്നത്: സംസ്ഥാന ലിസ്റ്റ് (7-ാം പട്ടിക)"]}, {"id": "ca-2026-11-kerala-gov", "date": "2026-10-23", "cat": "കേരളം", "title": "ഓം പ്രകാശ് മാഥുർ കേരള ഗവർണർ", "summary": "ഓം പ്രകാശ് മാഥുർ 2026 ഒക്ടോബർ 23-ന് കേരള ഗവർണറായി ചുമതലയേറ്റു.", "q": "2026 ഒക്ടോബറിൽ കേരള ഗവർണറായി ചുമതലയേറ്റത്?", "o": ["ഓം പ്രകാശ് മാഥുർ", "രാജേന്ദ്ര അർലേക്കർ", "ആരിഫ് മുഹമ്മദ് ഖാൻ", "പി. സദാശിവം"], "a": 0, "ex": "ഓം പ്രകാശ് മാഥുർ ആണ് നിലവിലെ കേരള ഗവർണർ (2026 ഒക്ടോബർ 23 മുതൽ).", "rel": ["കേരളത്തിലെ ആദ്യ ഗവർണർ: ബി. രാമകൃഷ്ണ റാവു", "കേരളത്തിലെ ആദ്യ വനിതാ ഗവർണർ: ജ്യോതി വെങ്കിടാചലം", "ഗവർണറെ നിയമിക്കുന്നത്: രാഷ്ട്രപതി (അനുച്ഛേദം 155)"]}, {"id": "ca-2026-05-kerala-cm", "date": "2026-05-18", "cat": "കേരളം", "title": "വി.ഡി. സതീശൻ മുഖ്യമന്ത്രിയായി മന്ത്രിസഭ അധികാരമേറ്റു", "summary": "2026 നിയമസഭാ തിരഞ്ഞെടുപ്പിനെ തുടർന്ന് വി.ഡി. സതീശന്റെ നേതൃത്വത്തിലുള്ള മന്ത്രിസഭ 2026 മേയ് 18-ന് അധികാരമേറ്റു.", "q": "2026 മേയിൽ കേരള മുഖ്യമന്ത്രിയായി അധികാരമേറ്റത്?", "o": ["വി.ഡി. സതീശൻ", "പിണറായി വിജയൻ", "രമേശ് ചെന്നിത്തല", "കെ.സി. വേണുഗോപാൽ"], "a": 0, "ex": "2026 മേയ് 18-ന് വി.ഡി. സതീശൻ കേരള മുഖ്യമന്ത്രിയായി സത്യപ്രതിജ്ഞ ചെയ്തു.", "rel": ["കേരളത്തിലെ ആദ്യ മുഖ്യമന്ത്രി: ഇ.എം.എസ്. (1957)", "കേരള നിയമസഭയിൽ 140 അംഗങ്ങൾ", "മുഖ്യമന്ത്രിയെ നിയമിക്കുന്നത്: ഗവർണർ (അനുച്ഛേദം 164)"]}, {"id": "ca-2026-01-eu-fta", "date": "2026-01-27", "cat": "അന്താരാഷ്ട്രം", "title": "ഇന്ത്യ-യൂറോപ്യൻ യൂണിയൻ സ്വതന്ത്ര വ്യാപാര കരാർ", "summary": "ഇന്ത്യയും യൂറോപ്യൻ യൂണിയനും സ്വതന്ത്ര വ്യാപാര കരാറിൽ (FTA) ധാരണയിലെത്തി — 2026 ജനുവരി 27.", "q": "ഇന്ത്യ 2026 ജനുവരിയിൽ സ്വതന്ത്ര വ്യാപാര കരാറിൽ ധാരണയിലെത്തിയത് ഏത് കൂട്ടായ്മയുമായി?", "o": ["യൂറോപ്യൻ യൂണിയൻ", "ആസിയാൻ", "ആഫ്രിക്കൻ യൂണിയൻ", "സാർക്ക്"], "a": 0, "ex": "2026 ജനുവരി 27-ന് ഇന്ത്യ-യൂറോപ്യൻ യൂണിയൻ സ്വതന്ത്ര വ്യാപാര കരാറിൽ ധാരണയായി.", "rel": ["യൂറോപ്യൻ യൂണിയൻ ആസ്ഥാനം: ബ്രസൽസ് (ബെൽജിയം)", "EU-വിന്റെ പൊതു കറൻസി: യൂറോ", "FTA: Free Trade Agreement"]}, {"id": "ca-2026-cds", "date": "2026-05-31", "cat": "നിയമനം", "title": "എൻ. രാജ സുബ്രമണി ചീഫ് ഓഫ് ഡിഫൻസ് സ്റ്റാഫ്", "summary": "ജനറൽ എൻ. രാജ സുബ്രമണി 2026 മേയ് 31-ന് ഇന്ത്യയുടെ ചീഫ് ഓഫ് ഡിഫൻസ് സ്റ്റാഫ് (CDS) ആയി ചുമതലയേറ്റു.", "q": "2026 മേയിൽ ഇന്ത്യയുടെ ചീഫ് ഓഫ് ഡിഫൻസ് സ്റ്റാഫ് ആയി ചുമതലയേറ്റത്?", "o": ["എൻ. രാജ സുബ്രമണി", "അനിൽ ചൗഹാൻ", "ഉപേന്ദ്ര ദ്വിവേദി", "ബിപിൻ റാവത്ത്"], "a": 0, "ex": "ജനറൽ എൻ. രാജ സുബ്രമണി 2026 മേയ് 31 മുതൽ CDS.", "rel": ["ഇന്ത്യയുടെ ആദ്യ CDS: ജനറൽ ബിപിൻ റാവത്ത് (2020)", "CDS പദവി ശുപാർശ: കാർഗിൽ അവലോകന സമിതി", "സായുധ സേനകളുടെ പരമോന്നത മേധാവി: രാഷ്ട്രപതി"]}, {"id": "ca-2026-cji", "date": "2025-11-24", "cat": "ദേശീയം", "title": "ഇന്ത്യയുടെ ചീഫ് ജസ്റ്റിസ്: ജസ്റ്റിസ് സൂര്യകാന്ത്", "summary": "ജസ്റ്റിസ് സൂര്യകാന്ത് ആണ് നിലവിലെ ഇന്ത്യൻ ചീഫ് ജസ്റ്റിസ് (53-ാമത്).", "q": "ഇന്ത്യയുടെ നിലവിലെ ചീഫ് ജസ്റ്റിസ്?", "o": ["ജസ്റ്റിസ് സൂര്യകാന്ത്", "ജസ്റ്റിസ് ബി.ആർ. ഗവായ്", "ജസ്റ്റിസ് സഞ്ജീവ് ഖന്ന", "ജസ്റ്റിസ് ഡി.വൈ. ചന്ദ്രചൂഡ്"], "a": 0, "ex": "ജസ്റ്റിസ് സൂര്യകാന്ത് 2025 നവംബർ 24-ന് 53-ാമത് ചീഫ് ജസ്റ്റിസായി ചുമതലയേറ്റു.", "rel": ["ചീഫ് ജസ്റ്റിസിനെ നിയമിക്കുന്നത്: രാഷ്ട്രപതി (അനുച്ഛേദം 124)", "സുപ്രീംകോടതി ജഡ്ജിമാരുടെ വിരമിക്കൽ പ്രായം: 65", "ആദ്യ ചീഫ് ജസ്റ്റിസ്: എച്ച്.ജെ. കനിയ"]}, {"id": "ca-2026-12-vijay", "date": "2026-12-16", "cat": "ദിനാചരണം", "title": "ഡിസംബർ 16: വിജയ് ദിവസ്", "summary": "1971-ലെ ഇന്ത്യ-പാകിസ്ഥാൻ യുദ്ധത്തിലെ ഇന്ത്യൻ വിജയത്തിന്റെയും ബംഗ്ലാദേശ് രൂപീകരണത്തിന്റെയും ഓർമ്മയ്ക്ക് ഡിസംബർ 16 വിജയ് ദിവസ് ആയി ആചരിക്കുന്നു.", "q": "വിജയ് ദിവസ് ആചരിക്കുന്നത് ഏത് യുദ്ധ വിജയത്തിന്റെ ഓർമ്മയ്ക്കാണ്?", "o": ["1971 ഇന്ത്യ-പാക് യുദ്ധം", "1999 കാർഗിൽ യുദ്ധം", "1962 ഇന്ത്യ-ചൈന യുദ്ധം", "1965 ഇന്ത്യ-പാക് യുദ്ധം"], "a": 0, "ex": "1971 ഡിസംബർ 16-ന് പാകിസ്ഥാൻ സൈന്യം ധാക്കയിൽ കീഴടങ്ങി; ബംഗ്ലാദേശ് രൂപീകൃതമായി.", "rel": ["കാർഗിൽ വിജയ് ദിവസ്: ജൂലൈ 26 (1999)", "1971 യുദ്ധകാലത്തെ കരസേനാ മേധാവി: സാം മനേക്ഷാ", "ഡിസംബർ 6: മഹാപരിനിർവാൺ ദിവസ് (അംബേദ്കർ ചരമദിനം)"]}]}};</script>
+<script>
+(() => {
+// ---- util.js ----
+const $ = (sel, root = document) => root.querySelector(sel);
+const $$ = (sel, root = document) => [...root.querySelectorAll(sel)];
+
+function esc(s) {
+  return String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+}
+
+function today(d = new Date()) {
+  const z = n => String(n).padStart(2, '0');
+  return `${d.getFullYear()}-${z(d.getMonth() + 1)}-${z(d.getDate())}`;
+}
+
+function shuffle(a) {
+  a = a.slice();
+  for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; }
+  return a;
+}
+
+function weightedPick(items, weightFn) {
+  let total = 0;
+  const w = items.map(it => { const x = Math.max(0, weightFn(it)); total += x; return x; });
+  if (!total) return items[Math.floor(Math.random() * items.length)];
+  let r = Math.random() * total;
+  for (let i = 0; i < items.length; i++) { r -= w[i]; if (r <= 0) return items[i]; }
+  return items[items.length - 1];
+}
+
+function fmtTime(sec) {
+  sec = Math.max(0, Math.round(sec));
+  const h = Math.floor(sec / 3600), m = Math.floor(sec % 3600 / 60), s = sec % 60;
+  const z = n => String(n).padStart(2, '0');
+  return h ? `${h}:${z(m)}:${z(s)}` : `${z(m)}:${z(s)}`;
+}
+
+function toast(msg, ms = 2200) {
+  const t = $('#toast');
+  t.textContent = msg;
+  t.classList.add('show');
+  clearTimeout(toast._t);
+  toast._t = setTimeout(() => t.classList.remove('show'), ms);
+}
+
+const OPT_KEYS = ['A', 'B', 'C', 'D'];
+const ML_DAYS = ['ഞാ', 'തി', 'ചൊ', 'ബു', 'വ്യാ', 'വെ', 'ശ'];
+const ML_MONTHS = ['ജനുവരി', 'ഫെബ്രുവരി', 'മാർച്ച്', 'ഏപ്രിൽ', 'മേയ്', 'ജൂൺ', 'ജൂലൈ', 'ഓഗസ്റ്റ്', 'സെപ്റ്റംബർ', 'ഒക്ടോബർ', 'നവംബർ', 'ഡിസംബർ'];
+
+function mlDate(iso) {
+  const [y, m, d] = iso.split('-').map(Number);
+  return `${d} ${ML_MONTHS[m - 1]} ${y}`;
+}
+
+function download(name, text, type = 'text/plain') {
+  const a = document.createElement('a');
+  a.href = URL.createObjectURL(new Blob([text], { type }));
+  a.download = name;
+  document.body.appendChild(a);
+  a.click();
+  setTimeout(() => { URL.revokeObjectURL(a.href); a.remove(); }, 1000);
+}
+
+// ---- store.js ----
+// All progress is kept on the device (localStorage). Cloud sync can be added on top later.
+
+const KEY = 'psc.v1';
+// Spaced-repetition boxes (Leitner): how long to wait before showing a question again.
+const MIN = 60e3, DAY = 864e5;
+const INTERVALS = [3 * MIN, 1 * DAY, 3 * DAY, 7 * DAY, 16 * DAY, 35 * DAY];
+
+const defaults = () => ({
+  settings: {
+    exam: 'cpo', dailyGoal: 30, fontScale: 1, name: '',
+    reminders: { enabled: false, times: ['07:00', '20:00'], days: [0, 1, 2, 3, 4, 5, 6], kinds: ['practice', 'ca'] }
+  },
+  q: {},        // per question: { box, due, seen, ok, bad, last }
+  subj: {},     // per subject: { n, ok }
+  days: {},     // 'YYYY-MM-DD': answered count
+  bookmarks: [],
+  mocks: [],    // mock test history
+  mockRun: null,
+  factsSeen: {},
+  updated: 0
+});
+
+let state = load();
+
+function load() {
+  try {
+    const raw = JSON.parse(localStorage.getItem(KEY));
+    if (raw) {
+      const d = defaults();
+      return { ...d, ...raw, settings: { ...d.settings, ...raw.settings, reminders: { ...d.settings.reminders, ...(raw.settings?.reminders || {}) } } };
+    }
+  } catch { /* corrupted: start fresh */ }
+  return defaults();
+}
+
+let saveTimer;
+function save(now = false) {
+  state.updated = Date.now();
+  clearTimeout(saveTimer);
+  const write = () => { try { localStorage.setItem(KEY, JSON.stringify(state)); } catch (e) { console.warn('save failed', e); } };
+  now ? write() : (saveTimer = setTimeout(write, 300));
+}
+addEventListener('pagehide', () => save(true));
+addEventListener('visibilitychange', () => document.visibilityState === 'hidden' && save(true));
+
+const S = () => state;
+const settings = () => state.settings;
+
+function setSetting(k, v) { state.settings[k] = v; save(); }
+
+function qStat(id) { return state.q[id]; }
+
+/** Record an answer: updates spaced repetition, subject accuracy and daily count. */
+function record(q, correct) {
+  const now = Date.now();
+  const st = state.q[q.id] || { box: 0, due: 0, seen: 0, ok: 0, bad: 0, last: 0 };
+  st.seen++; st.last = now;
+  if (correct) { st.ok++; st.box = Math.min(st.box + 1, INTERVALS.length - 1); }
+  else { st.bad++; st.box = 0; }
+  st.due = now + INTERVALS[st.box];
+  state.q[q.id] = st;
+  const sj = state.subj[q.s] || { n: 0, ok: 0 };
+  sj.n++; if (correct) sj.ok++;
+  state.subj[q.s] = sj;
+  const t = today();
+  state.days[t] = (state.days[t] || 0) + 1;
+  save();
+}
+
+function accuracy(subject) {
+  const s = state.subj[subject];
+  return s && s.n ? s.ok / s.n : null;
+}
+
+function todayCount() { return state.days[today()] || 0; }
+
+function streak() {
+  let n = 0;
+  const d = new Date();
+  if (!state.days[today(d)]) d.setDate(d.getDate() - 1); // today not done yet: streak still alive from yesterday
+  while (state.days[today(d)]) { n++; d.setDate(d.getDate() - 1); }
+  return n;
+}
+
+function totalAnswered() { return Object.values(state.days).reduce((a, b) => a + b, 0); }
+
+function toggleBookmark(id) {
+  const i = state.bookmarks.indexOf(id);
+  i >= 0 ? state.bookmarks.splice(i, 1) : state.bookmarks.push(id);
+  save();
+  return i < 0;
+}
+const isBookmarked = id => state.bookmarks.includes(id);
+
+function exportJSON() { return JSON.stringify(state, null, 1); }
+function importJSON(text) {
+  const obj = JSON.parse(text);
+  if (!obj || typeof obj !== 'object' || !obj.settings) throw new Error('bad file');
+  localStorage.setItem(KEY, JSON.stringify(obj));
+  state = load();
+}
+function resetAll() { localStorage.removeItem(KEY); state = defaults(); }
+
+// ---- data.js ----
+// Loads exams, subjects, question bank, study notes and current affairs.
+const D = { exams: [], levels: {}, subjects: {}, questions: [], byId: {}, notes: {}, ca: { updated: null, items: [] } };
+
+async function getJSON(path) {
+  const r = await fetch(path, { cache: 'no-cache' });
+  if (!r.ok) throw new Error(path + ' ' + r.status);
+  return r.json();
+}
+
+async function loadAll() {
+  // Single-file version (PSC-Padanam.html) carries its data inside the page.
+  const embedded = window.__PSC_DATA__;
+  const [ex, qs, notes, ca] = embedded ? [embedded.exams, embedded.questions, embedded.notes, embedded.ca] : await Promise.all([
+    getJSON('data/exams.json'), getJSON('data/questions.json'), getJSON('data/notes.json'),
+    getJSON('data/current-affairs.json').catch(() => ({ updated: null, items: [] }))
+  ]);
+  D.exams = ex.exams; D.levels = ex.levels; D.subjects = ex.subjects;
+  D.notes = notes;
+  D.ca = ca;
+  const caQs = (ca.items || []).filter(i => i.q).map(i => ({ ...i, s: 'current', lv: ['10', '12'], src: i.src || 'ca' }));
+  D.questions = [...qs, ...caQs];
+  D.byId = Object.fromEntries(D.questions.map(q => [q.id, q]));
+}
+
+const exam = id => D.exams.find(e => e.id === id) || D.exams[0];
+const subjectName = s => D.subjects[s]?.ml || s;
+const subjectIcon = s => D.subjects[s]?.icon || '📘';
+
+/** Questions that fit an exam's level (10th / plus two). */
+function poolFor(examId) {
+  const lv = exam(examId).level;
+  return D.questions.filter(q => !q.lv || q.lv.includes(lv));
+}
+
+/** Topic mix used in this exam's question paper (subject -> number of questions out of 100). */
+const patternFor = examId => D.levels[exam(examId).level].pattern;
+
+// ---- feed.js ----
+// The "Instagram-style" engine: decides which card to show next.
+// Mix: questions due for review (spaced repetition), new questions picked more often
+// from weak topics and from topics that carry more marks, current affairs, and quick fact cards.
+
+
+
+function createFeed(opts = {}) {
+  const { subject = null, onlyIds = null, onlyCA = false } = opts;
+  const recent = [];      // ids shown recently in this session (avoid repeats)
+  let n = 0;
+
+  function pool() {
+    let p = poolFor(S().settings.exam);
+    if (onlyIds) p = D.questions.filter(q => onlyIds.includes(q.id));
+    else if (onlyCA) p = p.filter(q => q.s === 'current');
+    else if (subject) p = p.filter(q => q.s === subject);
+    return p;
+  }
+
+  function factCard() {
+    const subs = subject ? [subject] : Object.keys(D.notes);
+    const facts = [];
+    for (const s of subs) (D.notes[s]?.facts || []).forEach((f, i) => facts.push({ s, i, f }));
+    if (!facts.length) return null;
+    const seen = S().factsSeen;
+    const pick = weightedPick(facts, x => (seen[x.s + x.i] ? 1 : 6) * (recent.includes('f' + x.s + x.i) ? 0 : 1));
+    seen[pick.s + pick.i] = (seen[pick.s + pick.i] || 0) + 1;
+    remember('f' + pick.s + pick.i);
+    return { type: 'fact', s: pick.s, text: pick.f };
+  }
+
+  function remember(id) { recent.push(id); if (recent.length > 25) recent.shift(); }
+
+  function next() {
+    n++;
+    if (!onlyIds && !onlyCA && n % 6 === 0) { const f = factCard(); if (f) return f; }
+    const p = pool();
+    if (!p.length) return factCard();
+    const now = Date.now();
+    const pattern = patternFor(S().settings.exam);
+    const fresh = p.filter(q => !recent.includes(q.id));
+    const cands = fresh.length ? fresh : p;
+
+    const due = cands.filter(q => { const st = qStat(q.id); return st && st.due <= now; });
+    const unseen = cands.filter(q => !qStat(q.id));
+    let pick;
+    // About 40% of the time, revise something due (wrong answers come back within minutes).
+    if (due.length && (Math.random() < 0.4 || !unseen.length)) {
+      pick = weightedPick(due, q => 1 + (qStat(q.id).box === 0 ? 3 : 0));
+    } else if (unseen.length) {
+      pick = weightedPick(unseen, q => {
+        const acc = accuracy(q.s);
+        const weak = acc == null ? 1.5 : 1 + 3 * (1 - acc);      // weaker topic -> shown more
+        const marks = (pattern[q.s] || 3) / 5;                   // heavier topic in exam -> shown more
+        const caBoost = q.s === 'current' ? 1.6 : 1;               // keep current affairs fresh
+        return weak * (0.6 + marks) * caBoost;
+      });
+    } else {
+      // Everything seen and nothing due: pick the ones closest to being due / weakest.
+      pick = weightedPick(cands, q => { const st = qStat(q.id); return 1 / (1 + st.box) + (st.bad > st.ok ? 2 : 0); });
+    }
+    remember(pick.id);
+    return { type: 'q', q: pick };
+  }
+
+  return { next, size: () => pool().length };
+}
+
+/** Topics the student is weakest at (needs a few attempts to count). */
+function weakTopics(limit = 3) {
+  const out = [];
+  for (const [s, v] of Object.entries(S().subj)) if (v.n >= 4) out.push({ s, acc: v.ok / v.n, n: v.n });
+  return out.sort((a, b) => a.acc - b.acc).slice(0, limit);
+}
+
+// ---- mock.js ----
+// Mock exams: build a paper with the real exam's topic mix, run it with a timer, score with negative marks.
+
+
+
+const SUBJECT_ORDER = ['history', 'renaissance', 'geography', 'economics', 'constitution', 'civics', 'arts', 'computer',
+  'current', 'biology', 'physics', 'chemistry', 'maths', 'mental', 'english', 'malayalam'];
+
+function buildMock(examId, count) {
+  const pattern = patternFor(examId);
+  const pool = poolFor(examId);
+  const bySub = {};
+  for (const q of shuffle(pool)) (bySub[q.s] ||= []).push(q);
+  const total = Object.values(pattern).reduce((a, b) => a + b, 0);
+  const picked = [];
+  const used = new Set();
+  // Share questions between topics as in the real paper.
+  for (const s of SUBJECT_ORDER) {
+    if (!pattern[s]) continue;
+    const want = Math.round(pattern[s] * count / total);
+    for (const q of (bySub[s] || []).slice(0, want)) { picked.push(q); used.add(q.id); }
+  }
+  // If a topic didn't have enough questions yet, fill from the rest.
+  if (picked.length < count) {
+    for (const q of shuffle(pool)) { if (picked.length >= count) break; if (!used.has(q.id) && pattern[q.s]) { picked.push(q); used.add(q.id); } }
+  }
+  const list = picked.slice(0, count);
+  list.sort((a, b) => SUBJECT_ORDER.indexOf(a.s) - SUBJECT_ORDER.indexOf(b.s));
+  return list.map(q => q.id);
+}
+
+function scoreRun(run) {
+  let ok = 0, bad = 0, skip = 0;
+  const per = {};
+  run.qids.forEach((id, i) => {
+    const q = D.byId[id]; if (!q) return;
+    const p = per[q.s] ||= { n: 0, ok: 0, bad: 0, skip: 0 };
+    p.n++;
+    const a = run.ans[i];
+    if (a == null) { skip++; p.skip++; } else if (a === q.a) { ok++; p.ok++; } else { bad++; p.bad++; }
+  });
+  const neg = run.neg ? bad / 3 : 0;
+  const marks = Math.round((ok - neg) * 100) / 100;
+  return { ok, bad, skip, marks, total: run.qids.length, per };
+}
+
+let timerId = null;
+function stopTimer() { clearInterval(timerId); timerId = null; }
+
+// ---------- Mock home ----------
+function renderMockHome(el) {
+  const st = S();
+  const ex = st.settings.exam;
+  const run = st.mockRun;
+
+  el.innerHTML = `
+    <h1>⏱️ മോക്ക് ടെസ്റ്റ്</h1>
+    <p class="muted">യഥാർത്ഥ PSC പരീക്ഷ പോലെ: സമയപരിധി, ഓരോ തെറ്റിനും ⅓ മാർക്ക് കുറയ്ക്കൽ, മാർക്ക് ലിസ്റ്റ്.</p>
+    ${run ? `<div class="card"><b>നിർത്തിവെച്ച പരീക്ഷയുണ്ട്</b><p class="muted small">${esc(exam(run.exam).ml)} · ${run.qids.length} ചോദ്യങ്ങൾ</p>
+      <div class="row"><a class="btn" href="#/mock/run">തുടരുക ▶</a><button class="btn ghost" id="discard">ഉപേക്ഷിക്കുക</button></div></div>` : ''}
+    <div class="card">
+      <label class="field"><span>പരീക്ഷ</span>
+        <select id="mex">${D.exams.map(e => `<option value="${e.id}" ${e.id === ex ? 'selected' : ''}>${esc(e.ml)} (${e.level === '12' ? 'പ്ലസ് ടു' : 'പത്താം'} തലം)</option>`).join('')}</select></label>
+      <label class="field"><span>ചോദ്യങ്ങളുടെ എണ്ണം</span>
+        <select id="mcount"><option value="25">25 (ചെറിയ ടെസ്റ്റ്)</option><option value="50">50</option><option value="100" selected>100 (പൂർണ്ണ പരീക്ഷ)</option></select></label>
+      <label class="field"><span>സമയം (മിനിറ്റ്)</span><input type="number" id="mmin" min="5" max="240" value="75"></label>
+      <label class="switch"><span>നെഗറ്റീവ് മാർക്ക് (തെറ്റിന് −⅓)</span><input type="checkbox" id="mneg" checked></label>
+      <p class="small muted" id="mavail"></p>
+      <button class="btn block" id="mstart">പരീക്ഷ തുടങ്ങുക 🚀</button>
+    </div>
+    <h2>മുൻ ഫലങ്ങൾ</h2>
+    <div class="list">${st.mocks.length ? st.mocks.slice().reverse().map(m => `
+      <a href="#/mock/result/${m.id}"><span>${esc(exam(m.exam).ml)}<br><span class="small muted">${new Date(m.end).toLocaleString('en-IN')}</span></span>
+      <b>${m.score.marks} / ${m.score.total}</b></a>`).join('') : '<p class="muted">ഇതുവരെ മോക്ക് ടെസ്റ്റ് എഴുതിയിട്ടില്ല.</p>'}</div>`;
+
+  const upd = () => {
+    const c = +$('#mcount').value;
+    $('#mmin').value = Math.round(c * 0.75);
+    const a = poolFor($('#mex').value).length;
+    $('#mavail').textContent = a < c ? `ഇപ്പോൾ ഈ തലത്തിൽ ${a} ചോദ്യങ്ങൾ മാത്രമേ ഉള്ളൂ — ടെസ്റ്റിൽ ${a} ചോദ്യങ്ങൾ ഉണ്ടാകും. പുതിയ ചോദ്യങ്ങൾ ചേർത്തുകൊണ്ടിരിക്കുന്നു.` : '';
+  };
+  $('#mcount').onchange = upd; $('#mex').onchange = upd; upd();
+  if (run) $('#discard').onclick = () => { if (confirm('ഈ പരീക്ഷ ഉപേക്ഷിക്കണോ?')) { st.mockRun = null; save(); renderMockHome(el); } };
+  $('#mstart').onclick = () => {
+    if (st.mockRun && !confirm('നിർത്തിവെച്ച പരീക്ഷ ഉപേക്ഷിച്ച് പുതിയത് തുടങ്ങണോ?')) return;
+    const examId = $('#mex').value, count = +$('#mcount').value;
+    const qids = buildMock(examId, count);
+    if (!qids.length) return toast('ചോദ്യങ്ങൾ ലഭ്യമല്ല');
+    const mins = Math.max(1, +$('#mmin').value || 75);
+    st.mockRun = { id: 'm' + Date.now(), exam: examId, qids, ans: Array(qids.length).fill(null), marked: [], cur: 0,
+      start: Date.now(), dur: Math.round(mins * 60 * qids.length / count), neg: $('#mneg').checked };
+    save(true);
+    location.hash = '#/mock/run';
+  };
+}
+
+// ---------- Running a mock ----------
+function renderMockRun(el) {
+  const st = S();
+  const run = st.mockRun;
+  if (!run) { location.hash = '#/mock'; return; }
+  document.body.classList.add('hide-tabs');
+  el.innerHTML = `
+    <div class="mockbar">
+      <button class="btn ghost" id="pal" style="min-height:40px;padding:6px 12px">☰ <span id="qpos"></span></button>
+      <span class="timer" id="timer">--:--</span>
+      <button class="btn" id="submit" style="min-height:40px;padding:6px 14px">സമർപ്പിക്കുക</button>
+    </div>
+    <div id="mq" class="mq"></div>
+    <div class="row between" style="margin-top:14px">
+      <button class="btn ghost" id="prev">◀ മുമ്പ്</button>
+      <button class="btn ghost" id="mark">🔖 റിവ്യൂ</button>
+      <button class="btn ghost" id="clear">✖ മായ്ക്കുക</button>
+      <button class="btn" id="next">അടുത്തത് ▶</button>
+    </div>
+    <p class="small muted" style="margin-top:14px">⌨️ ലാപ്‌ടോപ്പിൽ: 1-4 / A-D ഉത്തരം, ← → ചോദ്യം മാറ്റാൻ</p>`;
+
+  const showQ = () => {
+    const i = run.cur, q = D.byId[run.qids[i]];
+    $('#qpos').textContent = `${i + 1}/${run.qids.length}`;
+    $('#mq').innerHTML = `<span class="chip">${esc(subjectName(q.s))}</span>
+      <div class="qtext">${i + 1}. ${esc(q.q)}</div>
+      ${q.o.map((o, k) => `<button class="mopt ${run.ans[i] === k ? 'sel' : ''}" data-k="${k}"><span class="k">${OPT_KEYS[k]}</span><span>${esc(o)}</span></button>`).join('')}`;
+    $$('.mopt', el).forEach(b => b.onclick = () => { run.ans[i] = +b.dataset.k; save(); showQ(); });
+    $('#mark').textContent = run.marked.includes(i) ? '🔖 റിവ്യൂ ✓' : '🔖 റിവ്യൂ';
+    $('#prev').disabled = i === 0;
+    $('#next').textContent = i === run.qids.length - 1 ? 'പാലറ്റ് ☰' : 'അടുത്തത് ▶';
+  };
+  const go = d => { run.cur = Math.min(run.qids.length - 1, Math.max(0, run.cur + d)); save(); showQ(); scrollTo(0, 0); };
+  $('#prev').onclick = () => go(-1);
+  $('#next').onclick = () => run.cur === run.qids.length - 1 ? palette() : go(1);
+  $('#clear').onclick = () => { run.ans[run.cur] = null; save(); showQ(); };
+  $('#mark').onclick = () => {
+    const k = run.marked.indexOf(run.cur);
+    k >= 0 ? run.marked.splice(k, 1) : run.marked.push(run.cur);
+    save(); showQ();
+  };
+  $('#pal').onclick = palette;
+  $('#submit').onclick = () => {
+    const left = run.ans.filter(a => a == null).length;
+    if (confirm(left ? `${left} ചോദ്യങ്ങൾ ഉത്തരം നൽകിയിട്ടില്ല. സമർപ്പിക്കണോ?` : 'പരീക്ഷ സമർപ്പിക്കണോ?')) finish();
+  };
+
+  function palette() {
+    const sh = document.createElement('div');
+    sh.className = 'sheet';
+    const answered = run.ans.filter(a => a != null).length;
+    sh.innerHTML = `<div><div class="row between"><h3>ചോദ്യ പാലറ്റ്</h3><button class="btn ghost" id="cls" style="min-height:36px">✕</button></div>
+      <div class="legend"><span><i style="background:var(--ok)"></i>ഉത്തരം നൽകി (${answered})</span><span><i style="background:var(--warn)"></i>റിവ്യൂ (${run.marked.length})</span><span><i></i>ബാക്കി (${run.qids.length - answered})</span></div>
+      <div class="palette">${run.qids.map((_, i) => `<button data-i="${i}" class="${run.ans[i] != null ? 'ans' : ''} ${run.marked.includes(i) ? 'mark' : ''} ${i === run.cur ? 'cur' : ''}">${i + 1}</button>`).join('')}</div></div>`;
+    document.body.appendChild(sh);
+    sh.onclick = e => {
+      if (e.target === sh || e.target.id === 'cls') return sh.remove();
+      const b = e.target.closest('[data-i]');
+      if (b) { run.cur = +b.dataset.i; save(); showQ(); sh.remove(); }
+    };
+  }
+
+  function finish(auto = false) {
+    stopTimer();
+    $$('.sheet').forEach(s => s.remove());
+    const score = scoreRun(run);
+    const result = { id: run.id, exam: run.exam, qids: run.qids, ans: run.ans, neg: run.neg, start: run.start, end: Date.now(),
+      used: Math.min(run.dur, Math.round((Date.now() - run.start) / 1000)), dur: run.dur, score };
+    // Mock answers also feed the spaced-repetition memory.
+    run.qids.forEach((id, i) => { if (run.ans[i] != null) record(D.byId[id], run.ans[i] === D.byId[id].a); });
+    st.mocks.push(result);
+    if (st.mocks.length > 50) st.mocks.shift();
+    st.mockRun = null;
+    save(true);
+    if (auto) toast('⏰ സമയം കഴിഞ്ഞു! ഉത്തരങ്ങൾ സമർപ്പിച്ചു.', 3500);
+    location.hash = '#/mock/result/' + result.id;
+  }
+
+  const tick = () => {
+    const left = run.dur - (Date.now() - run.start) / 1000;
+    const t = $('#timer'); if (!t) return stopTimer();
+    t.textContent = fmtTime(left);
+    t.classList.toggle('low', left <= 300);
+    if (left <= 0) finish(true);
+  };
+  stopTimer(); timerId = setInterval(tick, 1000); tick();
+
+  el._key = e => {
+    if (e.target?.matches?.('input,select,textarea')) return;
+    const k = e.key.toUpperCase();
+    const idx = '1234'.indexOf(k) >= 0 ? '1234'.indexOf(k) : 'ABCD'.indexOf(k);
+    if (idx >= 0 && k.length === 1) { run.ans[run.cur] = idx; save(); showQ(); }
+    else if (e.key === 'ArrowRight') go(1);
+    else if (e.key === 'ArrowLeft') go(-1);
+  };
+  addEventListener('keydown', el._key);
+  showQ();
+}
+
+// ---------- Result / mark list ----------
+function renderMockResult(el, id) {
+  const m = S().mocks.find(x => x.id === id);
+  if (!m) { el.innerHTML = '<p>ഫലം കണ്ടെത്തിയില്ല.</p>'; return; }
+  const sc = m.score;
+  const pct = Math.round(Math.max(0, sc.marks) / sc.total * 100);
+  const msg = pct >= 70 ? '🏆 ഗംഭീരം! റാങ്ക് ലിസ്റ്റ് നിലവാരം.' : pct >= 50 ? '👍 നല്ല ശ്രമം! ദുർബല വിഷയങ്ങൾ ശ്രദ്ധിക്കൂ.' : '💪 തുടർന്നും പരിശീലിക്കൂ — ഓരോ ദിവസവും മെച്ചപ്പെടും!';
+  const rows = Object.entries(sc.per).sort((a, b) => (a[1].ok / a[1].n) - (b[1].ok / b[1].n));
+  el.innerHTML = `
+    <h1>📋 മാർക്ക് ലിസ്റ്റ്</h1>
+    <p class="muted">${esc(exam(m.exam).ml)} · ${new Date(m.end).toLocaleString('en-IN')}</p>
+    <div class="hero"><div class="scorebig">${sc.marks} <span style="font-size:.4em">/ ${sc.total}</span></div>
+      <div>${msg}</div>
+      <div class="stats"><div><b>${sc.ok}</b>ശരി</div><div><b>${sc.bad}</b>തെറ്റ്</div><div><b>${sc.skip}</b>വിട്ടത്</div><div><b>${fmtTime(m.used)}</b>സമയം</div></div></div>
+    <p class="small muted">${m.neg ? `മാർക്ക് = ശരി (${sc.ok}) − തെറ്റ് ÷ 3 (${(sc.bad / 3).toFixed(2)})` : 'നെഗറ്റീവ് മാർക്ക് ഇല്ലാതെ'}</p>
+    <h2>വിഷയം തിരിച്ചുള്ള മാർക്ക്</h2>
+    <div class="card" style="padding:6px 10px"><table class="marks"><tr><th>വിഷയം</th><th class="n">ശരി</th><th class="n">തെറ്റ്</th><th class="n">%</th></tr>
+      ${rows.map(([s, p]) => `<tr><td>${esc(subjectName(s))}</td><td class="n">${p.ok}/${p.n}</td><td class="n">${p.bad}</td><td class="n">${Math.round(p.ok / p.n * 100)}</td></tr>`).join('')}</table></div>
+    <div class="row"><a class="btn" href="#/mock">പുതിയ ടെസ്റ്റ്</a>${rows[0] ? `<a class="btn ghost" href="#/feed/${rows[0][0]}">ദുർബല വിഷയം പരിശീലിക്കുക</a>` : ''}</div>
+    <h2>ഉത്തരങ്ങളും വിശദീകരണവും</h2>
+    <div class="row" id="rf"><button class="btn ghost" data-f="all">എല്ലാം</button><button class="btn ghost" data-f="bad">തെറ്റിയവ</button><button class="btn ghost" data-f="skip">വിട്ടവ</button></div>
+    <div class="review" id="rev"></div>`;
+  const draw = f => {
+    $('#rev').innerHTML = m.qids.map((qid, i) => {
+      const q = D.byId[qid]; if (!q) return '';
+      const a = m.ans[i];
+      const state = a == null ? 'skip' : a === q.a ? 'ok' : 'bad';
+      if (f !== 'all' && f !== state) return '';
+      return `<div class="rq"><div class="small"><span class="st-${state}">${state === 'ok' ? '✔ ശരി' : state === 'bad' ? '✘ തെറ്റ്' : '— വിട്ടു'}</span> · ${esc(subjectName(q.s))}</div>
+        <b>${i + 1}. ${esc(q.q)}</b>
+        ${q.o.map((o, k) => `<div class="mopt ${k === q.a ? 'right' : k === a ? 'wrong' : ''}"><span class="k">${OPT_KEYS[k]}</span><span>${esc(o)}</span></div>`).join('')}
+        ${explainHTML(q)}</div>`;
+    }).join('') || '<p class="muted">ഒന്നുമില്ല 🎉</p>';
+  };
+  $$('#rf button').forEach(b => b.onclick = () => draw(b.dataset.f));
+  draw('all');
+}
+
+function explainHTML(q) {
+  return `<div class="card small" style="margin-top:8px"><b>💡 വിശദീകരണം</b><p style="margin:4px 0">${esc(q.ex)}</p>
+    ${q.rel?.length ? `<b>📌 ബന്ധപ്പെട്ട് പഠിക്കേണ്ടവ</b><ul style="margin:4px 0;padding-left:20px">${q.rel.map(r => `<li>${esc(r)}</li>`).join('')}</ul>` : ''}</div>`;
+}
+
+// ---- views.js ----
+
+
+
+
+const isStandalone = () => matchMedia('(display-mode: standalone)').matches || navigator.standalone;
+const isIOS = () => /iphone|ipad|ipod/i.test(navigator.userAgent);
+
+// ================= HOME =================
+function renderHome(el) {
+  const st = settings();
+  const t = todayCount(), goal = st.dailyGoal, sk = streak();
+  const weak = weakTopics();
+  const caCount = D.ca.items?.length || 0;
+  const remindNow = reminderDue();
+  el.innerHTML = `
+    <div class="hero">
+      <div class="row between"><div><div class="small" style="opacity:.85">നമസ്കാരം${st.name ? ', ' + esc(st.name) : ''} 👋</div>
+        <h1 style="margin:2px 0">ഇന്നും പഠിക്കാം!</h1></div><div style="font-size:42px">🔥</div></div>
+      <div class="stats"><div><b>${sk}</b>ദിവസ സ്ട്രീക്ക്</div><div><b>${t}/${goal}</b>ഇന്നത്തെ ലക്ഷ്യം</div><div><b>${totalAnswered()}</b>ആകെ ചോദ്യം</div></div>
+      <div class="bar" style="margin-top:12px;background:rgba(255,255,255,.25)"><i style="width:${Math.min(100, t / goal * 100)}%;background:#fff"></i></div>
+    </div>
+    ${remindNow ? `<div class="notice" style="margin-top:10px">⏰ പഠന സമയം ആയി! ഇന്നത്തെ ലക്ഷ്യത്തിന് ഇനി ${goal - t} ചോദ്യങ്ങൾ കൂടി.</div>` : ''}
+    <div class="row between" style="margin-top:14px">
+      <span class="chip">🎯 ${esc(exam(st.exam).ml)}</span><a href="#/settings" class="small">മാറ്റുക</a></div>
+    <a class="btn block" href="#/feed" style="margin-top:12px;font-size:1.1em">⚡ സ്വൈപ്പ് ചെയ്ത് പഠിക്കാം</a>
+    <div class="grid g3" style="margin-top:12px">
+      <a class="tile" href="#/mock"><div class="big">⏱️</div><b>മോക്ക് ടെസ്റ്റ്</b><span class="small muted">സമയബന്ധിത പരീക്ഷ</span></a>
+      <a class="tile" href="#/ca"><div class="big">📰</div><b>ആനുകാലികം</b><span class="small muted">${caCount} പുതിയ വിവരങ്ങൾ</span></a>
+      <a class="tile" href="#/pyq"><div class="big">📜</div><b>മുൻവർഷ ചോദ്യങ്ങൾ</b><span class="small muted">PSC ചോദ്യപേപ്പറുകൾ</span></a>
+      <a class="tile" href="#/study"><div class="big">📚</div><b>പഠന കുറിപ്പുകൾ</b><span class="small muted">വിഷയം തിരിച്ച്</span></a>
+      <a class="tile" href="#/saved"><div class="big">🔖</div><b>സേവ് ചെയ്തവ</b><span class="small muted">${S().bookmarks.length} ചോദ്യങ്ങൾ</span></a>
+      <a class="tile" href="#/mock"><div class="big">📋</div><b>മാർക്ക് ലിസ്റ്റുകൾ</b><span class="small muted">${S().mocks.length} ടെസ്റ്റുകൾ</span></a>
+    </div>
+    ${weak.length ? `<h2>💪 കൂടുതൽ ശ്രദ്ധിക്കേണ്ട വിഷയങ്ങൾ</h2><div class="list">${weak.map(w => `
+      <a href="#/feed/${w.s}"><span>${subjectIcon(w.s)} ${esc(subjectName(w.s))}</span><span class="small muted">${Math.round(w.acc * 100)}% ശരി ▶</span></a>`).join('')}</div>` : ''}
+    ${!isStandalone() && !window.__PSC_DATA__ ? `<div class="card small"><b>📲 ഫോണിൽ ആപ്പായി ഇൻസ്റ്റാൾ ചെയ്യാം</b><br>
+      ${isIOS() ? 'Safari-യിൽ താഴെയുള്ള Share ബട്ടൺ (⬆️) അമർത്തി <b>"Add to Home Screen"</b> തിരഞ്ഞെടുക്കുക.' : 'Chrome/Edge-ൽ അഡ്രസ് ബാറിലെ ഇൻസ്റ്റാൾ ഐക്കൺ (⊕) അമർത്തുക.'}</div>` : ''}`;
+}
+
+function reminderDue() {
+  const r = settings().reminders;
+  if (!r.enabled || todayCount() >= settings().dailyGoal) return false;
+  const now = new Date();
+  if (!r.days.includes(now.getDay())) return false;
+  const hm = now.getHours() * 60 + now.getMinutes();
+  return r.times.some(t => { const [h, m] = t.split(':').map(Number); return hm >= h * 60 + m; });
+}
+
+// ================= FEED (reels) =================
+let feedObs = null;
+function cleanupFeed() { feedObs?.disconnect(); feedObs = null; }
+
+function renderFeed(el, arg) {
+  document.body.classList.add('immersive');
+  const opts = arg === 'ca' ? { onlyCA: true } : arg === 'saved' ? { onlyIds: S().bookmarks.slice() } : arg ? { subject: arg } : {};
+  const feed = createFeed(opts);
+  const label = arg === 'ca' ? '📰 ആനുകാലികം' : arg === 'saved' ? '🔖 സേവ് ചെയ്തവ' : arg ? subjectIcon(arg) + ' ' + subjectName(arg) : '✨ നിനക്കായി';
+  el.innerHTML = `<div class="feedtop"><a class="pill" href="#/study">${esc(label)} ▾</a><span class="pill" id="fcount"></span></div><div class="feed" id="feed"></div>`;
+  const box = $('#feed');
+  const updCount = () => { $('#fcount').textContent = `🔥 ${streak()} · ഇന്ന് ${todayCount()}/${settings().dailyGoal}`; };
+  updCount();
+  if (!feed.size()) {
+    box.innerHTML = `<section class="slide g0"><div class="inner"><h2>ഇവിടെ ഇതുവരെ ചോദ്യങ്ങൾ ഇല്ല</h2><a class="btn" href="#/feed">എല്ലാ വിഷയങ്ങളും ▶</a></div></section>`;
+    return;
+  }
+  let idx = 0;
+  const add = () => { const c = feed.next(); if (c) box.appendChild(slide(c, idx++, updCount)); };
+  for (let i = 0; i < 3; i++) add();
+  feedObs = new IntersectionObserver(ents => {
+    for (const e of ents) if (e.isIntersecting) {
+      const all = $$('.slide', box);
+      if (all.indexOf(e.target) >= all.length - 2) add();
+      // keep memory low: drop slides far above
+      while (box.children.length > 40) { const h = box.firstElementChild.offsetHeight; box.firstElementChild.remove(); box.scrollTop -= h; }
+    }
+  }, { root: box, threshold: 0.6 });
+  const observe = new MutationObserver(ms => ms.forEach(m => m.addedNodes.forEach(n => feedObs?.observe(n))));
+  observe.observe(box, { childList: true });
+  $$('.slide', box).forEach(s => feedObs.observe(s));
+  box.focus?.();
+  el._key = e => {
+    if (e.key === 'ArrowDown' || e.key === ' ' || e.key === 'PageDown') { e.preventDefault(); box.scrollBy({ top: box.clientHeight, behavior: 'smooth' }); }
+    else if (e.key === 'ArrowUp' || e.key === 'PageUp') { e.preventDefault(); box.scrollBy({ top: -box.clientHeight, behavior: 'smooth' }); }
+    else {
+      const k = e.key.toUpperCase();
+      const i = '1234'.includes(k) ? '1234'.indexOf(k) : 'ABCD'.indexOf(k);
+      if (i >= 0 && k.length === 1) {
+        const cur = $$('.slide', box).find(s => { const r = s.getBoundingClientRect(); return r.top > -50 && r.top < 50; });
+        cur?.querySelectorAll('.opt')[i]?.click();
+      }
+    }
+  };
+  addEventListener('keydown', el._key);
+}
+
+function slide(c, i, onAnswer) {
+  const s = document.createElement('section');
+  if (c.type === 'fact') {
+    s.className = 'slide fact';
+    s.innerHTML = `<div class="inner"><span class="tag">💡 അറിയാമോ? · ${esc(subjectName(c.s))}</span>
+      <div class="big">${subjectIcon(c.s)}</div><p class="ftext">${esc(c.text)}</p>
+      <div class="swipehint">⬆️ സ്വൈപ്പ് ചെയ്യൂ</div></div>`;
+    return s;
+  }
+  const q = c.q;
+  const st = qStat(q.id);
+  s.className = 'slide g' + (i % 5);
+  const src = q.s === 'current' && q.date ? '📰 ' + mlDate(q.date) : st ? (st.box === 0 ? '🔁 വീണ്ടും ശ്രമിക്കൂ' : '🔁 റിവിഷൻ') : '🆕 പുതിയത്';
+  s.innerHTML = `
+    <div class="inner">
+      <div class="toprow"><span class="tag">${subjectIcon(q.s)} ${esc(subjectName(q.s))} · ${src}</span>
+        <span class="side"><button class="bm ${isBookmarked(q.id) ? 'on' : ''}" title="സേവ്" aria-label="സേവ്">🔖</button><button class="sh" title="ഷെയർ" aria-label="ഷെയർ">📤</button></span></div>
+      <div class="qtext">${esc(q.q)}</div>
+      <div class="opts">${q.o.map((o, k) => `<button class="opt" data-k="${k}"><span class="k">${OPT_KEYS[k]}</span><span>${esc(o)}</span></button>`).join('')}</div>
+      <div class="ans-area"></div>
+    </div>`;
+  $$('.opt', s).forEach(b => b.onclick = () => {
+    const k = +b.dataset.k, ok = k === q.a;
+    $$('.opt', s).forEach((x, j) => { x.disabled = true; if (j === q.a) x.classList.add('right'); else if (j === k) x.classList.add('wrong'); });
+    record(q, ok);
+    const burst = document.createElement('div');
+    burst.className = 'burst'; burst.textContent = ok ? '🎉' : '💡';
+    s.appendChild(burst); setTimeout(() => burst.remove(), 800);
+    $('.ans-area', s).innerHTML = `<div class="explain">
+      <h4>${ok ? '✅ ശരിയാണ്!' : '❌ ശരിയുത്തരം: ' + OPT_KEYS[q.a] + ') ' + esc(q.o[q.a])}</h4>
+      <p style="margin:4px 0">${esc(q.ex)}</p>
+      ${q.rel?.length ? `<h4 style="margin-top:10px">📌 ബന്ധപ്പെട്ട് പഠിക്കേണ്ടവ</h4><ul>${q.rel.map(r => `<li>${esc(r)}</li>`).join('')}</ul>` : ''}
+    </div><div class="swipehint">⬆️ അടുത്ത ചോദ്യത്തിന് സ്വൈപ്പ് ചെയ്യൂ</div>`;
+    onAnswer();
+    if (todayCount() === settings().dailyGoal) toast('🏆 ഇന്നത്തെ ലക്ഷ്യം പൂർത്തിയായി! മിടുക്കൻ!', 3500);
+  });
+  $('.bm', s).onclick = e => { const on = toggleBookmark(q.id); e.currentTarget.classList.toggle('on', on); toast(on ? 'സേവ് ചെയ്തു 🔖' : 'സേവിൽ നിന്ന് മാറ്റി'); };
+  $('.sh', s).onclick = async () => {
+    const text = `${q.q}\n${q.o.map((o, k) => OPT_KEYS[k] + ') ' + o).join('\n')}\n\nഉത്തരം: ${q.o[q.a]}\n— PSC പഠനം`;
+    try { if (navigator.share) await navigator.share({ text }); else { await navigator.clipboard.writeText(text); toast('കോപ്പി ചെയ്തു'); } } catch { /* cancelled */ }
+  };
+  return s;
+}
+
+// ================= STUDY =================
+function renderStudy(el) {
+  const lv = exam(settings().exam).level;
+  const pattern = patternFor(settings().exam);
+  const subs = Object.keys(D.subjects).filter(s => pattern[s] || D.notes[s]);
+  el.innerHTML = `<h1>📚 പഠന കുറിപ്പുകൾ</h1>
+    <p class="muted">${esc(exam(settings().exam).ml)} സിലബസ് അനുസരിച്ച്. ബ്രാക്കറ്റിൽ: 100-ൽ ഏകദേശം എത്ര ചോദ്യം.</p>
+    <div class="grid">${subs.map(s => {
+      const n = D.questions.filter(q => q.s === s && (!q.lv || q.lv.includes(lv))).length;
+      const acc = accuracy(s);
+      return `<a class="tile" href="#/study/${s}"><div class="big">${subjectIcon(s)}</div><b>${esc(subjectName(s))}</b>
+        <span class="small muted">${pattern[s] ? `(~${pattern[s]}) · ` : ''}${n} ചോദ്യം</span>
+        <div class="bar" style="margin-top:6px"><i style="width:${acc == null ? 0 : Math.round(acc * 100)}%"></i></div>
+        <span class="small muted">${acc == null ? 'തുടങ്ങിയിട്ടില്ല' : Math.round(acc * 100) + '% ശരി'}</span></a>`;
+    }).join('')}</div>`;
+}
+
+function renderSubject(el, s) {
+  const n = D.notes[s];
+  el.innerHTML = `<p><a href="#/study">◀ എല്ലാ വിഷയങ്ങളും</a></p>
+    <h1>${subjectIcon(s)} ${esc(subjectName(s))}</h1>
+    <a class="btn block" href="#/feed/${s}">⚡ ഈ വിഷയം സ്വൈപ്പ് ചെയ്ത് പഠിക്കാം</a>
+    ${n ? (n.sections || []).map(sec => `<div class="card note-body"><h3>${esc(sec.h)}</h3><ul>${sec.pts.map(p => `<li>${esc(p)}</li>`).join('')}</ul></div>`).join('')
+      : '<p class="muted">കുറിപ്പുകൾ ഉടൻ ചേർക്കും.</p>'}
+    ${n?.facts?.length ? `<h2>💡 ഓർത്തിരിക്കേണ്ട വസ്തുതകൾ</h2><div class="card note-body"><ul>${n.facts.map(f => `<li>${esc(f)}</li>`).join('')}</ul></div>` : ''}`;
+}
+
+// ================= CURRENT AFFAIRS =================
+function renderCA(el) {
+  const items = (D.ca.items || []).slice().sort((a, b) => (b.date || '').localeCompare(a.date || ''));
+  const groups = {};
+  for (const it of items) (groups[it.date?.slice(0, 7) || 'other'] ||= []).push(it);
+  el.innerHTML = `<h1>📰 ആനുകാലികം</h1>
+    <p class="muted small">${D.ca.updated ? 'അവസാനം പുതുക്കിയത്: ' + mlDate(D.ca.updated) : ''} · ദിവസവും സ്വയം പുതുക്കും</p>
+    <a class="btn block" href="#/feed/ca">⚡ ആനുകാലിക ക്വിസ്</a>
+    ${Object.entries(groups).map(([m, list]) => `<h2>${m === 'other' ? 'മറ്റുള്ളവ' : mlDate(m + '-01').replace(/^1 /, '')}</h2>
+      ${list.map(it => `<div class="card"><div class="small muted">${it.date ? mlDate(it.date) : ''} ${it.cat ? '· ' + esc(it.cat) : ''}</div>
+        <h3>${esc(it.title)}</h3><p style="margin:4px 0">${esc(it.summary)}</p>
+        ${it.rel?.length ? `<ul class="small" style="margin:4px 0;padding-left:20px">${it.rel.map(r => `<li>${esc(r)}</li>`).join('')}</ul>` : ''}</div>`).join('')}`).join('')
+      || '<p class="muted">ആനുകാലിക വിവരങ്ങൾ ഉടൻ വരും.</p>'}`;
+}
+
+// ================= PREVIOUS YEAR QUESTIONS =================
+function renderPYQ(el) {
+  const papers = {};
+  for (const q of D.questions) if (q.src?.startsWith('pyq:')) (papers[q.src.slice(4)] ||= []).push(q);
+  const keys = Object.keys(papers).sort().reverse();
+  el.innerHTML = `<h1>📜 മുൻവർഷ ചോദ്യങ്ങൾ</h1>
+    <p class="muted">PSC-യുടെ ഔദ്യോഗിക ഉത്തരസൂചിക അനുസരിച്ച് ശരിയുത്തരം, ഓരോന്നിനും വിശദീകരണം.</p>
+    ${keys.length ? `<div class="list">${keys.map(k => `<a href="#/pyq/${encodeURIComponent(k)}"><span>${esc(k)}</span><span class="small muted">${papers[k].length} ചോദ്യം ▶</span></a>`).join('')}</div>`
+      : `<div class="notice">മുൻവർഷ ചോദ്യപേപ്പറുകൾ പരീക്ഷ തിരിച്ച് ചേർത്തുകൊണ്ടിരിക്കുന്നു. അതുവരെ, PSC മാതൃകയിലുള്ള ചോദ്യങ്ങൾ ഫീഡിലും മോക്ക് ടെസ്റ്റിലും ഉണ്ട്.</div>`}
+    <div class="card small">ഔദ്യോഗിക ചോദ്യപേപ്പറുകളും ഉത്തരസൂചികകളും: <a href="https://www.keralapsc.gov.in/previous-question-papers" target="_blank" rel="noopener">keralapsc.gov.in</a></div>`;
+}
+
+function renderPaper(el, key) {
+  const qs = D.questions.filter(q => q.src === 'pyq:' + key);
+  el.innerHTML = `<p><a href="#/pyq">◀ മുൻവർഷ ചോദ്യങ്ങൾ</a></p><h1>${esc(key)}</h1>
+    <a class="btn block" id="asmock">⏱️ ഈ പേപ്പർ മോക്ക് ടെസ്റ്റായി എഴുതുക</a>
+    <div class="review">${qs.map((q, i) => `<div class="rq"><b>${i + 1}. ${esc(q.q)}</b>
+      ${q.o.map((o, k) => `<div class="mopt ${k === q.a ? 'right' : ''}"><span class="k">${OPT_KEYS[k]}</span><span>${esc(o)}</span></div>`).join('')}
+      <details><summary class="small">💡 വിശദീകരണം</summary><p class="small">${esc(q.ex)}</p>${q.rel?.length ? `<ul class="small">${q.rel.map(r => `<li>${esc(r)}</li>`).join('')}</ul>` : ''}</details></div>`).join('')}</div>`;
+  $('#asmock').onclick = () => {
+    S().mockRun = { id: 'm' + Date.now(), exam: settings().exam, qids: qs.map(q => q.id), ans: Array(qs.length).fill(null), marked: [], cur: 0,
+      start: Date.now(), dur: Math.round(qs.length * 45), neg: true };
+    save(true); location.hash = '#/mock/run';
+  };
+}
+
+// ================= SETTINGS =================
+function renderSettings(el) {
+  const st = settings();
+  const r = st.reminders;
+  const kinds = { practice: 'ദിവസേനയുള്ള പരിശീലനം', ca: 'പുതിയ ആനുകാലികം', revise: 'ദുർബല വിഷയ റിവിഷൻ', mock: 'മോക്ക് ടെസ്റ്റ് ഓർമ്മ' };
+  el.innerHTML = `<h1>⚙️ ക്രമീകരണങ്ങൾ</h1>
+    <div class="card">
+      <label class="field"><span>പേര്</span><input id="sname" type="text" value="${esc(st.name)}" style="width:100%;padding:10px 12px;border-radius:12px;border:1px solid var(--line);background:var(--card);color:var(--text)"></label>
+      <label class="field"><span>🎯 ലക്ഷ്യമിടുന്ന പരീക്ഷ</span>
+        <select id="sexam">${['12', '10'].map(lv => `<optgroup label="${lv === '12' ? 'പ്ലസ് ടു തലം' : 'പത്താം തലം (SSLC)'}">${D.exams.filter(e => e.level === lv).map(e => `<option value="${e.id}" ${e.id === st.exam ? 'selected' : ''}>${esc(e.ml)}</option>`).join('')}</optgroup>`).join('')}</select></label>
+      <label class="field"><span>ദിവസേനയുള്ള ലക്ഷ്യം (ചോദ്യങ്ങൾ)</span><input id="sgoal" type="number" min="5" max="500" value="${st.dailyGoal}"></label>
+      <label class="field"><span>അക്ഷര വലിപ്പം</span><select id="sfont">${[[0.9, 'ചെറുത്'], [1, 'സാധാരണ'], [1.12, 'വലുത്'], [1.25, 'വളരെ വലുത്']].map(([v, l]) => `<option value="${v}" ${+st.fontScale === v ? 'selected' : ''}>${l}</option>`).join('')}</select></label>
+    </div>
+
+    <h2>⏰ ഓർമ്മപ്പെടുത്തലുകൾ</h2>
+    <div class="card">
+      <label class="switch"><b>ഓർമ്മപ്പെടുത്തൽ ഓണാക്കുക</b><input type="checkbox" id="ron" ${r.enabled ? 'checked' : ''}></label>
+      <div class="field"><span>സമയങ്ങൾ</span><div id="rtimes"></div><button class="btn ghost" id="radd" style="margin-top:6px">＋ സമയം ചേർക്കുക</button></div>
+      <div class="field"><span>ദിവസങ്ങൾ</span><div class="days">${ML_DAYS.map((d, i) => `<label><input type="checkbox" value="${i}" ${r.days.includes(i) ? 'checked' : ''}>${d}</label>`).join('')}</div></div>
+      <div class="field"><span>എന്തിനെക്കുറിച്ച്</span>${Object.entries(kinds).map(([k, l]) => `<label class="switch"><span>${l}</span><input type="checkbox" class="rkind" value="${k}" ${r.kinds.includes(k) ? 'checked' : ''}></label>`).join('')}</div>
+      <button class="btn block" id="rcal">📅 ഫോണിലെ കലണ്ടറിൽ ഓർമ്മപ്പെടുത്തൽ ചേർക്കുക</button>
+      <p class="small muted">ഇത് iPhone-ലും Windows-ലും ഇപ്പോൾ തന്നെ പ്രവർത്തിക്കും: ഡൗൺലോഡ് ചെയ്ത ഫയൽ തുറന്ന് "Add All" അമർത്തുക. സമയം മാറ്റിയാൽ പഴയ കലണ്ടർ ഇവന്റ് ഡിലീറ്റ് ചെയ്ത് വീണ്ടും ചേർക്കുക.</p>
+      <button class="btn ghost block" id="rtest">🔔 നോട്ടിഫിക്കേഷൻ പരീക്ഷിക്കുക</button>
+    </div>
+
+    <h2>☁️ അക്കൗണ്ട് & ബാക്കപ്പ്</h2>
+    <div class="card">
+      <p class="small muted">Google ലോഗിൻ വഴി iPhone-ഉം ലാപ്‌ടോപ്പും തമ്മിൽ സിങ്ക് — ഉടൻ വരുന്നു. അതുവരെ ബാക്കപ്പ് ഫയൽ ഉപയോഗിച്ച് മാറ്റാം.</p>
+      <div class="row"><button class="btn ghost" id="bexp">⬇️ ബാക്കപ്പ് എടുക്കുക</button>
+      <label class="btn ghost">⬆️ ബാക്കപ്പ് തിരികെ ചേർക്കുക<input type="file" id="bimp" accept=".json,application/json" hidden></label></div>
+    </div>
+    <div class="card"><button class="btn danger block" id="reset">എല്ലാ പുരോഗതിയും മായ്ക്കുക</button></div>
+    <p class="small muted" style="text-align:center">PSC പഠനം · സൗജന്യം · ${D.questions.length} ചോദ്യങ്ങൾ</p>`;
+
+  $('#sname').onchange = e => setSetting('name', e.target.value.trim());
+  $('#sexam').onchange = e => { setSetting('exam', e.target.value); toast('പരീക്ഷ മാറ്റി: ' + exam(e.target.value).ml); };
+  $('#sgoal').onchange = e => setSetting('dailyGoal', Math.max(5, +e.target.value || 30));
+  $('#sfont').onchange = e => { setSetting('fontScale', +e.target.value); document.documentElement.style.setProperty('--fs', e.target.value); };
+
+  const drawTimes = () => {
+    $('#rtimes').innerHTML = r.times.map((t, i) => `<div class="row" style="margin:6px 0"><input type="time" value="${t}" data-i="${i}" style="flex:1;padding:10px;border-radius:12px;border:1px solid var(--line);background:var(--card);color:var(--text)">
+      <button class="btn ghost" data-del="${i}" style="min-height:44px">🗑️</button></div>`).join('');
+    $$('#rtimes input').forEach(inp => inp.onchange = () => { r.times[+inp.dataset.i] = inp.value; r.times.sort(); save(); drawTimes(); });
+    $$('#rtimes [data-del]').forEach(b => b.onclick = () => { r.times.splice(+b.dataset.del, 1); save(); drawTimes(); });
+  };
+  drawTimes();
+  $('#radd').onclick = () => { r.times.push('18:00'); r.times.sort(); save(); drawTimes(); };
+  $('#ron').onchange = async e => {
+    r.enabled = e.target.checked; save();
+    if (r.enabled && 'Notification' in window && Notification.permission === 'default') await Notification.requestPermission();
+  };
+  $$('.days input').forEach(c => c.onchange = () => { r.days = $$('.days input').filter(x => x.checked).map(x => +x.value); save(); });
+  $$('.rkind').forEach(c => c.onchange = () => { r.kinds = $$('.rkind').filter(x => x.checked).map(x => x.value); save(); });
+  $('#rcal').onclick = () => {
+    if (!r.times.length || !r.days.length) return toast('ഒരു സമയവും ദിവസവും തിരഞ്ഞെടുക്കുക');
+    download('psc-reminders.ics', buildICS(r, kinds), 'text/calendar');
+  };
+  $('#rtest').onclick = async () => {
+    if (!('Notification' in window)) return toast(isIOS() ? 'iPhone-ൽ: ആദ്യം ആപ്പ് Home Screen-ൽ ചേർക്കുക' : 'ഈ ബ്രൗസറിൽ നോട്ടിഫിക്കേഷൻ ഇല്ല');
+    const p = await Notification.requestPermission();
+    if (p !== 'granted') return toast('അനുമതി ലഭിച്ചില്ല');
+    const reg = await navigator.serviceWorker?.getRegistration();
+    const body = `ഇന്നത്തെ ലക്ഷ്യം: ${settings().dailyGoal} ചോദ്യങ്ങൾ 📚`;
+    reg ? reg.showNotification('PSC പഠനം', { body, icon: 'icons/icon-192.png' }) : new Notification('PSC പഠനം', { body });
+  };
+  $('#bexp').onclick = () => download(`psc-backup-${today()}.json`, exportJSON(), 'application/json');
+  $('#bimp').onchange = async e => {
+    const f = e.target.files[0]; if (!f) return;
+    try { importJSON(await f.text()); toast('ബാക്കപ്പ് ചേർത്തു ✓'); renderSettings(el); } catch { toast('ഫയൽ ശരിയല്ല'); }
+  };
+  $('#reset').onclick = () => { if (confirm('എല്ലാ പുരോഗതിയും മായ്ക്കണോ? ഇത് തിരിച്ചെടുക്കാനാവില്ല.')) { resetAll(); toast('മായ്ച്ചു'); renderSettings(el); } };
+}
+
+function buildICS(r, kinds) {
+  const BY = ['SU', 'MO', 'TU', 'WE', 'TH', 'FR', 'SA'];
+  const d = today().replace(/-/g, '');
+  const url = location.href.split('#')[0];
+  const what = r.kinds.map(k => kinds[k]).join(', ') || kinds.practice;
+  const stamp = new Date().toISOString().replace(/[-:]/g, '').split('.')[0] + 'Z';
+  const ev = r.times.map((t, i) => [
+    'BEGIN:VEVENT', `UID:psc-${d}-${i}-${t.replace(':', '')}@psc-padanam`, `DTSTAMP:${stamp}`,
+    `DTSTART:${d}T${t.replace(':', '')}00`, 'DURATION:PT20M',
+    `RRULE:FREQ=WEEKLY;BYDAY=${r.days.map(x => BY[x]).join(',')}`,
+    `SUMMARY:📚 PSC പഠനം — ${what}`, `DESCRIPTION:ഇന്നത്തെ ലക്ഷ്യം: ${settings().dailyGoal} ചോദ്യങ്ങൾ. ${url}`, `URL:${url}`,
+    'BEGIN:VALARM', 'ACTION:DISPLAY', 'DESCRIPTION:PSC പഠനം', 'TRIGGER:PT0M', 'END:VALARM', 'END:VEVENT'].join('\r\n'));
+  return ['BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//PSC Padanam//ML', 'CALSCALE:GREGORIAN', ...ev, 'END:VCALENDAR'].join('\r\n');
+}
+
+
+// ---- app.js ----
+
+
+
+
+
+const view = $('#view');
+
+function route() {
+  // clean up the previous screen
+  stopTimer(); cleanupFeed();
+  if (view._key) { removeEventListener('keydown', view._key); view._key = null; }
+  document.body.classList.remove('immersive', 'hide-tabs');
+  $$('.sheet').forEach(s => s.remove());
+
+  const [, page = 'home', arg] = (location.hash || '#/home').split('/');
+  const a = arg && decodeURIComponent(arg);
+  $$('#tabbar a').forEach(t => t.classList.toggle('on', t.dataset.tab === (page === 'ca' || page === 'pyq' || page === 'saved' ? 'home' : page)));
+  scrollTo(0, 0);
+  switch (page) {
+    case 'feed': return renderFeed(view, a);
+    case 'saved': return renderFeed(view, 'saved');
+    case 'study': return a ? renderSubject(view, a) : renderStudy(view);
+    case 'mock': return a === 'run' ? renderMockRun(view) : a === 'result' ? renderMockResult(view, location.hash.split('/')[3]) : renderMockHome(view);
+    case 'ca': return renderCA(view);
+    case 'pyq': return a ? renderPaper(view, a) : renderPYQ(view);
+    case 'settings': return renderSettings(view);
+    default: return renderHome(view);
+  }
+}
+
+async function start() {
+  document.documentElement.style.setProperty('--fs', settings().fontScale || 1);
+  if ('serviceWorker' in navigator && location.protocol !== 'file:') navigator.serviceWorker.register('sw.js').catch(() => {});
+  try {
+    await loadAll();
+  } catch (e) {
+    view.innerHTML = `<p style="padding:20px">ഡാറ്റ ലോഡ് ചെയ്യാനായില്ല. ഇന്റർനെറ്റ് പരിശോധിച്ച് വീണ്ടും തുറക്കുക.<br><small>${e.message}</small></p>`;
+    return;
+  }
+  addEventListener('hashchange', route);
+  route();
+}
+start();
+
+})();
+</script>
+</body>
+</html>

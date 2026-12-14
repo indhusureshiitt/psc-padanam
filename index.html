@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="ml">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>PSC പഠനം</title>
+  <meta name="description" content="കേരള PSC പ്ലസ് ടു, പത്താം തല പരീക്ഷകൾക്കുള്ള സൗജന്യ പഠന ആപ്പ്">
+  <meta name="theme-color" content="#0f172a">
+  <link rel="manifest" href="manifest.webmanifest">
+  <!-- iPhone: Add to Home Screen -->
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="PSC പഠനം">
+  <link rel="apple-touch-icon" href="icons/icon-180.png">
+  <link rel="icon" href="icons/icon-192.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Malayalam:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <div id="app">
+    <main id="view" tabindex="-1"><div class="loading">ലോഡ് ചെയ്യുന്നു…</div></main>
+    <nav id="tabbar" aria-label="പ്രധാന മെനു">
+      <a href="#/home" data-tab="home"><span class="ic">🏠</span><span>ഹോം</span></a>
+      <a href="#/feed" data-tab="feed"><span class="ic">⚡</span><span>ഫീഡ്</span></a>
+      <a href="#/study" data-tab="study"><span class="ic">📚</span><span>പഠനം</span></a>
+      <a href="#/mock" data-tab="mock"><span class="ic">⏱️</span><span>മോക്ക്</span></a>
+      <a href="#/settings" data-tab="settings"><span class="ic">⚙️</span><span>ക്രമീകരണം</span></a>
+    </nav>
+  </div>
+  <div id="toast" role="status" aria-live="polite"></div>
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>
