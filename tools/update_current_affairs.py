@@ -23,7 +23,7 @@ from html import unescape
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 CA_FILE = os.path.join(ROOT, "data", "current-affairs.json")
 IST = timezone(timedelta(hours=5, minutes=30))
-MODEL = os.environ.get("GEMINI_MODEL", "gemini-2.5-flash")
+MODEL = os.environ.get("GEMINI_MODEL", "gemini-flash-latest")
 MAX_ITEMS_KEPT = 500
 FEEDS = [
     "https://pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=3",
@@ -91,6 +91,8 @@ Rules:
   "q" (one PSC-style MCQ question), "o" (exactly 4 options, all plausible), "a" (index 0-3 of correct option),
   "ex" (1-2 sentence explanation), "rel" (2-4 short related static-GK facts that are well-established and certainly true,
   e.g. the organisation's headquarters, founding year, previous holder). If unsure about a related fact, leave it out.
+- Never put who currently holds a post (chief minister, president etc.) in "rel"; those go out of date.
+- Write every name fully in Malayalam script; never mix English letters inside a Malayalam word.
 Return a JSON array only.
 
 Headlines:
