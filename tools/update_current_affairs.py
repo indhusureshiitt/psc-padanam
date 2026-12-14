@@ -13,6 +13,7 @@ import json
 import os
 import re
 import sys
+import urllib.error
 import urllib.request
 import xml.etree.ElementTree as ET
 from datetime import datetime, timedelta, timezone
@@ -97,13 +98,44 @@ Headlines:
 """
 
 
+API = "https://generativelanguage.googleapis.com/v1beta"
+
+
+def flash_models(key):
+    """Models this key can use, best guess first (Google retires model names over time)."""
+    data = json.loads(fetch(f"{API}/models?pageSize=200", headers={"x-goog-api-key": key}))
+    names = [m["name"].split("/", 1)[1] for m in data.get("models", [])
+             if "generateContent" in m.get("supportedGenerationMethods", [])]
+    flash = [n for n in names if "flash" in n and not any(x in n for x in ("image", "tts", "audio", "live", "thinking", "exp"))]
+
+    def rank(n):
+        ver = [float(x) for x in re.findall(r"(\d+(?:\.\d+)?)", n)[:1]] or [0]
+        return (n.endswith("-latest"), "preview" not in n, "lite" not in n, ver[0])
+    return sorted(flash, key=rank, reverse=True)
+
+
 def ask_gemini(key, heads, n=7):
-    body = {
+    body = json.dumps({
         "contents": [{"parts": [{"text": PROMPT.format(n=n, heads="\n".join(heads))}]}],
         "generationConfig": {"temperature": 0.3, "responseMimeType": "application/json"},
-    }
-    url = f"https://generativelanguage.googleapis.com/v1beta/models/{MODEL}:generateContent"
-    raw = fetch(url, data=json.dumps(body).encode(), headers={"Content-Type": "application/json", "x-goog-api-key": key}, timeout=120)
+    }).encode()
+    headers = {"Content-Type": "application/json", "x-goog-api-key": key}
+    candidates = [MODEL]
+    try:
+        candidates += [m for m in flash_models(key) if m != MODEL]
+    except Exception as e:
+        print("could not list models:", e, file=sys.stderr)
+    last = None
+    for model in candidates[:6]:
+        try:
+            raw = fetch(f"{API}/models/{model}:generateContent", data=body, headers=headers, timeout=180)
+            print("model used:", model)
+            break
+        except urllib.error.HTTPError as e:
+            last = e
+            print(f"model {model} failed: {e.code} {e.read()[:200]!r}", file=sys.stderr)
+    else:
+        raise SystemExit(f"no Gemini model worked: {last}")
     resp = json.loads(raw)
     text = resp["candidates"][0]["content"]["parts"][0]["text"]
     return json.loads(text)
