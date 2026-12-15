@@ -1,12 +1,21 @@
 rules_version = '2';
 // Paste this in Firebase console → Firestore Database → Rules → Publish.
-// Each signed-in person can read and write only their own document users/{their uid}.
-// Nobody else (and nobody signed out) can read or write anything.
+// - "allowed" collection: the list of people who may use the app. Document id = their Gmail address in small letters.
+//   Each person can only check their own entry; nobody can change the list from the app (only you, in the Firebase console).
+// - users/{uid}: each approved, signed-in person can read and write only their own progress.
 // (The reminder sender in GitHub Actions uses a service account, which is not limited by these rules.)
 service cloud.firestore {
   match /databases/{database}/documents {
+    function signedIn() { return request.auth != null && request.auth.token.email_verified == true; }
+    function myEmail() { return request.auth.token.email.lower(); }
+    function approved() { return signedIn() && exists(/databases/$(database)/documents/allowed/$(myEmail())); }
+
+    match /allowed/{email} {
+      allow get: if signedIn() && email == myEmail();
+      allow list, write: if false;
+    }
     match /users/{uid} {
-      allow read, write: if request.auth != null && request.auth.uid == uid;
+      allow read, write: if approved() && request.auth.uid == uid;
     }
     match /{document=**} {
       allow read, write: if false;

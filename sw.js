@@ -1,6 +1,6 @@
 // Service worker: makes the app work offline.
 // Everything is stored so the app works without internet.
-const VERSION = 'psc-v2';
+const VERSION = 'psc-v3';
 const SHELL = [
   './', './index.html', './manifest.webmanifest', './css/styles.css',
   './js/app.js', './js/store.js', './js/data.js', './js/feed.js', './js/mock.js', './js/views.js', './js/util.js',

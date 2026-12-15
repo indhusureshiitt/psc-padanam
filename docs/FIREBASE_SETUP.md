@@ -41,7 +41,18 @@ Takes about 20 minutes. You need a Google account and access to the GitHub repos
    Choose **Start in production mode** → **Create**.
 7. **Paste the security rules.** In Firestore Database → **Rules** tab, delete everything, paste the
    whole contents of the file `firestore.rules` from this folder, and click **Publish**. This makes
-   sure each person can only see their own progress.
+   sure each person can only see their own progress, and only approved people can use the app.
+7b. **Choose who may use the app (the approved list).** In Firestore Database → **Data** tab →
+   **+ Start collection** → Collection ID: `allowed` → Next → **Document ID**: the person's Gmail
+   address in small letters, e.g. `someone@gmail.com` → leave the fields empty (or add a field
+   `name` = their name) → **Save**. Add yourself first, then your brother, then anyone else:
+   click **+ Add document** in the `allowed` collection for each one.
+   - **To remove someone:** open their document → ⋮ → **Delete document**. They are locked out the
+     next time the app checks (when they open it with internet).
+   - The list stays inside Firebase. It is **not** in the public GitHub code, so nobody can see who
+     is on it.
+   - As soon as step 8 is published, everyone must log in with Google, and anyone not on the list
+     sees "no permission" instead of the app.
 8. **Publish the app.** Commit and push the changed `js/firebase-config.js` to GitHub. After a minute
    open https://indhusureshiitt.github.io/psc-padanam/#/settings (reload once or twice so the new
    version is picked up) → **☁️ അക്കൗണ്ട് & ബാക്കപ്പ്** → **🔐 Google ഉപയോഗിച്ച് ലോഗിൻ ചെയ്യുക**.

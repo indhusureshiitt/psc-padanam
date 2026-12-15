@@ -66,11 +66,50 @@ export async function initSync() {
     console.warn('redirect sign-in', e);
     setSyncStatus({ error: e.code || e.message });
   });
-  fb.A.onAuthStateChanged(fb.auth, u => {
+  fb.A.onAuthStateChanged(fb.auth, async u => {
     syncSt.user = u ? { uid: u.uid, name: u.displayName || '', email: u.email || '', photo: u.photoURL || '' } : null;
-    if (u) syncNow();
-    else { lastPushedKey = ''; setSyncStatus({ status: 'signedout', push: 'none' }); }
+    if (!u) { lastPushedKey = ''; setAccess('signedout'); setSyncStatus({ status: 'signedout', push: 'none' }); return; }
+    await checkAccess(u);
+    if (access.state === 'ok') syncNow();
+    else setSyncStatus({ status: 'off' });
   });
+}
+
+// ---------- access list ----------
+// Only people whose Gmail address is in the Firestore collection "allowed" (document id = the address in small letters)
+// can use the app. The list lives in Firebase, not in this public code, so the addresses stay private.
+// The last answer is remembered on the device so the app still opens offline.
+const ACCESS_KEY = 'psc.access';
+const access = { state: 'unknown', email: '' }; // unknown | signedout | checking | ok | denied | error
+const accessListeners = [];
+export const accessInfo = () => ({ ...access });
+export function onAccess(fn) { accessListeners.push(fn); }
+/** Remembered from the last check on this device (used to open the app straight away, also offline). */
+export function cachedAccessOK() {
+  try { return JSON.parse(localStorage.getItem(ACCESS_KEY) || 'null')?.ok === true; } catch { return false; }
+}
+function setAccess(state, email = access.email) {
+  Object.assign(access, { state, email });
+  if (state === 'ok') localStorage.setItem(ACCESS_KEY, JSON.stringify({ ok: true, email, at: Date.now() }));
+  if (state === 'signedout' || state === 'denied') localStorage.removeItem(ACCESS_KEY);
+  accessListeners.forEach(fn => { try { fn(accessInfo()); } catch (e) { console.warn(e); } });
+}
+async function checkAccess(u) {
+  const email = (u.email || '').toLowerCase();
+  setAccess('checking', email);
+  try {
+    const snap = await withTimeout(fb.F.getDoc(fb.F.doc(fb.db, 'allowed', email)), 15000);
+    setAccess(snap.exists() ? 'ok' : 'denied', email);
+  } catch (e) {
+    console.warn('access check', e);
+    if (e.code === 'permission-denied') return setAccess('denied', email);
+    // Offline or timeout: trust the last answer on this device.
+    setAccess(cachedAccessOK() ? 'ok' : 'error', email);
+  }
+}
+/** Try the access check again (button on the "no access" screen). */
+export async function recheckAccess() {
+  if (fb && fb.auth.currentUser) await checkAccess(fb.auth.currentUser);
 }
 
 // ---------- merge ----------
@@ -124,6 +163,7 @@ function tzInfo() {
 
 /** Pull the cloud copy, merge with this device, save here, write the result back (one transaction). */
 export function syncNow() {
+  if (access.state !== 'ok') return Promise.resolve();
   clearTimeout(syncTimer);
   if (!fb || !syncSt.user) return Promise.resolve();
   if (syncRunning) { syncAgain = true; return syncRunning; }

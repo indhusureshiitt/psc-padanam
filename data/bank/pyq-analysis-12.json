@@ -1,0 +1,127 @@
+{
+ "papers": [
+  {
+   "name": "സിവിൽ എക്സൈസ് ഓഫീസർ (ട്രെയിനി) / വനിതാ സിവിൽ എക്സൈസ് ഓഫീസർ",
+   "year": 2026,
+   "code": "051/2026",
+   "url": "https://www.keralapsc.gov.in/sites/default/files/2026-05/51-2026-M.pdf",
+   "answerKeyUrl": "https://www.keralapsc.gov.in/sites/default/files/2026-07/fkey-civil-excise-officer-trainee-m.pdf",
+   "questions": 94,
+   "subjectCounts": {
+    "civics": 20,
+    "english": 10,
+    "constitution": 9,
+    "malayalam": 9,
+    "geography": 6,
+    "maths": 6,
+    "current": 5,
+    "economics": 5,
+    "chemistry": 5,
+    "biology": 4,
+    "physics": 4,
+    "mental": 4,
+    "history": 3,
+    "arts": 3,
+    "renaissance": 1
+   }
+  },
+  {
+   "name": "പോലീസ് കോൺസ്റ്റബിൾ (ട്രെയിനി) / വനിതാ പോലീസ് കോൺസ്റ്റബിൾ",
+   "year": 2026,
+   "code": "58/2026",
+   "url": "https://www.keralapsc.gov.in/sites/default/files/2026-06/58-26-M%20%28Set-A%29.pdf",
+   "answerKeyUrl": "https://www.keralapsc.gov.in/sites/default/files/2026-07/finalkey_malayalam_.pdf",
+   "questions": 99,
+   "subjectCounts": {
+    "civics": 23,
+    "constitution": 11,
+    "english": 10,
+    "malayalam": 9,
+    "economics": 7,
+    "maths": 6,
+    "history": 5,
+    "geography": 5,
+    "current": 4,
+    "biology": 4,
+    "chemistry": 4,
+    "arts": 4,
+    "mental": 4,
+    "physics": 3
+   }
+  },
+  {
+   "name": "ഫയർ ആൻഡ് റെസ്ക്യൂ ഓഫീസർ (ട്രെയിനി)",
+   "year": 2026,
+   "code": "063/2026",
+   "url": "https://www.keralapsc.gov.in/sites/default/files/2026-07/63-2026-M.pdf",
+   "answerKeyUrl": "https://www.keralapsc.gov.in/sites/default/files/2026-08/final_answer_key__malayalam.pdf",
+   "questions": 92,
+   "subjectCounts": {
+    "biology": 13,
+    "english": 10,
+    "malayalam": 10,
+    "civics": 9,
+    "chemistry": 7,
+    "geography": 6,
+    "constitution": 6,
+    "history": 5,
+    "economics": 5,
+    "physics": 5,
+    "mental": 5,
+    "maths": 4,
+    "current": 3,
+    "arts": 3,
+    "renaissance": 1
+   }
+  },
+  {
+   "name": "ബീറ്റ് ഫോറസ്റ്റ് ഓഫീസർ",
+   "year": 2026,
+   "code": "44/2026",
+   "url": "https://www.keralapsc.gov.in/sites/default/files/2026-05/44-26-M%20%28A%29.pdf",
+   "answerKeyUrl": "https://www.keralapsc.gov.in/sites/default/files/2026-06/final_answer_key_beat_forest_officer__m_.pdf",
+   "questions": 99,
+   "subjectCounts": {
+    "geography": 22,
+    "english": 10,
+    "malayalam": 10,
+    "constitution": 9,
+    "maths": 8,
+    "civics": 6,
+    "current": 6,
+    "arts": 5,
+    "economics": 5,
+    "history": 4,
+    "biology": 4,
+    "chemistry": 4,
+    "physics": 3,
+    "mental": 2,
+    "renaissance": 1
+   }
+  },
+  {
+   "name": "ബീറ്റ് ഫോറസ്റ്റ് ഓഫീസർ",
+   "year": 2025,
+   "code": "172/2025",
+   "url": "https://www.keralapsc.gov.in/sites/default/files/2025-12/172-25M%20%28A%29.pdf",
+   "answerKeyUrl": "https://www.keralapsc.gov.in/sites/default/files/2026-01/beat_forest_officer___final_key__malayalam_.pdf",
+   "questions": 98,
+   "subjectCounts": {
+    "geography": 21,
+    "english": 11,
+    "malayalam": 10,
+    "civics": 9,
+    "constitution": 7,
+    "current": 6,
+    "arts": 5,
+    "biology": 5,
+    "maths": 5,
+    "history": 4,
+    "economics": 4,
+    "chemistry": 4,
+    "mental": 4,
+    "physics": 3
+   }
+  }
+ ]
+}

@@ -7,7 +7,7 @@
    "code": "085/2026 (85/26-M)",
    "url": "https://www.keralapsc.gov.in/sites/default/files/2026-09/85-26-M%20%28A%29_0.pdf",
    "answerKeyUrl": "https://www.keralapsc.gov.in/sites/default/files/2026-10/finalkeyforomr___malayalam.pdf",
-   "questions": 48,
+   "questions": 97,
    "deleted": [
     20,
     28,
@@ -15,16 +15,21 @@
    ],
    "subjectCounts": {
     "geography": 10,
+    "current": 10,
+    "english": 10,
+    "civics": 9,
+    "malayalam": 9,
+    "computer": 6,
     "biology": 6,
-    "current": 5,
     "economics": 5,
     "chemistry": 5,
+    "arts": 5,
+    "maths": 5,
+    "mental": 5,
     "constitution": 4,
-    "civics": 4,
     "physics": 4,
     "history": 3,
-    "renaissance": 1,
-    "computer": 1
+    "renaissance": 1
    }
   },
   {
@@ -34,18 +39,23 @@
    "code": "073/2026 M",
    "url": "https://www.keralapsc.gov.in/sites/default/files/2026-08/73-26-M%20%28A%29.pdf",
    "answerKeyUrl": "https://www.keralapsc.gov.in/sites/default/files/2026-09/final_answer_key_lgs_m__.pdf",
-   "questions": 49,
+   "questions": 98,
    "deleted": [
     30,
     53
    ],
    "subjectCounts": {
-    "geography": 14,
+    "geography": 16,
+    "maths": 16,
     "current": 13,
-    "history": 7,
-    "renaissance": 5,
+    "history": 11,
+    "renaissance": 9,
+    "biology": 6,
+    "physics": 6,
     "arts": 5,
-    "civics": 3,
+    "civics": 5,
+    "chemistry": 5,
+    "mental": 4,
     "economics": 1,
     "constitution": 1
    }
@@ -57,7 +67,7 @@
    "code": "080/2026 M",
    "url": "https://www.keralapsc.gov.in/sites/default/files/2026-08/080-2026-M-A.pdf",
    "answerKeyUrl": "https://www.keralapsc.gov.in/sites/default/files/2026-09/final_answer_key__malayalam.pdf",
-   "questions": 24,
+   "questions": 95,
    "deleted": [
     20,
     44,
@@ -66,14 +76,19 @@
     74
    ],
    "subjectCounts": {
-    "history": 7,
-    "geography": 7,
-    "current": 3,
-    "arts": 3,
-    "constitution": 1,
-    "economics": 1,
-    "renaissance": 1,
-    "civics": 1
+    "history": 19,
+    "maths": 15,
+    "geography": 13,
+    "renaissance": 8,
+    "civics": 7,
+    "current": 6,
+    "biology": 6,
+    "physics": 6,
+    "mental": 5,
+    "arts": 4,
+    "chemistry": 3,
+    "economics": 2,
+    "constitution": 1
    }
   },
   {
@@ -83,21 +98,27 @@
    "code": "054/2025 M",
    "url": "https://www.keralapsc.gov.in/sites/default/files/2025-05/054_2025_m_a.pdf",
    "answerKeyUrl": "https://www.keralapsc.gov.in/sites/default/files/2025-06/_office_attendant__govt__secretariat_kpsc_local_fund_au.pdf",
-   "questions": 48,
+   "questions": 97,
    "deleted": [
     8,
     43,
     74
    ],
    "subjectCounts": {
-    "current": 12,
+    "current": 16,
+    "english": 10,
+    "malayalam": 10,
+    "civics": 8,
     "economics": 7,
     "history": 6,
     "biology": 6,
     "geography": 5,
     "constitution": 5,
+    "arts": 5,
+    "computer": 5,
+    "mental": 5,
+    "maths": 4,
     "physics": 3,
-    "civics": 2,
     "chemistry": 2
    }
   },
@@ -108,22 +129,26 @@
    "code": "032/2025 M",
    "url": "https://www.keralapsc.gov.in/sites/default/files/2025-04/32-25-M%20%28A%29.pdf",
    "answerKeyUrl": "https://www.keralapsc.gov.in/sites/default/files/2025-05/vfa_final_key_malayalam-1.pdf",
-   "questions": 49,
+   "questions": 98,
    "deleted": [
     11
    ],
    "subjectCounts": {
+    "civics": 13,
+    "english": 10,
+    "malayalam": 10,
     "current": 9,
     "geography": 7,
+    "arts": 7,
+    "computer": 6,
+    "maths": 6,
     "history": 5,
     "economics": 5,
     "constitution": 5,
-    "civics": 5,
+    "chemistry": 5,
     "biology": 4,
-    "chemistry": 4,
     "physics": 3,
-    "arts": 1,
-    "computer": 1
+    "mental": 3
    }
   },
   {
@@ -133,18 +158,23 @@
    "code": "185/2024 M",
    "url": "https://www.keralapsc.gov.in/sites/default/files/2024-12/185-24-M%20%28A%29.pdf",
    "answerKeyUrl": "https://www.keralapsc.gov.in/sites/default/files/2025-01/malayalam__final_key_for_omr.pdf",
-   "questions": 25,
+   "questions": 99,
    "deleted": [
     98
    ],
    "subjectCounts": {
-    "geography": 10,
-    "history": 7,
-    "current": 3,
-    "renaissance": 2,
-    "physics": 1,
-    "civics": 1,
-    "arts": 1
+    "history": 20,
+    "geography": 15,
+    "maths": 15,
+    "biology": 10,
+    "physics": 8,
+    "current": 7,
+    "renaissance": 6,
+    "civics": 5,
+    "mental": 4,
+    "arts": 3,
+    "constitution": 3,
+    "chemistry": 3
    }
   }
  ]

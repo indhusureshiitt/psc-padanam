@@ -3,11 +3,41 @@ import { settings } from './store.js';
 import { $, $$ } from './util.js';
 import { renderHome, renderFeed, cleanupFeed, renderStudy, renderSubject, renderCA, renderPYQ, renderPaper, renderSettings } from './views.js';
 import { renderMockHome, renderMockRun, renderMockResult, stopTimer } from './mock.js';
-import { initSync, onSyncMerged } from './sync.js';
+import { initSync, onSyncMerged, syncAvailable, accessInfo, onAccess, cachedAccessOK, signIn, signOutUser, recheckAccess } from './sync.js';
+import { esc } from './util.js';
 
 const view = $('#view');
 
+// ---------- access gate ----------
+// When Firebase is set up, only approved Google accounts can use the app (see docs/FIREBASE_SETUP.md, "allowed" list).
+let gated = false;
+function showGate(a) {
+  gated = true;
+  stopTimer(); cleanupFeed();
+  document.body.classList.add('hide-tabs');
+  const msg = {
+    unknown: 'പരിശോധിക്കുന്നു…', checking: 'അനുമതി പരിശോധിക്കുന്നു…',
+    signedout: 'ഈ ആപ്പ് ഉപയോഗിക്കാൻ നിങ്ങളുടെ Google അക്കൗണ്ട് ഉപയോഗിച്ച് ലോഗിൻ ചെയ്യുക.',
+    denied: `<b>${esc(a.email)}</b> എന്ന അക്കൗണ്ടിന് ഇതുവരെ അനുമതി ലഭിച്ചിട്ടില്ല. ആപ്പ് നിർമ്മിച്ചയാളോട് ഈ ഇമെയിൽ ചേർക്കാൻ പറയുക.`,
+    error: 'ഇന്റർനെറ്റ് ഇല്ലാത്തതിനാൽ അനുമതി പരിശോധിക്കാനായില്ല. ഇന്റർനെറ്റ് ഓണാക്കി വീണ്ടും ശ്രമിക്കുക.'
+  }[a.state] || '';
+  view.innerHTML = `<div class="card" style="margin-top:18vh;text-align:center">
+    <h1>📚 PSC പഠനം</h1><p class="muted">${msg}</p>
+    ${a.state === 'signedout' ? '<button class="btn block" id="gin">Google ഉപയോഗിച്ച് ലോഗിൻ</button>' : ''}
+    ${a.state === 'denied' || a.state === 'error' ? '<button class="btn block" id="gre">വീണ്ടും ശ്രമിക്കുക</button><button class="btn ghost block" id="gout" style="margin-top:8px">മറ്റൊരു അക്കൗണ്ട്</button>' : ''}
+  </div>`;
+  const b = (id, fn) => { const e = $('#' + id); if (e) e.onclick = () => fn().catch(err => alert(err.message)); };
+  b('gin', signIn); b('gre', recheckAccess); b('gout', signOutUser);
+}
+function onAccessChange(a) {
+  if (a.state === 'ok') { if (gated) { gated = false; document.body.classList.remove('hide-tabs'); route(); } return; }
+  // Keep using the app while checking if this device was approved before (also works offline).
+  if ((a.state === 'checking' || a.state === 'unknown') && cachedAccessOK()) return;
+  showGate(a);
+}
+
 function route() {
+  if (gated) return;
   // clean up the previous screen
   stopTimer(); cleanupFeed();
   if (view._key) { removeEventListener('keydown', view._key); view._key = null; }
@@ -40,6 +70,10 @@ async function start() {
     return;
   }
   addEventListener('hashchange', route);
+  if (syncAvailable()) {
+    onAccess(onAccessChange);
+    if (!cachedAccessOK()) showGate(accessInfo());
+  }
   route();
   // Google login + sync (does nothing until js/firebase-config.js is filled in).
   onSyncMerged(() => {
