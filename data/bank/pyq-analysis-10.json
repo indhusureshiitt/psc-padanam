@@ -1,0 +1,151 @@
+{
+ "papers": [
+  {
+   "name": "Village Field Assistant (Revenue)",
+   "nameMl": "വില്ലേജ് ഫീൽഡ് അസിസ്റ്റന്റ് (റവന്യൂ)",
+   "year": 2026,
+   "code": "085/2026 (85/26-M)",
+   "url": "https://www.keralapsc.gov.in/sites/default/files/2026-09/85-26-M%20%28A%29_0.pdf",
+   "answerKeyUrl": "https://www.keralapsc.gov.in/sites/default/files/2026-10/finalkeyforomr___malayalam.pdf",
+   "questions": 48,
+   "deleted": [
+    20,
+    28,
+    100
+   ],
+   "subjectCounts": {
+    "geography": 10,
+    "biology": 6,
+    "current": 5,
+    "economics": 5,
+    "chemistry": 5,
+    "constitution": 4,
+    "civics": 4,
+    "physics": 4,
+    "history": 3,
+    "renaissance": 1,
+    "computer": 1
+   }
+  },
+  {
+   "name": "Last Grade Servants / Storeman / LD Clerk (SSLC-level preliminary, stage IV)",
+   "nameMl": "എൽ.ജി.എസ്./സ്റ്റോർമാൻ/എൽ.ഡി. ക്ലർക്ക് (10-ാം തല പ്രിലിമിനറി, ഘട്ടം IV)",
+   "year": 2026,
+   "code": "073/2026 M",
+   "url": "https://www.keralapsc.gov.in/sites/default/files/2026-08/73-26-M%20%28A%29.pdf",
+   "answerKeyUrl": "https://www.keralapsc.gov.in/sites/default/files/2026-09/final_answer_key_lgs_m__.pdf",
+   "questions": 49,
+   "deleted": [
+    30,
+    53
+   ],
+   "subjectCounts": {
+    "geography": 14,
+    "current": 13,
+    "history": 7,
+    "renaissance": 5,
+    "arts": 5,
+    "civics": 3,
+    "economics": 1,
+    "constitution": 1
+   }
+  },
+  {
+   "name": "Last Grade Servants / Storeman / LD Clerk (SSLC-level preliminary, stage II)",
+   "nameMl": "എൽ.ജി.എസ്./സ്റ്റോർമാൻ/എൽ.ഡി. ക്ലർക്ക് (10-ാം തല പ്രിലിമിനറി, ഘട്ടം II)",
+   "year": 2026,
+   "code": "080/2026 M",
+   "url": "https://www.keralapsc.gov.in/sites/default/files/2026-08/080-2026-M-A.pdf",
+   "answerKeyUrl": "https://www.keralapsc.gov.in/sites/default/files/2026-09/final_answer_key__malayalam.pdf",
+   "questions": 24,
+   "deleted": [
+    20,
+    44,
+    48,
+    50,
+    74
+   ],
+   "subjectCounts": {
+    "history": 7,
+    "geography": 7,
+    "current": 3,
+    "arts": 3,
+    "constitution": 1,
+    "economics": 1,
+    "renaissance": 1,
+    "civics": 1
+   }
+  },
+  {
+   "name": "Office Attendant (Govt. Secretariat/KPSC/Local Fund Audit etc.)",
+   "nameMl": "ഓഫീസ് അറ്റൻഡന്റ്",
+   "year": 2025,
+   "code": "054/2025 M",
+   "url": "https://www.keralapsc.gov.in/sites/default/files/2025-05/054_2025_m_a.pdf",
+   "answerKeyUrl": "https://www.keralapsc.gov.in/sites/default/files/2025-06/_office_attendant__govt__secretariat_kpsc_local_fund_au.pdf",
+   "questions": 48,
+   "deleted": [
+    8,
+    43,
+    74
+   ],
+   "subjectCounts": {
+    "current": 12,
+    "economics": 7,
+    "history": 6,
+    "biology": 6,
+    "geography": 5,
+    "constitution": 5,
+    "physics": 3,
+    "civics": 2,
+    "chemistry": 2
+   }
+  },
+  {
+   "name": "Village Field Assistant (Revenue)",
+   "nameMl": "വില്ലേജ് ഫീൽഡ് അസിസ്റ്റന്റ് (റവന്യൂ)",
+   "year": 2025,
+   "code": "032/2025 M",
+   "url": "https://www.keralapsc.gov.in/sites/default/files/2025-04/32-25-M%20%28A%29.pdf",
+   "answerKeyUrl": "https://www.keralapsc.gov.in/sites/default/files/2025-05/vfa_final_key_malayalam-1.pdf",
+   "questions": 49,
+   "deleted": [
+    11
+   ],
+   "subjectCounts": {
+    "current": 9,
+    "geography": 7,
+    "history": 5,
+    "economics": 5,
+    "constitution": 5,
+    "civics": 5,
+    "biology": 4,
+    "chemistry": 4,
+    "physics": 3,
+    "arts": 1,
+    "computer": 1
+   }
+  },
+  {
+   "name": "10th Level Common Preliminary Examination (Store Keeper, Asst. etc.)",
+   "nameMl": "10-ാം തല പൊതു പ്രിലിമിനറി പരീക്ഷ",
+   "year": 2024,
+   "code": "185/2024 M",
+   "url": "https://www.keralapsc.gov.in/sites/default/files/2024-12/185-24-M%20%28A%29.pdf",
+   "answerKeyUrl": "https://www.keralapsc.gov.in/sites/default/files/2025-01/malayalam__final_key_for_omr.pdf",
+   "questions": 25,
+   "deleted": [
+    98
+   ],
+   "subjectCounts": {
+    "geography": 10,
+    "history": 7,
+    "current": 3,
+    "renaissance": 2,
+    "physics": 1,
+    "civics": 1,
+    "arts": 1
+   }
+  }
+ ]
+}

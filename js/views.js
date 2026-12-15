@@ -3,6 +3,7 @@ import { S, save, settings, setSetting, record, todayCount, streak, totalAnswere
   exportJSON, importJSON, resetAll, qStat } from './store.js';
 import { createFeed, weakTopics } from './feed.js';
 import { $, $$, esc, toast, OPT_KEYS, ML_DAYS, mlDate, download, today } from './util.js';
+import { syncAvailable, pushConfigured, pushSupported, syncInfo, setSyncListener, signIn, signOutUser, syncNow, enablePush, disablePush } from './sync.js';
 
 const isStandalone = () => matchMedia('(display-mode: standalone)').matches || navigator.standalone;
 const isIOS = () => /iphone|ipad|ipod/i.test(navigator.userAgent);
@@ -107,10 +108,12 @@ function slide(c, i, onAnswer) {
   const q = c.q;
   const st = qStat(q.id);
   s.className = 'slide g' + (i % 5);
+  const pyq = (q.src || '').startsWith('pyq:') ? q.src.slice(4).replace(/\s*\(.*\)$/, '') : '';
   const src = q.s === 'current' && q.date ? '📰 ' + mlDate(q.date) : st ? (st.box === 0 ? '🔁 വീണ്ടും ശ്രമിക്കൂ' : '🔁 റിവിഷൻ') : '🆕 പുതിയത്';
+  const pyqTag = pyq ? `<span class="tag" style="background:rgba(245,158,11,.35)">📜 PSC ${esc(pyq)}</span> ` : '';
   s.innerHTML = `
     <div class="inner">
-      <div class="toprow"><span class="tag">${subjectIcon(q.s)} ${esc(subjectName(q.s))} · ${src}</span>
+      <div class="toprow"><span>${pyqTag}<span class="tag">${subjectIcon(q.s)} ${esc(subjectName(q.s))} · ${src}</span></span>
         <span class="side"><button class="bm ${isBookmarked(q.id) ? 'on' : ''}" title="സേവ്" aria-label="സേവ്">🔖</button><button class="sh" title="ഷെയർ" aria-label="ഷെയർ">📤</button></span></div>
       <div class="qtext">${esc(q.q)}</div>
       <div class="opts">${q.o.map((o, k) => `<button class="opt" data-k="${k}"><span class="k">${OPT_KEYS[k]}</span><span>${esc(o)}</span></button>`).join('')}</div>
@@ -230,12 +233,13 @@ export function renderSettings(el) {
       <button class="btn block" id="rcal">📅 ഫോണിലെ കലണ്ടറിൽ ഓർമ്മപ്പെടുത്തൽ ചേർക്കുക</button>
       <p class="small muted">ഇത് iPhone-ലും Windows-ലും ഇപ്പോൾ തന്നെ പ്രവർത്തിക്കും: ഡൗൺലോഡ് ചെയ്ത ഫയൽ തുറന്ന് "Add All" അമർത്തുക. സമയം മാറ്റിയാൽ പഴയ കലണ്ടർ ഇവന്റ് ഡിലീറ്റ് ചെയ്ത് വീണ്ടും ചേർക്കുക.</p>
       <button class="btn ghost block" id="rtest">🔔 നോട്ടിഫിക്കേഷൻ പരീക്ഷിക്കുക</button>
+      <div id="rpush"></div>
     </div>
 
     <h2>☁️ അക്കൗണ്ട് & ബാക്കപ്പ്</h2>
     <div class="card">
-      <p class="small muted">Google ലോഗിൻ വഴി iPhone-ഉം ലാപ്‌ടോപ്പും തമ്മിൽ സിങ്ക് — ഉടൻ വരുന്നു. അതുവരെ ബാക്കപ്പ് ഫയൽ ഉപയോഗിച്ച് മാറ്റാം.</p>
-      <div class="row"><button class="btn ghost" id="bexp">⬇️ ബാക്കപ്പ് എടുക്കുക</button>
+      <div id="acct"></div>
+      <div class="row" style="margin-top:8px"><button class="btn ghost" id="bexp">⬇️ ബാക്കപ്പ് എടുക്കുക</button>
       <label class="btn ghost">⬆️ ബാക്കപ്പ് തിരികെ ചേർക്കുക<input type="file" id="bimp" accept=".json,application/json" hidden></label></div>
     </div>
     <div class="card"><button class="btn danger block" id="reset">എല്ലാ പുരോഗതിയും മായ്ക്കുക</button></div>
@@ -272,12 +276,89 @@ export function renderSettings(el) {
     const body = `ഇന്നത്തെ ലക്ഷ്യം: ${settings().dailyGoal} ചോദ്യങ്ങൾ 📚`;
     reg ? reg.showNotification('PSC പഠനം', { body, icon: 'icons/icon-192.png' }) : new Notification('PSC പഠനം', { body });
   };
+  drawAccount(el);
   $('#bexp').onclick = () => download(`psc-backup-${today()}.json`, exportJSON(), 'application/json');
   $('#bimp').onchange = async e => {
     const f = e.target.files[0]; if (!f) return;
     try { importJSON(await f.text()); toast('ബാക്കപ്പ് ചേർത്തു ✓'); renderSettings(el); } catch { toast('ഫയൽ ശരിയല്ല'); }
   };
   $('#reset').onclick = () => { if (confirm('എല്ലാ പുരോഗതിയും മായ്ക്കണോ? ഇത് തിരിച്ചെടുക്കാനാവില്ല.')) { resetAll(); toast('മായ്ച്ചു'); renderSettings(el); } };
+}
+
+// Google login + sync status, and the phone-notification button (only when Firebase is set up).
+function drawAccount(el) {
+  const SY_TXT = {
+    loading: '⏳ ലോഡ് ചെയ്യുന്നു…', syncing: '🔄 സിങ്ക് ചെയ്യുന്നു…', ok: '✅ സിങ്ക് ചെയ്തു',
+    offline: '📴 ഓഫ്‌ലൈൻ — ഇന്റർനെറ്റ് കിട്ടുമ്പോൾ തനിയെ സിങ്ക് ചെയ്യും', error: '⚠️ സിങ്ക് ചെയ്യാനായില്ല. വീണ്ടും ശ്രമിക്കുക.'
+  };
+  const when = ms => {
+    if (!ms) return '';
+    const d = new Date(ms), z = n => String(n).padStart(2, '0'), hm = `${z(d.getHours())}:${z(d.getMinutes())}`;
+    return today(d) === today() ? `ഇന്ന് ${hm}` : `${mlDate(today(d))} ${hm}`;
+  };
+  const draw = i => {
+    const box = $('#acct', el), pbox = $('#rpush', el);
+    if (!box) return;
+    if (!syncAvailable()) {
+      box.innerHTML = `<p class="small muted">Google ലോഗിൻ വഴി iPhone-ഉം ലാപ്‌ടോപ്പും തമ്മിലുള്ള സിങ്ക് ഇതുവരെ സജ്ജമാക്കിയിട്ടില്ല. അതുവരെ ബാക്കപ്പ് ഫയൽ ഉപയോഗിച്ച് പുരോഗതി മാറ്റാം.</p>`;
+      if (pbox) pbox.innerHTML = '';
+      return;
+    }
+    if (!i.user) {
+      box.innerHTML = i.status === 'loading' || i.status === 'off' ? `<p class="small muted">${SY_TXT.loading}</p>`
+        : `<p class="small muted">Google അക്കൗണ്ട് ഉപയോഗിച്ച് ലോഗിൻ ചെയ്താൽ iPhone-ലും ലാപ്‌ടോപ്പിലും ഒരേ പുരോഗതി കാണാം. (സൗജന്യം)</p>
+          ${i.status === 'offline' ? `<p class="small">${SY_TXT.offline}</p>` : ''}
+          <button class="btn block" id="slogin">🔐 Google ഉപയോഗിച്ച് ലോഗിൻ ചെയ്യുക</button>`;
+      const b = $('#slogin', el);
+      if (b) b.onclick = async () => {
+        b.disabled = true;
+        try { await signIn(); } catch (e) { console.warn(e); toast('ലോഗിൻ ചെയ്യാനായില്ല: ' + (e.code || e.message)); }
+        b.disabled = false;
+      };
+      if (pbox) pbox.innerHTML = '';
+      return;
+    }
+    box.innerHTML = `<div class="row" style="align-items:center;gap:10px">
+        ${i.user.photo ? `<img src="${esc(i.user.photo)}" alt="" width="40" height="40" style="border-radius:50%" referrerpolicy="no-referrer">` : '<span style="font-size:32px">👤</span>'}
+        <div><b>${esc(i.user.name || i.user.email)}</b><div class="small muted">${esc(i.user.email)}</div></div></div>
+      <p class="small" style="margin:10px 0 4px">${SY_TXT[i.status] || ''}</p>
+      ${i.lastSync ? `<p class="small muted" style="margin:0 0 8px">അവസാനം സിങ്ക് ചെയ്തത്: ${when(i.lastSync)}</p>` : ''}
+      <div class="row"><button class="btn ghost" id="ssync" ${i.status === 'syncing' ? 'disabled' : ''}>🔄 ഇപ്പോൾ സിങ്ക് ചെയ്യുക</button>
+        <button class="btn ghost" id="slogout">ലോഗൗട്ട്</button></div>
+      <p class="small muted">ലോഗൗട്ട് ചെയ്താലും ഈ ഉപകരണത്തിലെ പുരോഗതി മായില്ല.</p>`;
+    $('#ssync', el).onclick = () => syncNow();
+    $('#slogout', el).onclick = async () => {
+      if (!confirm('ലോഗൗട്ട് ചെയ്യണോ?')) return;
+      await signOutUser().catch(e => console.warn(e));
+      toast('ലോഗൗട്ട് ചെയ്തു');
+    };
+    if (!pbox) return;
+    if (!pushConfigured()) { pbox.innerHTML = ''; return; }
+    const ios = `<p class="small muted">iPhone-ൽ: iOS 16.4 അല്ലെങ്കിൽ അതിനു ശേഷമുള്ള പതിപ്പിൽ മാത്രം. ആദ്യം Safari → Share → "Add to Home Screen" ചെയ്ത്, Home Screen-ലെ ആപ്പ് തുറന്ന് ഇവിടെ ഓണാക്കുക.</p>`;
+    pbox.innerHTML = `<div style="margin-top:10px">${i.push === 'here'
+      ? `<p class="small">✅ ഈ ഉപകരണത്തിൽ ഫോൺ നോട്ടിഫിക്കേഷൻ ഓണാണ്. മുകളിൽ തിരഞ്ഞെടുത്ത സമയങ്ങളിൽ ഓർമ്മപ്പെടുത്തൽ വരും.</p>
+         <button class="btn ghost block" id="pushoff">🔕 ഫോൺ നോട്ടിഫിക്കേഷൻ ഓഫാക്കുക</button>`
+      : `${i.push === 'other' ? '<p class="small muted">ഇപ്പോൾ നോട്ടിഫിക്കേഷൻ മറ്റൊരു ഉപകരണത്തിലേക്കാണ് പോകുന്നത്. ഇവിടെ ഓണാക്കിയാൽ ഈ ഉപകരണത്തിലേക്ക് മാറും.</p>' : ''}
+         <button class="btn block" id="pushon">📲 ഫോണിൽ നോട്ടിഫിക്കേഷൻ ഓണാക്കുക</button>`}${ios}</div>`;
+    const on = $('#pushon', el), off = $('#pushoff', el);
+    if (on) on.onclick = async () => {
+      if (!pushSupported()) return toast(isIOS() ? 'iPhone-ൽ: ആദ്യം ആപ്പ് Home Screen-ൽ ചേർത്ത് അവിടെ നിന്ന് തുറക്കുക' : 'ഈ ബ്രൗസറിൽ നോട്ടിഫിക്കേഷൻ ഇല്ല', 3500);
+      on.disabled = true;
+      try {
+        const res = await enablePush();
+        if (res === 'ok') { toast('ഫോൺ നോട്ടിഫിക്കേഷൻ ഓണാക്കി ✓'); const ron = $('#ron', el); if (ron) ron.checked = true; }
+        else toast(res === 'denied' ? 'അനുമതി ലഭിച്ചില്ല. ഫോണിലെ Settings-ൽ നോട്ടിഫിക്കേഷൻ അനുവദിക്കുക.' : 'ഈ ഉപകരണത്തിൽ നോട്ടിഫിക്കേഷൻ പറ്റില്ല', 3500);
+      } catch (e) { console.warn(e); toast('ഓണാക്കാനായില്ല. ഇന്റർനെറ്റ് പരിശോധിക്കുക.'); }
+      on.disabled = false;
+    };
+    if (off) off.onclick = async () => {
+      off.disabled = true;
+      try { await disablePush(); toast('ഫോൺ നോട്ടിഫിക്കേഷൻ ഓഫാക്കി'); } catch (e) { console.warn(e); toast('ഓഫാക്കാനായില്ല'); }
+      off.disabled = false;
+    };
+  };
+  setSyncListener(draw);
+  draw(syncInfo());
 }
 
 function buildICS(r, kinds) {

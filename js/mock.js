@@ -1,16 +1,21 @@
 // Mock exams: build a paper with the real exam's topic mix, run it with a timer, score with negative marks.
-import { D, exam, poolFor, patternFor, subjectName } from './data.js';
-import { S, save, record } from './store.js';
+import { D, exam, poolFor, patternFor, subjectName, isPYQ } from './data.js';
+import { S, save, record, qStat } from './store.js';
 import { $, $$, esc, shuffle, fmtTime, toast, OPT_KEYS } from './util.js';
 
 const SUBJECT_ORDER = ['history', 'renaissance', 'geography', 'economics', 'constitution', 'civics', 'arts', 'computer',
   'current', 'biology', 'physics', 'chemistry', 'maths', 'mental', 'english', 'malayalam'];
 
-export function buildMock(examId, count) {
+// source: 'mix' = previous-year questions first, then model questions; 'pyq' = only previous-year; 'model' = only model.
+export function buildMock(examId, count, source = 'mix') {
   const pattern = patternFor(examId);
-  const pool = poolFor(examId);
+  let pool = poolFor(examId);
+  if (source === 'pyq') pool = pool.filter(isPYQ);
+  if (source === 'model') pool = pool.filter(q => !isPYQ(q));
+  // Unseen questions first, then the ones answered wrong, then the rest; previous-year questions ahead in 'mix'.
+  const rank = q => { const st = qStat(q.id); return (st ? (st.bad > st.ok ? 1 : 2) : 0) * 2 + (source === 'mix' && !isPYQ(q) ? 1 : 0); };
   const bySub = {};
-  for (const q of shuffle(pool)) (bySub[q.s] ||= []).push(q);
+  for (const q of shuffle(pool).sort((a, b) => rank(a) - rank(b))) (bySub[q.s] ||= []).push(q);
   const total = Object.values(pattern).reduce((a, b) => a + b, 0);
   const picked = [];
   const used = new Set();
@@ -22,7 +27,7 @@ export function buildMock(examId, count) {
   }
   // If a topic didn't have enough questions yet, fill from the rest.
   if (picked.length < count) {
-    for (const q of shuffle(pool)) { if (picked.length >= count) break; if (!used.has(q.id) && pattern[q.s]) { picked.push(q); used.add(q.id); } }
+    for (const q of shuffle(pool)) { if (picked.length >= count) break; if (!used.has(q.id)) { picked.push(q); used.add(q.id); } }
   }
   const list = picked.slice(0, count);
   list.sort((a, b) => SUBJECT_ORDER.indexOf(a.s) - SUBJECT_ORDER.indexOf(b.s));
@@ -55,7 +60,7 @@ export function renderMockHome(el) {
 
   el.innerHTML = `
     <h1>⏱️ മോക്ക് ടെസ്റ്റ്</h1>
-    <p class="muted">യഥാർത്ഥ PSC പരീക്ഷ പോലെ: സമയപരിധി, ഓരോ തെറ്റിനും ⅓ മാർക്ക് കുറയ്ക്കൽ, മാർക്ക് ലിസ്റ്റ്.</p>
+    <p class="muted">യഥാർത്ഥ PSC പരീക്ഷ പോലെ: സമയപരിധി, ഓരോ തെറ്റിനും ⅓ മാർക്ക് കുറയ്ക്കൽ, മാർക്ക് ലിസ്റ്റ്. ${D.analysis.length ? `വിഷയങ്ങളുടെ അനുപാതം ${D.analysis.length} മുൻവർഷ ചോദ്യപേപ്പറുകൾ വിശകലനം ചെയ്ത് തയ്യാറാക്കിയത്.` : ''}</p>
     ${run ? `<div class="card"><b>നിർത്തിവെച്ച പരീക്ഷയുണ്ട്</b><p class="muted small">${esc(exam(run.exam).ml)} · ${run.qids.length} ചോദ്യങ്ങൾ</p>
       <div class="row"><a class="btn" href="#/mock/run">തുടരുക ▶</a><button class="btn ghost" id="discard">ഉപേക്ഷിക്കുക</button></div></div>` : ''}
     <div class="card">
@@ -63,6 +68,8 @@ export function renderMockHome(el) {
         <select id="mex">${D.exams.map(e => `<option value="${e.id}" ${e.id === ex ? 'selected' : ''}>${esc(e.ml)} (${e.level === '12' ? 'പ്ലസ് ടു' : 'പത്താം'} തലം)</option>`).join('')}</select></label>
       <label class="field"><span>ചോദ്യങ്ങളുടെ എണ്ണം</span>
         <select id="mcount"><option value="25">25 (ചെറിയ ടെസ്റ്റ്)</option><option value="50">50</option><option value="100" selected>100 (പൂർണ്ണ പരീക്ഷ)</option></select></label>
+      <label class="field"><span>ചോദ്യങ്ങൾ എവിടെ നിന്ന്</span>
+        <select id="msrc"><option value="mix" selected>മിക്സ് — മുൻവർഷ ചോദ്യങ്ങൾക്ക് മുൻഗണന (ശുപാർശ)</option><option value="pyq">മുൻവർഷ PSC ചോദ്യങ്ങൾ മാത്രം</option><option value="model">മാതൃകാ ചോദ്യങ്ങൾ മാത്രം</option></select></label>
       <label class="field"><span>സമയം (മിനിറ്റ്)</span><input type="number" id="mmin" min="5" max="240" value="75"></label>
       <label class="switch"><span>നെഗറ്റീവ് മാർക്ക് (തെറ്റിന് −⅓)</span><input type="checkbox" id="mneg" checked></label>
       <p class="small muted" id="mavail"></p>
@@ -76,15 +83,16 @@ export function renderMockHome(el) {
   const upd = () => {
     const c = +$('#mcount').value;
     $('#mmin').value = Math.round(c * 0.75);
-    const a = poolFor($('#mex').value).length;
+    const src = $('#msrc').value;
+    const a = poolFor($('#mex').value).filter(q => src === 'pyq' ? isPYQ(q) : src === 'model' ? !isPYQ(q) : true).length;
     $('#mavail').textContent = a < c ? `ഇപ്പോൾ ഈ തലത്തിൽ ${a} ചോദ്യങ്ങൾ മാത്രമേ ഉള്ളൂ — ടെസ്റ്റിൽ ${a} ചോദ്യങ്ങൾ ഉണ്ടാകും. പുതിയ ചോദ്യങ്ങൾ ചേർത്തുകൊണ്ടിരിക്കുന്നു.` : '';
   };
-  $('#mcount').onchange = upd; $('#mex').onchange = upd; upd();
+  $('#mcount').onchange = upd; $('#mex').onchange = upd; $('#msrc').onchange = upd; upd();
   if (run) $('#discard').onclick = () => { if (confirm('ഈ പരീക്ഷ ഉപേക്ഷിക്കണോ?')) { st.mockRun = null; save(); renderMockHome(el); } };
   $('#mstart').onclick = () => {
     if (st.mockRun && !confirm('നിർത്തിവെച്ച പരീക്ഷ ഉപേക്ഷിച്ച് പുതിയത് തുടങ്ങണോ?')) return;
     const examId = $('#mex').value, count = +$('#mcount').value;
-    const qids = buildMock(examId, count);
+    const qids = buildMock(examId, count, $('#msrc').value);
     if (!qids.length) return toast('ചോദ്യങ്ങൾ ലഭ്യമല്ല');
     const mins = Math.max(1, +$('#mmin').value || 75);
     st.mockRun = { id: 'm' + Date.now(), exam: examId, qids, ans: Array(qids.length).fill(null), marked: [], cur: 0,

@@ -1,4 +1,4 @@
-// All progress is kept on the device (localStorage). Cloud sync can be added on top later.
+// All progress is kept on the device (localStorage). js/sync.js copies it to the cloud when the user logs in.
 import { today } from './util.js';
 
 const KEY = 'psc.v1';
@@ -35,11 +35,28 @@ function load() {
 }
 
 let saveTimer;
+const saveListeners = [];
+let settingsJSON = JSON.stringify(state.settings);
 export function save(now = false) {
   state.updated = Date.now();
   clearTimeout(saveTimer);
-  const write = () => { try { localStorage.setItem(KEY, JSON.stringify(state)); } catch (e) { console.warn('save failed', e); } };
+  const write = () => {
+    // Remember when the settings themselves last changed (sync uses it to pick the newest settings).
+    const sj = JSON.stringify(state.settings);
+    if (sj !== settingsJSON) { settingsJSON = sj; state.settingsAt = Date.now(); }
+    try { localStorage.setItem(KEY, JSON.stringify(state)); } catch (e) { console.warn('save failed', e); }
+    saveListeners.forEach(fn => { try { fn(state); } catch (e) { console.warn(e); } });
+  };
   now ? write() : (saveTimer = setTimeout(write, 300));
+}
+/** Call fn(state) after every save (used by cloud sync). */
+export function onSave(fn) { saveListeners.push(fn); }
+/** Swap in a whole new state (e.g. merged with the cloud copy). Saved at once; save listeners are NOT called. */
+export function replaceState(obj) {
+  clearTimeout(saveTimer);
+  localStorage.setItem(KEY, JSON.stringify(obj));
+  state = load();
+  settingsJSON = JSON.stringify(state.settings);
 }
 addEventListener('pagehide', () => save(true));
 addEventListener('visibilitychange', () => document.visibilityState === 'hidden' && save(true));
@@ -99,5 +116,6 @@ export function importJSON(text) {
   if (!obj || typeof obj !== 'object' || !obj.settings) throw new Error('bad file');
   localStorage.setItem(KEY, JSON.stringify(obj));
   state = load();
+  settingsJSON = JSON.stringify(state.settings);
 }
-export function resetAll() { localStorage.removeItem(KEY); state = defaults(); }
+export function resetAll() { localStorage.removeItem(KEY); state = defaults(); settingsJSON = JSON.stringify(state.settings); }

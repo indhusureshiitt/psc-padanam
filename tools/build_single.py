@@ -11,7 +11,7 @@ import re
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 OUT = os.path.join(ROOT, "PSC-Padanam.html")
-ORDER = ["util", "store", "data", "feed", "mock", "views", "app"]  # dependency order
+ORDER = ["util", "store", "firebase-config", "sync", "data", "feed", "mock", "views", "app"]  # dependency order
 
 
 def read(*p):
@@ -32,6 +32,16 @@ def main():
         "notes": json.loads(read("data", "notes.json")),
         "ca": json.loads(read("data", "current-affairs.json")),
     }
+    idx = json.loads(read("data", "bank", "index.json"))
+    analysis = []
+    for f in idx.get("analysis", []):
+        fp = os.path.join(ROOT, "data", "bank", f)
+        if os.path.exists(fp):
+            lv = "10" if f.endswith("-10.json") else "12"
+            analysis += [{**p, "level": lv} for p in json.loads(read("data", "bank", f)).get("papers", [])]
+    data["bank"] = {"papers": idx.get("papers", []), "analysis": analysis,
+                    "questions": [q for f in idx["files"] if os.path.exists(os.path.join(ROOT, "data", "bank", f))
+                                  for q in json.loads(read("data", "bank", f))]}
     code = "\n".join(f"// ---- {m}.js ----\n" + strip_module(read("js", f"{m}.js")) for m in ORDER)
     leftover = re.findall(r"^(import|export)\b.*$", code, flags=re.M)
     if leftover:
@@ -48,7 +58,7 @@ def main():
                         f"<script>window.__PSC_DATA__ = {data_js};</script>\n<script>\n(() => {{\n{code}\n}})();\n</script>")
     with open(OUT, "w", encoding="utf-8") as f:
         f.write(html)
-    print(f"wrote {OUT} ({os.path.getsize(OUT) // 1024} KB, {len(data['questions'])} questions)")
+    print(f"wrote {OUT} ({os.path.getsize(OUT) // 1024} KB, {len(data['questions']) + len(data['bank']['questions'])} questions)")
 
 
 if __name__ == "__main__":

@@ -5,7 +5,8 @@ Installable web app (PWA) for Kerala PSC Plus Two and 10th level exams. Works on
 ## What's inside
 - **Swipe feed** (`js/feed.js`): one question per screen, like Reels. Wrong answers come back within minutes; right answers come back after 1, 3, 7, 16 and 35 days. Weak topics and topics with more marks show up more often. Fact cards and current affairs are mixed in.
 - **Mock exams** (`js/mock.js`): real topic mix for each exam, adjustable timer (default 100 Q / 75 min), −⅓ for each wrong answer, question palette, auto-submit, mark list per subject, answer review with explanations.
-- **Study notes**, **current affairs**, **saved questions**, **reminders** (calendar file that works on iPhone and Windows now; push notifications later).
+- **Study notes**, **current affairs**, **saved questions**, **reminders** (calendar file that works on iPhone and Windows; real phone push notifications once Firebase is set up).
+- **Google login + sync** (`js/sync.js`): progress syncs between iPhone and laptop through a free Firebase project. Switched off until `js/firebase-config.js` is filled in — see **[docs/FIREBASE_SETUP.md](docs/FIREBASE_SETUP.md)**.
 - Data: `data/questions.json`, `data/notes.json`, `data/exams.json`, `data/current-affairs.json`.
 
 ## Question format
@@ -29,3 +30,6 @@ Then open http://localhost:8765
 1. Get a free Gemini API key: https://aistudio.google.com/apikey
 2. Repository → Settings → Secrets and variables → Actions → New secret `GEMINI_API_KEY`.
 3. `.github/workflows/current-affairs.yml` runs every day at 6 AM IST (or click "Run workflow").
+
+## Google login, sync and phone reminders (free)
+Step-by-step: [docs/FIREBASE_SETUP.md](docs/FIREBASE_SETUP.md). In short: create a Firebase project (Spark plan), paste its config into `js/firebase-config.js`, enable Google sign-in, add `indhusureshiitt.github.io` as an authorized domain, create Firestore and paste `firestore.rules`. For push reminders add the GitHub secrets `FIREBASE_SERVICE_ACCOUNT` and `VAPID_PRIVATE_KEY` (from `python tools/make_vapid_keys.py`, whose public key goes into `js/firebase-config.js`); `.github/workflows/reminders.yml` then runs `tools/send_reminders.py` every 15 minutes.

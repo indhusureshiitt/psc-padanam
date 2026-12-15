@@ -3,6 +3,7 @@ import { settings } from './store.js';
 import { $, $$ } from './util.js';
 import { renderHome, renderFeed, cleanupFeed, renderStudy, renderSubject, renderCA, renderPYQ, renderPaper, renderSettings } from './views.js';
 import { renderMockHome, renderMockRun, renderMockResult, stopTimer } from './mock.js';
+import { initSync, onSyncMerged } from './sync.js';
 
 const view = $('#view');
 
@@ -40,5 +41,12 @@ async function start() {
   }
   addEventListener('hashchange', route);
   route();
+  // Google login + sync (does nothing until js/firebase-config.js is filled in).
+  onSyncMerged(() => {
+    // Progress from another device arrived: redraw screens that only show numbers (never interrupt a feed or a running mock).
+    const [, page = 'home', arg] = (location.hash || '#/home').split('/');
+    if (['home', 'study', 'settings', 'pyq', 'ca'].includes(page) || (page === 'mock' && !arg)) route();
+  });
+  initSync().catch(e => console.warn('sync', e));
 }
 start();

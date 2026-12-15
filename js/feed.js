@@ -54,7 +54,8 @@ export function createFeed(opts = {}) {
         const weak = acc == null ? 1.5 : 1 + 3 * (1 - acc);      // weaker topic -> shown more
         const marks = (pattern[q.s] || 3) / 5;                   // heavier topic in exam -> shown more
         const caBoost = q.s === 'current' ? 1.6 : 1;               // keep current affairs fresh
-        return weak * (0.6 + marks) * caBoost;
+        const pyqBoost = (q.src || '').startsWith('pyq:') ? 1.5 : 1; // PSC often repeats past questions
+        return weak * (0.6 + marks) * caBoost * pyqBoost;
       });
     } else {
       // Everything seen and nothing due: pick the ones closest to being due / weakest.
